@@ -1,4 +1,4 @@
-import { AnimatePresence, motion, MotionConfig, useSpring } from "motion/react";
+import { motion } from "motion/react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { Approval } from "../components/Approval";
@@ -6,13 +6,14 @@ import { Composer } from "../components/Composer";
 import { DishCard } from "../components/DishCard";
 import { SmallBowl } from "../components/Food";
 import { Count, Rising } from "../components/Moving";
-import { Scatter } from "../components/Scatter";
 import { nowDoing, type Step, Steps } from "../components/Steps";
-import { onPlate, Thali } from "../components/Thali";
+import { useWall } from "../components/Shell";
+import { Stage } from "../components/Stage";
+import { VegMark } from "../components/People";
 import { ask, type Bowl, getKitchen, type Kitchen, type Person, type Reply } from "../lib/api";
 import { wallFor } from "../lib/look";
-import { Still, useStillSetting, useTick } from "../lib/still";
-import { daysLeft, mealAt, minutes, useBy } from "../lib/words";
+import { useTick } from "../lib/still";
+import { mealAt, minutes } from "../lib/words";
 
 type Turn = {
   id: number;
@@ -22,7 +23,14 @@ type Turn = {
   problem: string;
 };
 
-export function Cook() {
+type Props = {
+  /** False while another screen is showing. The chat is kept for when the person comes back. */
+  active?: boolean;
+  /** Something another screen wants to ask. */
+  asked?: { text: string; id: number } | null;
+};
+
+export function Cook({ active = true, asked = null }: Props) {
   const [kitchen, setKitchen] = useState<Kitchen | null>(null);
   const [kitchenProblem, setKitchenProblem] = useState("");
   const [chat, setChat] = useState(() => crypto.randomUUID());
@@ -32,7 +40,6 @@ export function Cook() {
   const stop = useRef<AbortController | null>(null);
   const latest = useRef<HTMLDivElement>(null);
   const thali = useRef<HTMLElement>(null);
-  const [still, toggleStill] = useStillSetting();
 
   const loadKitchen = useCallback(async () => {
     try {
@@ -43,17 +50,26 @@ export function Cook() {
     }
   }, []);
 
+  // Other screens change the kitchen, so read it again on every visit.
   useEffect(() => {
-    void loadKitchen();
-    return () => stop.current?.abort();
-  }, [loadKitchen]);
+    if (active) void loadKitchen();
+  }, [active, loadKitchen]);
+  useEffect(() => () => stop.current?.abort(), []);
+
+  const handled = useRef(0);
+  useEffect(() => {
+    if (!asked || handled.current === asked.id) return;
+    handled.current = asked.id;
+    stop.current?.abort();
+    void send(asked.text);
+  });
 
   // On a phone the thali is above the chat, so show it turning first and the answer after.
   const answered = !working;
   useEffect(() => {
-    if (!turns.length) return;
+    if (!turns.length || !active) return;
     show(stacked() && !answered ? thali.current : latest.current);
-  }, [turns.length, answered]);
+  }, [turns.length, answered, active]);
 
   async function send(request: string) {
     const id = Date.now();
@@ -125,213 +141,132 @@ export function Cook() {
           : null;
   const wall = passed === false ? "chilli" : dish && !working ? wallFor(bowls) : "peacock";
 
-  // Before a dish is chosen the middle of the thali names one bowl after another. Pointing at a bowl
-  // names that one instead.
-  const [pointed, setPointed] = useState<string | null>(null);
-  const plate = onPlate(bowls);
-  const touring = !still && !working && !dish && !pointed && plate.length > 0;
-  const tour = useTick(2800, touring);
-  const named =
-    plate.find((b) => b.key === pointed) ?? (touring && tour > 0 ? plate[(tour - 1) % plate.length] : undefined);
-
-  const x = useSpring(0, { stiffness: 90, damping: 18 });
-  const y = useSpring(0, { stiffness: 90, damping: 18 });
-  function lean(event: React.PointerEvent<HTMLElement>) {
-    if (still || event.pointerType !== "mouse") return;
-    const box = event.currentTarget.getBoundingClientRect();
-    x.set(((event.clientX - box.left) / box.width) * 2 - 1);
-    y.set(((event.clientY - box.top) / box.height) * 2 - 1);
-  }
-  function straighten() {
-    x.set(0);
-    y.set(0);
-  }
-
-  const middle = working
-    ? { key: nowDoing(steps), title: nowDoing(steps), below: "" }
-    : named
-      ? {
-          key: named.key,
-          title: named.name.split(/[,(]/)[0]!,
-          below: named.share_at_home > 0 ? useBy(named.days_left) : "to buy",
-        }
-      : dish
-        ? { key: `dish ${dish.facts.id}`, title: dish.facts.title, below: minutes(dish.facts.minutes.total) }
-        : kitchen
-          ? { key: "start", title: soon.length ? "Use these soon" : "Nothing is about to expire", below: "" }
-          : null;
+  useWall(active ? wall : null);
+  const title = working
+    ? nowDoing(steps)
+    : (dish?.facts.title ?? (!kitchen ? "" : soon.length ? "Use these soon" : "Nothing is about to expire"));
 
   return (
-    <Still value={still}>
-      <MotionConfig
-        reducedMotion={still ? "always" : "never"}
-        transition={{ duration: 0.36, ease: [0.22, 1, 0.36, 1] }}
+    <div className="grid min-h-dvh lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
+      <h1 className="sr-only">Cook</h1>
+      <Stage
+        ref={thali}
+        bowls={bowls}
+        title={title}
+        below={dish && !working ? minutes(dish.facts.minutes.total) : ""}
+        dish={dish?.facts.title ?? null}
+        working={working}
+        beat={steps.length}
+        passed={passed}
+      />
+      <section
+        className="mx-auto flex w-full max-w-[46rem] flex-col px-4 pt-6 sm:px-8 lg:px-12 lg:pt-8"
+        aria-label="Chat"
       >
-        <div
-          className="wall-host grid min-h-dvh lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]"
-          data-wall={wall}
-          data-still={still ? "" : undefined}
-        >
-          <section
-            ref={thali}
-            className="relative flex flex-col overflow-hidden bg-wall px-4 pb-6 text-white sm:px-8 lg:sticky lg:top-0 lg:h-dvh"
-            aria-label="On the thali"
-            onPointerMove={lean}
-            onPointerLeave={straighten}
-          >
-            <Scatter bowls={plate} x={x} y={y} />
-            <header className="relative flex items-center justify-between gap-4 py-4">
-              <h1 className="title text-xl">SousChef</h1>
+        {kitchen && <Eating people={kitchen.people} />}
+        <div className="flex-1 space-y-12 pt-8 pb-10 lg:pt-[9vh]">
+          {kitchenProblem && (
+            <div role="alert" className="rounded-xl border border-line bg-card p-5">
+              <p>{kitchenProblem}</p>
               <button
                 type="button"
-                onClick={toggleStill}
-                aria-pressed={still}
-                className="press h-9 rounded-lg px-3 text-sm font-medium outline-white hover:bg-white/15"
+                onClick={loadKitchen}
+                className="press mt-4 h-10 rounded-lg border border-line bg-raised px-4 text-sm font-medium hover:bg-ground"
               >
-                {still ? "Play motion" : "Pause motion"}
+                Try again
               </button>
-            </header>
-            <div className="relative my-auto">
-              <Thali
-                bowls={bowls}
-                working={working}
-                beat={steps.length}
-                passed={passed}
-                focus={named?.key ?? null}
-                onFocus={setPointed}
-                x={x}
-                y={y}
-              >
-                <AnimatePresence mode="wait" initial={false}>
-                  {middle && (
-                    <motion.div
-                      key={middle.key}
-                      className="text-ink"
-                      initial={{ opacity: 0, y: 12 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -12 }}
-                      transition={{ duration: 0.2 }}
-                    >
-                      <h2 className="title text-lg leading-tight sm:text-2xl">{middle.title}</h2>
-                      {middle.below && <p className="mt-1 text-sm tabular-nums text-ink-2">{middle.below}</p>}
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </Thali>
-              <Legend bowls={bowls} dish={dish?.facts.title ?? null} />
             </div>
-          </section>
-
-          <section
-            className="mx-auto flex w-full max-w-[46rem] flex-col px-4 pt-6 sm:px-8 lg:px-12 lg:pt-8"
-            aria-label="Chat"
-          >
-            {kitchen && <Eating people={kitchen.people} />}
-            <div className="flex-1 space-y-12 pt-8 pb-10 lg:pt-[9vh]">
-              {kitchenProblem && (
-                <div role="alert" className="rounded-xl border border-line bg-card p-5">
-                  <p>{kitchenProblem}</p>
-                  <button
-                    type="button"
-                    onClick={loadKitchen}
-                    className="press mt-4 h-10 rounded-lg border border-line bg-raised px-4 text-sm font-medium hover:bg-ground"
-                  >
-                    Try again
-                  </button>
-                </div>
+          )}
+          {!turns.length && !kitchenProblem && <Start kitchen={kitchen} onAsk={send} />}
+          {turns.map((turn, i) => (
+            <div key={turn.id} ref={i === turns.length - 1 ? latest : null} className="scroll-mt-6 space-y-5">
+              <p className="title text-3xl leading-9 text-pretty text-wall wrap-anywhere">
+                <Rising text={turn.request} />
+              </p>
+              <Steps steps={turn.steps} working={working && i === turns.length - 1} />
+              {turn.problem && (
+                <p role="alert" className="text-chilli">
+                  {turn.problem}
+                </p>
               )}
-              {!turns.length && !kitchenProblem && <Start kitchen={kitchen} onAsk={send} />}
-              {turns.map((turn, i) => (
-                <div key={turn.id} ref={i === turns.length - 1 ? latest : null} className="scroll-mt-6 space-y-5">
-                  <p className="title text-3xl leading-9 text-pretty text-wall wrap-anywhere">
-                    <Rising text={turn.request} />
-                  </p>
-                  <Steps steps={turn.steps} working={working && i === turns.length - 1} />
-                  {turn.problem && (
-                    <p role="alert" className="text-chilli">
-                      {turn.problem}
+              {turn.reply && (
+                <div className="space-y-5">
+                  <motion.p
+                    className="max-w-[62ch] whitespace-pre-line"
+                    initial={{ opacity: 0, clipPath: "inset(0 100% 0 0)" }}
+                    animate={{ opacity: 1, clipPath: "inset(0 0% 0 0)" }}
+                    transition={{ duration: 0.7 }}
+                  >
+                    {turn.reply.reply}
+                  </motion.p>
+                  {turn.reply.warnings.map((warning) => (
+                    <p key={warning} className="max-w-[62ch] text-sm text-chilli">
+                      {warning}
                     </p>
-                  )}
-                  {turn.reply && (
-                    <div className="space-y-5">
-                      <motion.p
-                        className="max-w-[62ch] whitespace-pre-line"
-                        initial={{ opacity: 0, clipPath: "inset(0 100% 0 0)" }}
-                        animate={{ opacity: 1, clipPath: "inset(0 0% 0 0)" }}
-                        transition={{ duration: 0.7 }}
-                      >
-                        {turn.reply.reply}
-                      </motion.p>
-                      {turn.reply.warnings.map((warning) => (
-                        <p key={warning} className="max-w-[62ch] text-sm text-chilli">
-                          {warning}
-                        </p>
-                      ))}
-                      {turn.reply.dishes.length > 0 && (
-                        <ol className="space-y-3">
-                          {turn.reply.dishes.map((d, n) => (
-                            <DishCard
-                              key={d.facts.id}
-                              dish={d}
-                              index={n}
-                              notes={d.facts.notes.filter((note) => !sharedNotes(turn.reply!).includes(note))}
-                              selected={selected?.turn === turn.id && selected.dish === n}
-                              onSelect={() => {
-                                setSelected({ turn: turn.id, dish: n });
-                                if (stacked()) show(thali.current);
-                              }}
-                              onChoose={
-                                n > 0 && i === turns.length - 1 && !working
-                                  ? () => void send(`Let's make ${d.facts.title}`)
-                                  : null
-                              }
-                            />
-                          ))}
-                        </ol>
-                      )}
-                      {sharedNotes(turn.reply).map((note) => (
-                        <p key={note} className="text-sm text-ink-2">
-                          {note}
-                        </p>
-                      ))}
-                      {turn.reply.batch && (
-                        <Approval
-                          chat={chat}
-                          batch={turn.reply.batch}
-                          proposals={turn.reply.proposals}
-                          active={i === turns.length - 1}
-                          dish={turn.reply.dishes.length > 1 ? turn.reply.dishes[0]!.facts.title : null}
-                          onSaved={() => void loadKitchen()}
+                  ))}
+                  {turn.reply.dishes.length > 0 && (
+                    <ol className="space-y-3">
+                      {turn.reply.dishes.map((d, n) => (
+                        <DishCard
+                          key={d.facts.id}
+                          dish={d}
+                          index={n}
+                          notes={d.facts.notes.filter((note) => !sharedNotes(turn.reply!).includes(note))}
+                          selected={selected?.turn === turn.id && selected.dish === n}
+                          onSelect={() => {
+                            setSelected({ turn: turn.id, dish: n });
+                            if (stacked()) show(thali.current);
+                          }}
+                          onChoose={
+                            n > 0 && i === turns.length - 1 && !working
+                              ? () => void send(`Let's make ${d.facts.title}`)
+                              : null
+                          }
                         />
-                      )}
-                      <p className="text-xs tabular-nums text-ink-3">
-                        {turn.reply.seconds} s, {turn.reply.tokens.toLocaleString("en-IN")} tokens
-                      </p>
-                    </div>
+                      ))}
+                    </ol>
                   )}
-                </div>
-              ))}
-            </div>
-
-            <div className="sticky bottom-0 -mx-4 bg-ground px-4 pb-4 sm:mx-0 sm:px-0 sm:pb-6">
-              {turns.length > 0 && (
-                <div className="flex items-center justify-between gap-4 pb-2 text-sm text-ink-2">
-                  <p>{limits.length > 0 && `Keeping to: ${limits.join(", ")}`}</p>
-                  <button
-                    type="button"
-                    onClick={startAgain}
-                    className="press h-9 shrink-0 rounded-lg px-3 font-medium text-ink hover:bg-raised"
-                  >
-                    New chat
-                  </button>
+                  {sharedNotes(turn.reply).map((note) => (
+                    <p key={note} className="text-sm text-ink-2">
+                      {note}
+                    </p>
+                  ))}
+                  {turn.reply.batch && (
+                    <Approval
+                      chat={chat}
+                      batch={turn.reply.batch}
+                      proposals={turn.reply.proposals}
+                      active={i === turns.length - 1}
+                      dish={turn.reply.dishes.length > 1 ? turn.reply.dishes[0]!.facts.title : null}
+                      onSaved={() => void loadKitchen()}
+                    />
+                  )}
+                  <p className="text-xs tabular-nums text-ink-3">
+                    {turn.reply.seconds} s, {turn.reply.tokens.toLocaleString("en-IN")} tokens
+                  </p>
                 </div>
               )}
-              <Composer working={working} hints={hintsFor(kitchen)} onAsk={send} onStop={() => stop.current?.abort()} />
             </div>
-          </section>
+          ))}
         </div>
-      </MotionConfig>
-    </Still>
+
+        <div className="sticky bottom-16 -mx-4 bg-ground px-4 pb-4 sm:mx-0 sm:px-0 lg:bottom-0 lg:pb-6">
+          {turns.length > 0 && (
+            <div className="flex items-center justify-between gap-4 pb-2 text-sm text-ink-2">
+              <p>{limits.length > 0 && `Keeping to: ${limits.join(", ")}`}</p>
+              <button
+                type="button"
+                onClick={startAgain}
+                className="press h-9 shrink-0 rounded-lg px-3 font-medium text-ink hover:bg-raised"
+              >
+                New chat
+              </button>
+            </div>
+          )}
+          <Composer working={working} hints={hintsFor(kitchen)} onAsk={send} onStop={() => stop.current?.abort()} />
+        </div>
+      </section>
+    </div>
   );
 }
 
@@ -382,7 +317,7 @@ function Eating({ people }: { people: Person[] }) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ type: "spring", stiffness: 300, damping: 22, delay: 0.1 + i * 0.08 }}
             >
-              {MEATLESS.has(p.diet) && <VegMark />}
+              <VegMark diet={p.diet} />
               <span className="font-medium text-ink">{p.name}</span>
               {needs.length > 0 && <span>{needs.join(", ")}</span>}
             </motion.li>
@@ -390,18 +325,6 @@ function Eating({ people }: { people: Person[] }) {
         })}
       </ul>
     </div>
-  );
-}
-
-const MEATLESS = new Set(["veg", "eggless", "jain", "vegan"]);
-
-/** The green dot in a square that Indian food packets carry. */
-function VegMark() {
-  return (
-    <svg width="13" height="13" viewBox="0 0 13 13" className="shrink-0 text-leaf" aria-hidden="true">
-      <rect x="0.9" y="0.9" width="11.2" height="11.2" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.6" />
-      <circle cx="6.5" cy="6.5" r="3" fill="currentColor" />
-    </svg>
   );
 }
 
@@ -515,38 +438,6 @@ function Start({ kitchen, onAsk }: { kitchen: Kitchen | null; onAsk: (request: s
           Past the estimated date, so do not use: {kitchen.past_their_date.map((i) => i.name).join(", ")}
         </p>
       )}
-    </div>
-  );
-}
-
-/** What the drawing means, and the same facts in words. */
-function Legend({ bowls, dish }: { bowls: Bowl[]; dish: string | null }) {
-  if (!bowls.length) return null;
-  const home = bowls.filter((b) => b.share_at_home === 1);
-  const buy = bowls.filter((b) => b.share_at_home < 1);
-  const rest = bowls.slice(8);
-  return (
-    <div className="mx-auto mt-4 max-w-[26rem] text-pretty text-center text-xs text-white/85">
-      <p>Full bowl: at home. {dish && "Dashed: to buy. "}Ring: days left out of 7, an estimate</p>
-      {rest.length > 0 && (
-        <p className="mt-1">
-          Also {dish ? "needed" : "to use"}: {rest.map((b) => b.name).join(", ")}
-        </p>
-      )}
-      <div className="sr-only">
-        <h3>{dish ? `Ingredients for ${dish}` : "Food to use soon"}</h3>
-        <ul>
-          {[...buy, ...home].map((b) => (
-            <li key={b.key}>
-              {b.name}: {b.share_at_home === 1 ? "at home" : b.share_at_home > 0 ? "some at home, buy more" : "to buy"}
-              {b.share_at_home > 0 &&
-                b.days_left !== null &&
-                b.days_left <= 7 &&
-                `, ${daysLeft(b.days_left)} left, an estimate`}
-            </li>
-          ))}
-        </ul>
-      </div>
     </div>
   );
 }

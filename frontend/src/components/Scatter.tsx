@@ -12,7 +12,7 @@ const PLACES = [
   [94, 19, 34, 0.5],
   [2, 42, 28, 0.4],
   [97, 46, 50, 1],
-  [5, 72, 40, 0.7],
+  [2, 74, 40, 0.7],
   [95, 74, 28, 0.4],
   [14, 90, 50, 1],
   [30, 100, 26, 0.4],
@@ -25,7 +25,7 @@ const PLACES = [
 type Props = { bowls: Bowl[]; x: MotionValue<number>; y: MotionValue<number> };
 
 /** On a phone these would lie under the words. */
-const WIDE_ONLY = new Set([1, 2, 9, 10, 11]);
+const WIDE_ONLY = new Set([1, 2, 9, 10, 11, 13]);
 
 /** Pieces of the food on the thali, lying on the wall around it. They are only decoration. */
 export function Scatter({ bowls, x, y }: Props) {

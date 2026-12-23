@@ -36,3 +36,16 @@ export function mealAt(hour: number): string {
   if (hour >= 16 && hour < 18) return "a snack";
   return "dinner";
 }
+
+export const rupees = (amount: number) => `₹${Math.round(amount).toLocaleString("en-IN")}`;
+
+/** 1500 g is easier to read as 1.5 kg. */
+export function kitchenAmount(qty: number, unit: string): string {
+  const large = unit === "g" ? "kg" : unit === "ml" ? "litres" : null;
+  if (large && qty >= 1000) {
+    const many = Math.round(qty / 10) / 100;
+    return `${many.toLocaleString("en-IN")} ${many === 1 && large === "litres" ? "litre" : large}`;
+  }
+  if (unit === "piece") return `${amount(qty, unit)} ${qty === 1 ? "piece" : "pieces"}`;
+  return amount(qty, unit);
+}

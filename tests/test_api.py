@@ -3,43 +3,17 @@
 import json
 from uuid import uuid4
 
-import httpx
 import pytest
-from langgraph.checkpoint.memory import InMemorySaver
 from sqlalchemy import select
 
-from backend.api.app import app, the_checkpointer, the_kitchen, the_models
+from backend.api.app import app
+from backend.api.shared import the_models
 from backend.db.models import ShoppingItem
 from backend.mcp_servers.recipes import bowls_for
-from data import sample_kitchen
 from tests.test_agent import ScriptedModel, model, turn
-from tests.test_mcp_servers import TODAY, kitchen_for, recipe_id
 from tests.test_safety_flow import say
 
 CHAT = "test-chat-1"
-
-
-@pytest.fixture
-def kitchen(connection):
-    return kitchen_for(connection, sample_kitchen.reset(connection, TODAY))
-
-
-@pytest.fixture
-def ids(connection):
-    return lambda *slugs: [recipe_id(connection, slug) for slug in slugs]
-
-
-@pytest.fixture
-def client(kitchen):
-    saver = InMemorySaver()
-    app.dependency_overrides = {
-        the_kitchen: lambda: kitchen,
-        the_checkpointer: lambda: saver,
-        the_models: lambda: (model(), None),
-    }
-    transport = httpx.ASGITransport(app=app, raise_app_exceptions=False)
-    yield httpx.AsyncClient(transport=transport, base_url="http://localhost")
-    app.dependency_overrides = {}
 
 
 async def stream(client, *turns, request="Dinner?", fake=None):
@@ -136,7 +110,10 @@ async def test_bad_input_is_refused(client, body):
 
 async def test_a_recipe_is_scaled_to_who_is_eating(client, ids):
     [rajma] = ids("rajma")
-    assert (await client.get(f"/api/recipes/{rajma}")).json()["servings"] == 4
+    found = (await client.get(f"/api/recipes/{rajma}")).json()
+    assert found["recipe"]["servings"] == 4
+    doubled = (await client.get(f"/api/recipes/{rajma}?servings=8")).json()["recipe"]
+    assert doubled["ingredients"][0]["qty"] == found["recipe"]["ingredients"][0]["qty"] * 2
     assert (await client.get("/api/recipes/99999999")).status_code == 404
 
 

@@ -6,7 +6,9 @@ import { steady, wallFor } from "./look";
 import { amount, ingredientName, mealAt, minutes, useBy } from "./words";
 
 test("events survive being cut anywhere, even inside a Hindi letter", async () => {
-  const bytes = new TextEncoder().encode('event: problem\r\ndata: {"message":"दही नहीं"}\r\n\r\n: ping\r\n\r\nevent: retry\r\ndata: {}\r\n\r\n');
+  const bytes = new TextEncoder().encode(
+    'event: problem\r\ndata: {"message":"दही नहीं"}\r\n\r\n: ping\r\n\r\nevent: retry\r\ndata: {}\r\n\r\n',
+  );
   for (const size of [1, 2, 3, 7, 1000]) {
     const body = new ReadableStream<Uint8Array>({
       start(control) {

@@ -4,7 +4,7 @@ import { useEffect, useId, useRef } from "react";
 
 import type { Bowl } from "../lib/api";
 import { useStill } from "../lib/still";
-import { Food } from "./Food";
+import { DaysLeft, Food } from "./Food";
 
 const MOST = 8;
 const ORBIT = 194;
@@ -227,24 +227,6 @@ function BowlOnPlate({ bowl, steel }: { bowl: Bowl; steel: string }) {
       {have > 0 && have < 1 && <circle r="50" fill="none" stroke="#4b5652" strokeWidth="2.5" strokeDasharray="7 7" />}
       {have > 0 && bowl.days_left !== null && bowl.days_left <= 7 && <DaysLeft days={bowl.days_left} />}
     </g>
-  );
-}
-
-function DaysLeft({ days }: { days: number }) {
-  const share = Math.max(days, 0.35) / 7;
-  const color = days <= 1 ? "#b83220" : days <= 3 ? "#dd9a0c" : "#2c7536";
-  return (
-    <motion.circle
-      r="57"
-      fill="none"
-      stroke={color}
-      strokeWidth="5"
-      strokeLinecap="round"
-      initial={{ pathLength: 0 }}
-      animate={{ pathLength: share }}
-      transition={{ duration: 1.1, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
-      transform="rotate(-90)"
-    />
   );
 }
 

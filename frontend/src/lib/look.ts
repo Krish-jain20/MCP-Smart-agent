@@ -139,6 +139,14 @@ export function lookOf(key: string, section: string | null): Look {
 
 export type Wall = "peacock" | "leaf" | "chilli" | "aubergine";
 
+/** The same colours as in index.css. */
+export const WALLS: Record<Wall, string> = {
+  peacock: "#0b4648",
+  leaf: "#1b5230",
+  chilli: "#86241c",
+  aubergine: "#532346",
+};
+
 /**
  * The painted wall behind the thali takes its colour from the most colourful food on it. Yellow and
  * orange food gets aubergine, because a dark yellow is only brown.
@@ -154,7 +162,8 @@ export function wallFor(foods: { key: string; section: string }[]): Wall {
     const range = most - Math.min(r, g, b);
     // Rice, curd and flour are nearly white, so they have no say.
     if (range / most < 0.35) continue;
-    const hue = most === r ? (60 * (g - b)) / range : most === g ? 120 + (60 * (b - r)) / range : 240 + (60 * (r - g)) / range;
+    const hue =
+      most === r ? (60 * (g - b)) / range : most === g ? 120 + (60 * (b - r)) / range : 240 + (60 * (r - g)) / range;
     const wall = hue < 24 ? "chilli" : hue < 65 ? "aubergine" : hue < 170 ? "leaf" : "aubergine";
     votes[wall] += range / most;
   }

@@ -129,7 +129,7 @@ const PARTS = [
 ] as const;
 
 /** How the time divides between preparing, cooking and waiting. */
-function TimeBar({ minutes: time }: { minutes: Dish["facts"]["minutes"] }) {
+export function TimeBar({ minutes: time }: { minutes: Dish["facts"]["minutes"] }) {
   const parts = PARTS.filter((p) => time[p.name] > 0);
   return (
     <div className="mt-3">
@@ -177,10 +177,10 @@ function Bowls({ dish }: { dish: Dish }) {
   );
 }
 
-function FullRecipe({ recipe }: { recipe: Recipe }) {
+export function FullRecipe({ recipe }: { recipe: Recipe }) {
   return (
     <div className="mt-5 border-t border-line pt-5">
-      <h4 className="font-semibold">For {recipe.servings}</h4>
+      <h4 className="font-semibold">Ingredients for {recipe.servings}</h4>
       <ul className="mt-2 grid gap-x-8 sm:grid-cols-2">
         {recipe.ingredients.map((line, i) => (
           <li key={i} className="flex justify-between gap-4 border-b border-line py-2 text-sm">

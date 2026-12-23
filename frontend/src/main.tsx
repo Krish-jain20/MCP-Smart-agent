@@ -5,10 +5,10 @@ import "./index.css";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
-import { Cook } from "./pages/Cook";
+import { App } from "./App";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <Cook />
+    <App />
   </StrictMode>,
 );

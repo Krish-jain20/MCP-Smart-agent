@@ -1,9 +1,20 @@
-import { memo } from "react";
+import { motion } from "motion/react";
+import { memo, useId } from "react";
 
+import type { Bowl } from "../lib/api";
 import { lookOf, shade, steady } from "../lib/look";
 
 /** What is inside one bowl, drawn in a circle of radius 46 around 0,0. */
-export const Food = memo(function Food({ food, section }: { food: string; section: string | null }) {
+export const Food = memo(function Food({
+  food,
+  section,
+  small = false,
+}: {
+  food: string;
+  section: string | null;
+  /** Fewer, larger pieces, for a bowl too small to show more. */
+  small?: boolean;
+}) {
   const { texture, color } = lookOf(food, section);
   const next = steady(food);
   const base = <circle r="46" fill={shade(color, texture === "liquid" ? 0 : -0.22)} />;
@@ -31,7 +42,7 @@ export const Food = memo(function Food({ food, section }: { food: string; sectio
         <circle r="38" cx="-2" cy="-2" fill={shade(color, -0.08)} />
         <circle r="28" cx="-5" cy="-6" fill={color} />
         <circle r="14" cx="-9" cy="-11" fill={shade(color, 0.22)} />
-        {Array.from({ length: 34 }, (_, i) => {
+        {Array.from({ length: small ? 10 : 34 }, (_, i) => {
           const [x, y] = inside(next, 42);
           return <circle key={i} cx={x} cy={y} r="1.3" fill={shade(color, next() > 0.5 ? 0.35 : -0.35)} />;
         })}
@@ -39,7 +50,10 @@ export const Food = memo(function Food({ food, section }: { food: string; sectio
     );
   }
 
-  const count = { leaf: 30, grain: 92, round: 34, piece: 26 }[texture];
+  const count = (small ? { leaf: 12, grain: 30, round: 14, piece: 11 } : { leaf: 30, grain: 92, round: 34, piece: 26 })[
+    texture
+  ];
+  const grow = small ? " scale(1.6)" : "";
   return (
     <g>
       {base}
@@ -47,7 +61,7 @@ export const Food = memo(function Food({ food, section }: { food: string; sectio
         const [x, y] = inside(next, texture === "grain" ? 42 : 36);
         const turn = Math.round(next() * 360);
         const fill = shade(color, next() * 0.42 - 0.18);
-        const at = `translate(${x} ${y}) rotate(${turn})`;
+        const at = `translate(${x} ${y}) rotate(${turn})${grow}`;
         if (texture === "leaf") {
           return (
             <g key={i} transform={at}>
@@ -63,7 +77,7 @@ export const Food = memo(function Food({ food, section }: { food: string; sectio
         }
         if (texture === "round") {
           return (
-            <g key={i} transform={`translate(${x} ${y})`}>
+            <g key={i} transform={`translate(${x} ${y})${grow}`}>
               <circle r="8" fill={fill} stroke={shade(color, -0.35)} strokeWidth="0.6" />
               <circle cx="-2.4" cy="-2.6" r="2.2" fill={shade(color, 0.55)} opacity="0.7" />
             </g>
@@ -146,28 +160,90 @@ export function Bit({ food, section }: { food: string; section: string | null })
   );
 }
 
-/** A small bowl for lists: full if it is at home, dashed if it has to be bought. */
-export function SmallBowl({
-  food,
-  section,
-  have = 1,
-  size = 36,
-}: {
+/** How many of the next seven days it should last. Always an estimate. */
+export function DaysLeft({ days }: { days: number }) {
+  const share = Math.max(days, 0.35) / 7;
+  const color = days <= 1 ? "#d8452e" : days <= 3 ? "#dd9a0c" : "#2c7536";
+  return (
+    <motion.circle
+      r="57"
+      fill="none"
+      stroke={color}
+      strokeWidth="5"
+      strokeLinecap="round"
+      initial={{ pathLength: 0 }}
+      animate={{ pathLength: share }}
+      transition={{ duration: 1.1, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
+      transform="rotate(-90)"
+    />
+  );
+}
+
+type SmallBowlProps = {
   food: string;
   section: string | null;
   have?: number;
   size?: number;
-}) {
+  /** Draws the ring, if it is a week or less. */
+  days?: number | null;
+  /** Takes the width of what it is in, instead of `size`. */
+  fluid?: boolean;
+};
+
+/** A small bowl for lists: full if it is at home, dashed if it has to be bought. */
+export function SmallBowl({ food, section, have = 1, size = 36, days = null, fluid = false }: SmallBowlProps) {
   return (
-    <svg viewBox="-54 -54 108 108" width={size} height={size} className="shrink-0" aria-hidden="true">
+    <svg
+      viewBox="-60 -60 120 120"
+      width={fluid ? "100%" : size}
+      height={fluid ? undefined : size}
+      className="shrink-0"
+      aria-hidden="true"
+    >
       {have > 0 ? (
         <>
-          <circle r="54" fill="#98a29f" />
-          <Food food={food} section={section} />
+          <circle r="53" fill="#98a29f" />
+          <Food food={food} section={section} small />
+          {days !== null && days >= 0 && days <= 7 && <DaysLeft days={days} />}
         </>
       ) : (
         <circle r="49" fill="none" stroke="#5c6763" strokeWidth="5" strokeDasharray="13 12" />
       )}
+    </svg>
+  );
+}
+
+/** A thali seen from further away, for a list of dishes. */
+export function SmallThali({ bowls, className }: { bowls: Bowl[]; className?: string }) {
+  const shown = bowls.slice(0, 6);
+  const id = useId();
+  return (
+    <svg viewBox="-150 -150 300 300" className={className} aria-hidden="true">
+      <defs>
+        <linearGradient id={id} x1="0.2" y1="0" x2="0.8" y2="1">
+          <stop offset="0" stopColor="#ffffff" />
+          <stop offset="1" stopColor="#aab3b0" />
+        </linearGradient>
+      </defs>
+      <circle r="146" cy="5" fill="#000" opacity="0.25" />
+      <circle r="146" fill="#8b9592" />
+      <circle r="140" fill={`url(#${id})`} />
+      {shown.map((bowl, i) => {
+        const angle = (i / shown.length) * Math.PI * 2 - Math.PI / 2;
+        const at = `translate(${round(Math.cos(angle) * 84)} ${round(Math.sin(angle) * 84)}) scale(0.74)`;
+        return (
+          <g key={bowl.key} transform={at}>
+            {bowl.share_at_home > 0 ? (
+              <>
+                <circle r="53" fill="#98a29f" />
+                <Food food={bowl.key} section={bowl.section} small />
+              </>
+            ) : (
+              <circle r="47" fill="none" stroke="#4b5652" strokeWidth="4" strokeDasharray="11 10" />
+            )}
+          </g>
+        );
+      })}
     </svg>
   );
 }
