@@ -9,7 +9,7 @@ from sqlalchemy import Connection, delete, insert, select, update
 from backend.db.models import Base, ChangeHistory
 
 
-def _plain(row: Any) -> dict[str, Any]:
+def as_json(row: Any) -> dict[str, Any]:
     """A row as JSON. Dates and decimals become text, which loses nothing."""
     return json.loads(json.dumps(dict(row._mapping), default=str))
 
@@ -48,19 +48,19 @@ class Changes:
         row = self.connection.execute(
             insert(table).values(family_id=self.family_id, **values).returning(*table.c)
         ).one()
-        self._record(table, row.id, "insert", None, _plain(row))
+        self._record(table, row.id, "insert", None, as_json(row))
         return row.id
 
     def update(self, model: type[Base], row_id: int, **values: Any) -> None:
         table = model.__table__
-        before = _plain(self._find(table, row_id))
+        before = as_json(self._find(table, row_id))
         row = self.connection.execute(
             update(table).where(table.c.id == row_id).values(**values).returning(*table.c)
         ).one()
-        self._record(table, row_id, "update", before, _plain(row))
+        self._record(table, row_id, "update", before, as_json(row))
 
     def delete(self, model: type[Base], row_id: int) -> None:
         table = model.__table__
-        before = _plain(self._find(table, row_id))
+        before = as_json(self._find(table, row_id))
         self.connection.execute(delete(table).where(table.c.id == row_id))
         self._record(table, row_id, "delete", before, None)

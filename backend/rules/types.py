@@ -114,5 +114,22 @@ class Limits:
     # Things to avoid that match nothing we know. Ask about them; never drop them.
     unrecognised: tuple[str, ...] = field(default=())
 
+    def then(self, newer: "Limits") -> "Limits":
+        """These limits, and what the person said next in the same chat.
+
+        A new time or budget replaces the old one. Things to avoid only ever add up, so that an
+        allergy named once is not forgotten.
+        """
+        money = newer if newer.max_rupees is not None else self
+        return Limits(
+            max_minutes=self.max_minutes if newer.max_minutes is None else newer.max_minutes,
+            max_rupees=money.max_rupees,
+            per_person=money.per_person,
+            avoid_allergens=self.avoid_allergens | newer.avoid_allergens,
+            avoid_ingredients=self.avoid_ingredients | newer.avoid_ingredients,
+            diets=self.diets | newer.diets,
+            unrecognised=tuple(dict.fromkeys(self.unrecognised + newer.unrecognised)),
+        )
+
 
 Ingredients = Mapping[str, Ingredient]

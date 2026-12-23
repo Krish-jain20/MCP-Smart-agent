@@ -2,12 +2,12 @@
 
 import argparse
 import os
-from collections.abc import Callable
-from contextlib import AbstractContextManager
-from dataclasses import dataclass, field
+from collections.abc import Callable, Iterator
+from contextlib import AbstractContextManager, contextmanager
+from dataclasses import dataclass, field, replace
 from datetime import date, datetime
 from typing import Annotated, Any
-from uuid import uuid4
+from uuid import UUID, uuid4
 from zoneinfo import ZoneInfo
 
 from fastmcp import FastMCP
@@ -58,6 +58,8 @@ class Kitchen:
     begin: Callable[[], AbstractContextManager[Connection]]
     family_id: int
     today: Callable[[], date] = field(default=_local_today)
+    # Changes that share a batch are undone together. If empty, each tool call is its own.
+    batch: UUID | None = None
 
     @classmethod
     def of(cls, engine: Engine, family_id: int) -> "Kitchen":
@@ -71,7 +73,31 @@ class Kitchen:
         connection.execute(
             select(Family.id).where(Family.id == self.family_id).with_for_update()
         ).one()
-        return Changes(connection, self.family_id, uuid4())
+        return Changes(connection, self.family_id, self.batch or uuid4())
+
+    @contextmanager
+    def together(self, *, keep: bool, batch: UUID | None = None) -> Iterator["Kitchen"]:
+        """The same kitchen, where several tool calls succeed or fail as one.
+
+        With `keep=False` nothing is saved, which shows exactly what the calls would do.
+        """
+        with self.begin() as connection:
+            outer = connection.begin_nested()
+
+            @contextmanager
+            def begin() -> Iterator[Connection]:
+                with connection.begin_nested():
+                    yield connection
+
+            try:
+                yield replace(self, begin=begin, batch=batch)
+            except BaseException:
+                outer.rollback()
+                raise
+            if keep:
+                outer.commit()
+            else:
+                outer.rollback()
 
 
 def make_server(name: str, instructions: str) -> FastMCP:
