@@ -1,0 +1,143 @@
+{
+  "slug": "mexican-rice",
+  "title": "Mexican rice",
+  "aliases": ["arroz rojo"],
+  "cuisine": "Mexican",
+  "meal": ["lunch", "dinner", "tiffin"],
+  "moods": ["party"],
+  "minutes": {
+    "prep": 10,
+    "cook": 30,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "basmati_rice",
+      "text": "1 1/4 cups (250 g) long grain rice",
+      "qty": 250,
+      "unit": "g",
+      "prep": "rinsed and drained",
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "2 tbsp oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 onion",
+      "qty": 110,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "3 garlic cloves",
+      "qty": 12,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato_puree",
+      "text": "150 g tomato puree",
+      "qty": 150,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "450 ml hot water",
+      "qty": 450,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "carrot",
+      "text": "1 carrot",
+      "qty": 70,
+      "unit": "g",
+      "prep": "finely diced",
+      "optional": false
+    },
+    {
+      "ingredient": "green_peas",
+      "text": "1/2 cup peas",
+      "qty": 75,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_powder",
+      "text": "1 tsp ground cumin",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "red_chilli_powder",
+      "text": "1/2 tsp chilli powder",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 7,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "a handful of coriander leaves",
+      "qty": 10,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Fry the rice in the oil, stirring, until it turns golden.",
+      "timer_seconds": 360
+    },
+    {
+      "text": "Add the onion and garlic and soften.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Add the cumin, chilli powder, salt and tomato puree.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Add the hot water, carrot and peas, bring to the boil, cover and cook on low heat until the water is gone.",
+      "timer_seconds": 960
+    },
+    {
+      "text": "Rest off the heat, then fluff and top with coriander leaves.",
+      "timer_seconds": 300
+    }
+  ],
+  "tips": [],
+  "storage": "Cool quickly, refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

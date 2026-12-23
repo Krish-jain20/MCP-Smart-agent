@@ -1,0 +1,171 @@
+{
+  "slug": "egg-curry",
+  "title": "Bengali egg curry",
+  "aliases": ["dimer dalna"],
+  "cuisine": "East Indian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["comfort", "quick"],
+  "minutes": {
+    "prep": 15,
+    "cook": 40,
+    "wait": 0
+  },
+  "spice": 2,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "text": "6 eggs",
+      "qty": 6,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "potato",
+      "text": "2 medium potatoes",
+      "qty": 250,
+      "unit": "g",
+      "prep": "halved",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "2 onions",
+      "qty": 200,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "2 tomatoes",
+      "qty": 180,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "3 garlic cloves",
+      "qty": 12,
+      "unit": "g",
+      "prep": "crushed",
+      "optional": false
+    },
+    {
+      "ingredient": "ginger",
+      "text": "1 inch ginger",
+      "qty": 10,
+      "unit": "g",
+      "prep": "grated",
+      "optional": false
+    },
+    {
+      "ingredient": "mustard_oil",
+      "text": "2 1/2 tbsp mustard oil",
+      "qty": 40,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "bay_leaf",
+      "text": "1 bay leaf",
+      "qty": 1,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_powder",
+      "text": "1 tsp cumin powder",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "3/4 tsp turmeric",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "red_chilli_powder",
+      "text": "1 tsp red chilli powder",
+      "qty": 2.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garam_masala",
+      "text": "1/2 tsp garam masala",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1/2 tsp sugar",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 8,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "350 ml water",
+      "qty": 350,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Boil the eggs until the yolks are firm and cooked through, then cool, peel and score them lightly.",
+      "timer_seconds": 600
+    },
+    {
+      "text": "Heat the mustard oil until it just smokes. Brown the eggs and potatoes with a pinch of the turmeric and set aside.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Add the bay leaf, onions and sugar and fry until golden.",
+      "timer_seconds": 420
+    },
+    {
+      "text": "Add the garlic, ginger, tomatoes, cumin powder, chilli powder, remaining turmeric and salt. Cook until the oil separates.",
+      "timer_seconds": 360
+    },
+    {
+      "text": "Add the potatoes and water, cover and simmer until tender.",
+      "timer_seconds": 600
+    },
+    {
+      "text": "Add the eggs and garam masala and simmer.",
+      "timer_seconds": 180
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "tom-yum-prawns",
+  "title": "Tom yum with prawns",
+  "aliases": ["tom yum goong", "hot and sour prawn soup"],
+  "cuisine": "Thai",
+  "meal": ["lunch", "dinner"],
+  "moods": ["rainy", "light"],
+  "minutes": {
+    "prep": 15,
+    "cook": 20,
+    "wait": 0
+  },
+  "spice": 3,
+  "difficulty": "medium",
+  "equipment": ["stove"],
+  "servings": 3,
+  "ingredients": [
+    {
+      "ingredient": "prawns",
+      "text": "300 g prawns",
+      "qty": 300,
+      "unit": "g",
+      "prep": "peeled and cleaned",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "1 litre water",
+      "qty": 1000,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "lemongrass",
+      "text": "3 stalks lemongrass",
+      "qty": 45,
+      "unit": "g",
+      "prep": "bruised and cut",
+      "optional": false
+    },
+    {
+      "ingredient": "galangal",
+      "text": "6 slices galangal",
+      "qty": 20,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "makrut_lime_leaves",
+      "text": "6 makrut lime leaves",
+      "qty": 6,
+      "unit": "piece",
+      "prep": "torn",
+      "optional": false
+    },
+    {
+      "ingredient": "mushroom",
+      "text": "150 g mushrooms",
+      "qty": 150,
+      "unit": "g",
+      "prep": "halved",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "2 tomatoes",
+      "qty": 180,
+      "unit": "g",
+      "prep": "in wedges",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "3 green chillies",
+      "qty": 12,
+      "unit": "g",
+      "prep": "crushed",
+      "optional": false
+    },
+    {
+      "ingredient": "fish_sauce",
+      "text": "2 1/2 tbsp fish sauce",
+      "qty": 40,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1 tsp sugar",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1 1/2 limes",
+      "qty": 1.5,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "a handful of coriander leaves",
+      "qty": 10,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Simmer the water with the lemongrass, galangal and lime leaves.",
+      "timer_seconds": 600
+    },
+    {
+      "text": "Add the mushrooms, tomatoes and chillies and simmer.",
+      "timer_seconds": 240
+    },
+    {
+      "text": "Add the prawns and cook until pink, curled and cooked through.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Take off the heat. Stir in the fish sauce, sugar and lime juice.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Top with the coriander leaves. Leave the lemongrass, galangal and lime leaves in the bowl uneaten.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate within 2 hours and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

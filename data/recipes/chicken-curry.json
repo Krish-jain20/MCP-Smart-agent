@@ -1,0 +1,191 @@
+{
+  "slug": "chicken-curry",
+  "title": "Chicken curry",
+  "aliases": ["murgh masala"],
+  "cuisine": "North Indian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["comfort", "weekend"],
+  "minutes": {
+    "prep": 15,
+    "cook": 40,
+    "wait": 0
+  },
+  "spice": 2,
+  "difficulty": "medium",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "chicken_curry_cut",
+      "text": "750 g chicken, curry cut",
+      "qty": 750,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "curd",
+      "text": "100 g curd",
+      "qty": 100,
+      "unit": "g",
+      "prep": "whisked",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "2 large onions",
+      "qty": 250,
+      "unit": "g",
+      "prep": "finely sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "2 large tomatoes",
+      "qty": 200,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "5 garlic cloves",
+      "qty": 20,
+      "unit": "g",
+      "prep": "crushed",
+      "optional": false
+    },
+    {
+      "ingredient": "ginger",
+      "text": "1 1/2 inch ginger",
+      "qty": 15,
+      "unit": "g",
+      "prep": "grated",
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "2 1/2 tbsp oil",
+      "qty": 40,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "bay_leaf",
+      "text": "1 bay leaf",
+      "qty": 1,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "clove",
+      "text": "3 cloves",
+      "qty": 3,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "green_cardamom",
+      "text": "3 green cardamom pods",
+      "qty": 3,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/2 tsp turmeric",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "red_chilli_powder",
+      "text": "2 tsp red chilli powder",
+      "qty": 5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_powder",
+      "text": "1 tbsp coriander powder",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garam_masala",
+      "text": "1 tsp garam masala",
+      "qty": 2.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "qty": 9,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "1 cup water",
+      "qty": 250,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "a handful of coriander leaves",
+      "qty": 10,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix the chicken with the curd, turmeric and half the salt.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Heat the oil with the bay leaf, cloves and cardamom, then fry the onions until deep brown.",
+      "timer_seconds": 720
+    },
+    {
+      "text": "Add the garlic and ginger and stir.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Add the tomatoes, chilli powder, coriander powder and remaining salt and cook until the oil separates.",
+      "timer_seconds": 420
+    },
+    {
+      "text": "Add the chicken and fry on high heat until it is no longer pink outside.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Add the water, cover and simmer until the chicken is cooked through, with no pink near the bone and clear juices.",
+      "timer_seconds": 1200
+    },
+    {
+      "text": "Stir in the garam masala and top with coriander leaves.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Do not rinse raw chicken. It spreads germs around the sink."],
+  "storage": "Refrigerate within 2 hours and use within 2 days",
+  "source": "hand-checked",
+  "source_url": null,
+  "licence": "own",
+  "verified": true
+}

@@ -1,0 +1,167 @@
+{
+  "slug": "palak-paneer",
+  "title": "Palak paneer",
+  "aliases": ["saag paneer"],
+  "cuisine": "North Indian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["comfort", "rainy"],
+  "minutes": {
+    "prep": 10,
+    "cook": 20,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["stove", "blender"],
+  "servings": 2,
+  "ingredients": [
+    {
+      "ingredient": "spinach",
+      "text": "250 g spinach",
+      "qty": 250,
+      "unit": "g",
+      "prep": "washed",
+      "optional": false
+    },
+    {
+      "ingredient": "paneer",
+      "text": "200 g paneer",
+      "qty": 200,
+      "unit": "g",
+      "prep": "cut into cubes",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 medium onion",
+      "qty": 100,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "1 medium tomato",
+      "qty": 90,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "3 garlic cloves",
+      "qty": 12,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "ginger",
+      "text": "1 small piece ginger",
+      "qty": 5,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "1 green chilli",
+      "qty": 4,
+      "unit": "g",
+      "prep": "slit",
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "1 tbsp oil",
+      "qty": 15,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_seeds",
+      "text": "1 tsp cumin seeds",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/4 tsp turmeric",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garam_masala",
+      "text": "3/4 tsp garam masala",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "qty": 5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cream",
+      "text": "2 tbsp fresh cream",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": true
+    },
+    {
+      "ingredient": "water",
+      "text": "1/3 cup water",
+      "qty": 80,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Bring a pan of water to the boil, add the spinach and blanch until just wilted.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Lift the spinach into cold water, drain well and blend with the green chilli to a smooth paste.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Heat the oil in a pan. Add the cumin seeds and let them crackle, then fry the onion until golden.",
+      "timer_seconds": 420
+    },
+    {
+      "text": "Add the garlic and ginger and stir until the raw smell goes.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Add the tomato, turmeric and salt and cook until soft and pulpy.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Stir in the spinach paste and the measured water and simmer gently.",
+      "timer_seconds": 240
+    },
+    {
+      "text": "Add the paneer and garam masala and warm through. Stir in the cream if using.",
+      "timer_seconds": 120
+    }
+  ],
+  "tips": ["Cool the spinach quickly to keep it green.", "Soak the paneer in warm water for 10 minutes if it feels firm."],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "hand-checked",
+  "source_url": null,
+  "licence": "own",
+  "verified": true
+}

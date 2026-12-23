@@ -1,0 +1,175 @@
+{
+  "slug": "gobi-manchurian",
+  "title": "Gobi manchurian",
+  "aliases": ["cauliflower manchurian"],
+  "cuisine": "Indo-Chinese",
+  "meal": ["snack", "dinner"],
+  "moods": ["party", "weekend"],
+  "minutes": {
+    "prep": 20,
+    "cook": 25,
+    "wait": 0
+  },
+  "spice": 2,
+  "difficulty": "medium",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "cauliflower",
+      "text": "1 medium cauliflower",
+      "qty": 500,
+      "unit": "g",
+      "prep": "cut into florets",
+      "optional": false
+    },
+    {
+      "ingredient": "maida",
+      "text": "2/3 cup maida",
+      "qty": 80,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cornflour",
+      "text": "6 tbsp cornflour",
+      "qty": 50,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "200 ml water",
+      "qty": 200,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "300 ml oil",
+      "qty": 300,
+      "unit": "ml",
+      "prep": "for frying, most is left over",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "5 garlic cloves",
+      "qty": 20,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "ginger",
+      "text": "1 inch ginger",
+      "qty": 10,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "2 green chillies",
+      "qty": 8,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "capsicum",
+      "text": "1/2 capsicum",
+      "qty": 60,
+      "unit": "g",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "spring_onion",
+      "text": "3 spring onions",
+      "qty": 45,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "soy_sauce",
+      "text": "5 tsp soy sauce",
+      "qty": 25,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "chilli_sauce",
+      "text": "4 tsp red chilli sauce",
+      "qty": 20,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "tomato_ketchup",
+      "text": "2 tbsp ketchup",
+      "qty": 30,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "vinegar",
+      "text": "1 tsp vinegar",
+      "qty": 5,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "qty": 5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Blanch the cauliflower in salted boiling water, then drain and pat dry.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Whisk the maida, most of the cornflour, the salt and about 150 ml of the water to a coating batter.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Heat the oil, dip the florets and fry in batches until crisp and golden. Drain.",
+      "timer_seconds": 360
+    },
+    {
+      "text": "In a wok, heat 2 tablespoons of the oil. Add the garlic, ginger and green chillies.",
+      "timer_seconds": 40
+    },
+    {
+      "text": "Add the capsicum, soy sauce, chilli sauce, ketchup and vinegar.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Mix the remaining cornflour with the remaining water, stir in and cook until glossy.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Toss in the cauliflower and top with the spring onions.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Best eaten fresh",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

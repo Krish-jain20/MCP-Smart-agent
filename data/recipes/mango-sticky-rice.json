@@ -1,0 +1,107 @@
+{
+  "slug": "mango-sticky-rice",
+  "title": "Mango sticky rice",
+  "aliases": ["khao niao mamuang"],
+  "cuisine": "Thai",
+  "meal": ["dessert"],
+  "moods": ["summer", "festive"],
+  "minutes": {
+    "prep": 10,
+    "cook": 35,
+    "wait": 240
+  },
+  "spice": 0,
+  "difficulty": "medium",
+  "equipment": ["steamer", "stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "sticky_rice",
+      "text": "1 cup (200 g) sticky rice",
+      "qty": 200,
+      "unit": "g",
+      "prep": "soaked",
+      "optional": false
+    },
+    {
+      "ingredient": "mango",
+      "text": "2 ripe mangoes",
+      "qty": 2,
+      "unit": "piece",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "coconut_milk",
+      "text": "350 ml coconut milk",
+      "qty": 350,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1/3 cup sugar",
+      "qty": 70,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1/3 tsp salt",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cornflour",
+      "text": "1 tsp cornflour",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sesame_seeds",
+      "text": "2 tsp sesame seeds",
+      "qty": 5,
+      "unit": "g",
+      "prep": "toasted",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soak the sticky rice in water for at least 4 hours, then drain.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Steam the rice in a lined steamer until tender.",
+      "timer_seconds": 1200
+    },
+    {
+      "text": "Warm 250 ml of the coconut milk with the sugar and most of the salt until dissolved. Do not boil.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Pour the warm coconut milk over the hot rice, stir, cover and leave to absorb.",
+      "timer_seconds": 600
+    },
+    {
+      "text": "Mix the cornflour with the remaining coconut milk and salt and heat until it thickens.",
+      "timer_seconds": 90
+    },
+    {
+      "text": "Serve the rice with the mangoes, the sauce and the sesame seeds.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Best eaten fresh. Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

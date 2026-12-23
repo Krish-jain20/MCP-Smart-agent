@@ -1,0 +1,155 @@
+{
+  "slug": "veg-fried-rice",
+  "title": "Veg fried rice",
+  "aliases": ["vegetable fried rice"],
+  "cuisine": "Indo-Chinese",
+  "meal": ["lunch", "dinner", "tiffin"],
+  "moods": ["quick"],
+  "minutes": {
+    "prep": 15,
+    "cook": 25,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 3,
+  "ingredients": [
+    {
+      "ingredient": "basmati_rice",
+      "text": "1 cup (200 g) basmati rice",
+      "qty": 200,
+      "unit": "g",
+      "prep": "rinsed",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "400 ml water",
+      "qty": 400,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "2 tbsp oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "3 garlic cloves",
+      "qty": 12,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "spring_onion",
+      "text": "3 spring onions",
+      "qty": 45,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "carrot",
+      "text": "1 carrot",
+      "qty": 70,
+      "unit": "g",
+      "prep": "finely diced",
+      "optional": false
+    },
+    {
+      "ingredient": "french_beans",
+      "text": "10 french beans",
+      "qty": 60,
+      "unit": "g",
+      "prep": "finely sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "capsicum",
+      "text": "1/2 capsicum",
+      "qty": 60,
+      "unit": "g",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "cabbage",
+      "text": "1 cup cabbage",
+      "qty": 80,
+      "unit": "g",
+      "prep": "shredded",
+      "optional": false
+    },
+    {
+      "ingredient": "soy_sauce",
+      "text": "4 tsp soy sauce",
+      "qty": 20,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "vinegar",
+      "text": "1 tsp vinegar",
+      "qty": 5,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "black_pepper",
+      "text": "1/2 tsp black pepper",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in the water until just done, then spread it out to cool.",
+      "timer_seconds": 720
+    },
+    {
+      "text": "Heat the oil in a wok on high heat. Add the garlic and the white parts of the spring onions.",
+      "timer_seconds": 30
+    },
+    {
+      "text": "Add the carrot and beans and stir-fry.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Add the capsicum and cabbage and stir-fry so they stay crunchy.",
+      "timer_seconds": 90
+    },
+    {
+      "text": "Add the rice, soy sauce, vinegar, pepper and salt and toss until hot.",
+      "timer_seconds": 150
+    },
+    {
+      "text": "Top with the green parts of the spring onions.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Cold leftover rice works even better. Use rice that went into the fridge soon after cooking."],
+  "storage": "Cool quickly, refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

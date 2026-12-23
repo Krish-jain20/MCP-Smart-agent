@@ -1,0 +1,183 @@
+{
+  "slug": "vegetable-sambar",
+  "title": "Vegetable sambar",
+  "aliases": ["sambhar"],
+  "cuisine": "South Indian",
+  "meal": ["breakfast", "lunch", "dinner"],
+  "moods": ["comfort", "rainy"],
+  "minutes": {
+    "prep": 15,
+    "cook": 35,
+    "wait": 0
+  },
+  "spice": 2,
+  "difficulty": "medium",
+  "equipment": ["stove", "pressure cooker"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "toor_dal",
+      "text": "3/4 cup (150 g) toor dal",
+      "qty": 150,
+      "unit": "g",
+      "prep": "rinsed",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "900 ml water",
+      "qty": 900,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "drumstick",
+      "text": "2 drumsticks",
+      "qty": 120,
+      "unit": "g",
+      "prep": "cut into pieces",
+      "optional": false
+    },
+    {
+      "ingredient": "carrot",
+      "text": "1 carrot",
+      "qty": 70,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 onion",
+      "qty": 110,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "1 tomato",
+      "qty": 90,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "tamarind_paste",
+      "text": "1 tbsp tamarind paste",
+      "qty": 15,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sambar_powder",
+      "text": "2 tbsp sambar powder",
+      "qty": 12,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/2 tsp turmeric",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "jaggery",
+      "text": "1 tsp jaggery",
+      "qty": 5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "qty": 9,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coconut_oil",
+      "text": "1 tbsp coconut oil",
+      "qty": 15,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "mustard_seeds",
+      "text": "1 tsp mustard seeds",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "fenugreek_seeds",
+      "text": "1/4 tsp fenugreek seeds",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "dry_red_chilli",
+      "text": "2 dried red chillies",
+      "qty": 2,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "curry_leaves",
+      "text": "12 curry leaves",
+      "qty": 12,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "asafoetida",
+      "text": "a pinch of hing",
+      "qty": 0.3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Pressure cook the dal with the turmeric and 500 ml of the water until soft, then mash it.",
+      "timer_seconds": 900
+    },
+    {
+      "text": "Boil the drumsticks, carrot, onion and tomato in the remaining water with the salt until tender.",
+      "timer_seconds": 720
+    },
+    {
+      "text": "Add the tamarind, sambar powder and jaggery and simmer.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Stir in the mashed dal and simmer again until it comes together.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Heat the coconut oil. Pop the mustard seeds, then add the fenugreek seeds, dried chillies, curry leaves and hing, and pour over the sambar.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Check the sambar powder label: some brands contain wheat or mustard."],
+  "storage": "Refrigerate and use within 2 days",
+  "source": "hand-checked",
+  "source_url": null,
+  "licence": "own",
+  "verified": true
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "aloo-posto",
+  "title": "Aloo posto",
+  "aliases": ["potatoes in poppy seed paste"],
+  "cuisine": "East Indian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["comfort", "light"],
+  "minutes": {
+    "prep": 10,
+    "cook": 20,
+    "wait": 30
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["stove", "blender"],
+  "servings": 3,
+  "ingredients": [
+    {
+      "ingredient": "potato",
+      "text": "4 medium potatoes",
+      "qty": 500,
+      "unit": "g",
+      "prep": "cubed",
+      "optional": false
+    },
+    {
+      "ingredient": "poppy_seeds",
+      "text": "1/3 cup poppy seeds",
+      "qty": 50,
+      "unit": "g",
+      "prep": "soaked",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "3 green chillies",
+      "qty": 12,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "mustard_oil",
+      "text": "2 1/2 tbsp mustard oil",
+      "qty": 40,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "nigella_seeds",
+      "text": "1/2 tsp nigella seeds",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "a pinch of turmeric",
+      "qty": 0.5,
+      "unit": "g",
+      "prep": null,
+      "optional": true
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "200 ml water",
+      "qty": 200,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soak the poppy seeds in warm water for 30 minutes, drain, and grind with one green chilli to a thick paste.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Heat the mustard oil until it just smokes, lower the heat and add the nigella seeds.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Add the potatoes, turmeric and salt and fry until the edges colour.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Add the water, cover and cook until the potatoes are nearly tender.",
+      "timer_seconds": 480
+    },
+    {
+      "text": "Stir in the poppy seed paste and the remaining chillies, slit. Cook until thick and clinging.",
+      "timer_seconds": 240
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

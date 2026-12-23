@@ -1,0 +1,139 @@
+{
+  "slug": "aloo-paratha",
+  "title": "Aloo paratha",
+  "aliases": ["potato stuffed flatbread"],
+  "cuisine": "North Indian",
+  "meal": ["breakfast", "lunch", "tiffin"],
+  "moods": ["comfort", "weekend"],
+  "minutes": {
+    "prep": 25,
+    "cook": 20,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "medium",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "wheat_flour",
+      "text": "2 cups (250 g) whole wheat flour",
+      "qty": 250,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "about 160 ml water",
+      "qty": 160,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "potato",
+      "text": "3 medium potatoes",
+      "qty": 400,
+      "unit": "g",
+      "prep": "boiled and mashed",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "1 green chilli",
+      "qty": 4,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "ginger",
+      "text": "1 small piece ginger",
+      "qty": 5,
+      "unit": "g",
+      "prep": "grated",
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "1/4 cup coriander leaves",
+      "qty": 15,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_powder",
+      "text": "1/2 tsp cumin powder",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "amchur",
+      "text": "1/2 tsp dry mango powder",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "red_chilli_powder",
+      "text": "1/2 tsp red chilli powder",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 7,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "ghee",
+      "text": "3 tbsp ghee",
+      "qty": 40,
+      "unit": "g",
+      "prep": "for cooking",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Knead the flour, a pinch of the salt and the water to a soft dough. Cover and set aside while you make the filling.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Mix the mashed potatoes with the chilli, ginger, coriander, cumin powder, mango powder, chilli powder and the rest of the salt.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Divide the dough and the filling into 8 balls each.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Roll a dough ball to a small disc, put a filling ball in the middle, gather the edges, seal and roll out gently.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Cook on a hot tawa until brown spots appear, then flip, brush with ghee and press until crisp on both sides.",
+      "timer_seconds": 150
+    },
+    {
+      "text": "Repeat with the rest and serve hot.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["The filling must be dry and cool, or the paratha will tear.", "Time assumes the potatoes are already boiled."],
+  "storage": "Best eaten fresh. Refrigerate and use within 1 day",
+  "source": "hand-checked",
+  "source_url": null,
+  "licence": "own",
+  "verified": true
+}

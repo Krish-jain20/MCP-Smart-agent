@@ -1,0 +1,159 @@
+{
+  "slug": "tomato-rasam",
+  "title": "Tomato rasam",
+  "aliases": ["thakkali rasam"],
+  "cuisine": "South Indian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["light", "rainy"],
+  "minutes": {
+    "prep": 8,
+    "cook": 22,
+    "wait": 0
+  },
+  "spice": 2,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "tomato",
+      "text": "4 medium tomatoes",
+      "qty": 360,
+      "unit": "g",
+      "prep": "crushed by hand",
+      "optional": false
+    },
+    {
+      "ingredient": "toor_dal",
+      "text": "3 tbsp toor dal",
+      "qty": 40,
+      "unit": "g",
+      "prep": "soaked in hot water while you prepare",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "800 ml water",
+      "qty": 800,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "tamarind_paste",
+      "text": "1/2 tbsp tamarind paste",
+      "qty": 8,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "rasam_powder",
+      "text": "1 1/2 tbsp rasam powder",
+      "qty": 10,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/4 tsp turmeric",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 7,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "1 tbsp oil",
+      "qty": 15,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "mustard_seeds",
+      "text": "1 tsp mustard seeds",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_seeds",
+      "text": "1 tsp cumin seeds",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "dry_red_chilli",
+      "text": "2 dried red chillies",
+      "qty": 2,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "curry_leaves",
+      "text": "10 curry leaves",
+      "qty": 10,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "asafoetida",
+      "text": "a pinch of hing",
+      "qty": 0.3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "a handful of coriander leaves",
+      "qty": 10,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Boil the toor dal in 300 ml of the water until soft enough to mash.",
+      "timer_seconds": 1080
+    },
+    {
+      "text": "Meanwhile simmer the tomatoes, tamarind, turmeric, salt and the remaining water in another pan until the tomatoes collapse.",
+      "timer_seconds": 600
+    },
+    {
+      "text": "Add the rasam powder and the mashed dal with its water. Heat until it froths, then stop before it boils hard.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Heat the oil. Pop the mustard seeds and cumin seeds, add the dried chillies, curry leaves and hing, and pour over the rasam.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Top with coriander leaves.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Do not boil rasam for long once the powder is in. It loses its aroma."],
+  "storage": "Refrigerate and use within 2 days",
+  "source": "hand-checked",
+  "source_url": null,
+  "licence": "own",
+  "verified": true
+}

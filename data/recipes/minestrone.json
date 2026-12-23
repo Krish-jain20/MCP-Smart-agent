@@ -1,0 +1,167 @@
+{
+  "slug": "minestrone",
+  "title": "Minestrone",
+  "aliases": ["italian vegetable soup"],
+  "cuisine": "Italian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["rainy", "light", "comfort"],
+  "minutes": {
+    "prep": 15,
+    "cook": 35,
+    "wait": 0
+  },
+  "spice": 0,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "olive_oil",
+      "text": "2 tbsp olive oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 onion",
+      "qty": 110,
+      "unit": "g",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "carrot",
+      "text": "2 carrots",
+      "qty": 140,
+      "unit": "g",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "celery",
+      "text": "2 celery sticks",
+      "qty": 80,
+      "unit": "g",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "3 garlic cloves",
+      "qty": 12,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "zucchini",
+      "text": "1 zucchini",
+      "qty": 200,
+      "unit": "g",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "french_beans",
+      "text": "a handful of green beans",
+      "qty": 80,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato_puree",
+      "text": "200 g tomato puree",
+      "qty": 200,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "penne",
+      "text": "80 g short pasta",
+      "qty": 80,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "spinach",
+      "text": "2 handfuls of spinach",
+      "qty": 60,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "oregano",
+      "text": "1 tsp dried oregano",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "bay_leaf",
+      "text": "1 bay leaf",
+      "qty": 1,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 8,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "black_pepper",
+      "text": "1/2 tsp black pepper",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "1.2 litres water",
+      "qty": 1200,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the olive oil and cook the onion, carrots and celery slowly until soft.",
+      "timer_seconds": 480
+    },
+    {
+      "text": "Add the garlic, zucchini and green beans.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Add the tomato puree, water, oregano, bay leaf, salt and pepper. Simmer until the vegetables are tender.",
+      "timer_seconds": 900
+    },
+    {
+      "text": "Add the pasta and cook until soft.",
+      "timer_seconds": 600
+    },
+    {
+      "text": "Stir in the spinach until it wilts.",
+      "timer_seconds": 60
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 2 days",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

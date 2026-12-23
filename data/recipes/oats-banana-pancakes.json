@@ -1,0 +1,115 @@
+{
+  "slug": "oats-banana-pancakes",
+  "title": "Oats banana pancakes",
+  "aliases": ["banana oat pancakes"],
+  "cuisine": "Continental",
+  "meal": ["breakfast", "snack"],
+  "moods": ["quick", "kids"],
+  "minutes": {
+    "prep": 10,
+    "cook": 15,
+    "wait": 0
+  },
+  "spice": 0,
+  "difficulty": "easy",
+  "equipment": ["stove", "blender"],
+  "servings": 2,
+  "ingredients": [
+    {
+      "ingredient": "oats",
+      "text": "1 1/3 cups (120 g) rolled oats",
+      "qty": 120,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "banana",
+      "text": "2 ripe bananas",
+      "qty": 2,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "egg",
+      "text": "2 eggs",
+      "qty": 2,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "milk",
+      "text": "1/2 cup milk",
+      "qty": 120,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "baking_powder",
+      "text": "1 tsp baking powder",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cinnamon",
+      "text": "1/2 tsp cinnamon powder",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "a pinch of salt",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "butter",
+      "text": "1 tbsp butter",
+      "qty": 15,
+      "unit": "g",
+      "prep": "for the pan",
+      "optional": false
+    },
+    {
+      "ingredient": "honey",
+      "text": "1 tbsp honey",
+      "qty": 20,
+      "unit": "g",
+      "prep": "to serve",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Blend the oats to a coarse flour. Add the bananas, eggs, milk, baking powder, cinnamon and salt and blend until smooth.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Leave the batter to thicken.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Cook small ladlefuls in a little butter until bubbles form, then flip and cook until set and cooked through in the middle.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Serve with the honey if using.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Do not give honey to a baby under 1 year old."],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

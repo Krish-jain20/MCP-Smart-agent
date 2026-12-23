@@ -1,0 +1,183 @@
+{
+  "slug": "rajma",
+  "title": "Rajma",
+  "aliases": ["rajma masala", "kidney bean curry"],
+  "cuisine": "North Indian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["comfort", "rainy", "weekend"],
+  "minutes": {
+    "prep": 15,
+    "cook": 50,
+    "wait": 480
+  },
+  "spice": 2,
+  "difficulty": "medium",
+  "equipment": ["stove", "pressure cooker"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "rajma",
+      "text": "1 cup (200 g) dried kidney beans",
+      "qty": 200,
+      "unit": "g",
+      "prep": "soaked overnight",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "2 medium onions",
+      "qty": 200,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "3 medium tomatoes",
+      "qty": 270,
+      "unit": "g",
+      "prep": "pureed",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "4 garlic cloves",
+      "qty": 16,
+      "unit": "g",
+      "prep": "crushed",
+      "optional": false
+    },
+    {
+      "ingredient": "ginger",
+      "text": "1 inch ginger",
+      "qty": 10,
+      "unit": "g",
+      "prep": "grated",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "1 green chilli",
+      "qty": 4,
+      "unit": "g",
+      "prep": "slit",
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "2 tbsp oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_seeds",
+      "text": "1 tsp cumin seeds",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "bay_leaf",
+      "text": "1 bay leaf",
+      "qty": 1,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/2 tsp turmeric",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "red_chilli_powder",
+      "text": "1 tsp red chilli powder",
+      "qty": 2.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_powder",
+      "text": "2 tsp coriander powder",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garam_masala",
+      "text": "1 tsp garam masala",
+      "qty": 2.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "qty": 9,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "900 ml water",
+      "qty": 900,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "a handful of coriander leaves",
+      "qty": 10,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soak the kidney beans in plenty of water for at least 8 hours, then drain and throw the soaking water away.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Pressure cook the beans with the measured water and half the salt, about 5 whistles and then low heat, until completely soft.",
+      "timer_seconds": 1500
+    },
+    {
+      "text": "Heat the oil. Add the cumin seeds and bay leaf, then fry the onions until deep golden.",
+      "timer_seconds": 600
+    },
+    {
+      "text": "Add the garlic, ginger and green chilli and stir.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Add the tomatoes, turmeric, chilli powder, coriander powder and remaining salt. Cook until the oil separates.",
+      "timer_seconds": 480
+    },
+    {
+      "text": "Add the beans with their water, mash a few against the side, and simmer until thick.",
+      "timer_seconds": 720
+    },
+    {
+      "text": "Stir in the garam masala and top with coriander leaves.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Kidney beans must be fully boiled until soft. Undercooked ones can make people ill.", "Start the soak the night before."],
+  "storage": "Refrigerate and use within 2 days",
+  "source": "hand-checked",
+  "source_url": null,
+  "licence": "own",
+  "verified": true
+}

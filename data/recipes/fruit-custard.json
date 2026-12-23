@@ -1,0 +1,103 @@
+{
+  "slug": "fruit-custard",
+  "title": "Fruit custard",
+  "aliases": ["custard with fruit"],
+  "cuisine": "Continental",
+  "meal": ["dessert"],
+  "moods": ["summer", "kids", "party"],
+  "minutes": {
+    "prep": 15,
+    "cook": 10,
+    "wait": 120
+  },
+  "spice": 0,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "milk",
+      "text": "700 ml milk",
+      "qty": 700,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "custard_powder",
+      "text": "1/4 cup vanilla custard powder",
+      "qty": 30,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1/4 cup sugar",
+      "qty": 50,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "banana",
+      "text": "1 banana",
+      "qty": 1,
+      "unit": "piece",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "apple",
+      "text": "1 apple",
+      "qty": 1,
+      "unit": "piece",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "grapes",
+      "text": "1 cup grapes",
+      "qty": 100,
+      "unit": "g",
+      "prep": "halved",
+      "optional": false
+    },
+    {
+      "ingredient": "pomegranate",
+      "text": "1/2 pomegranate",
+      "qty": 0.5,
+      "unit": "piece",
+      "prep": "seeds only",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix the custard powder with 4 tablespoons of the cold milk until smooth.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Bring the rest of the milk to the boil with the sugar.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Lower the heat and pour in the custard mix, whisking until it thickens.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Cool, then chill for about 2 hours.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Fold in the banana, apple, grapes and pomegranate just before serving.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Check the custard powder label for milk or wheat."],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

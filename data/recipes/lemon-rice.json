@@ -1,0 +1,159 @@
+{
+  "slug": "lemon-rice",
+  "title": "Lemon rice",
+  "aliases": ["chitranna", "nimbu chawal"],
+  "cuisine": "South Indian",
+  "meal": ["lunch", "tiffin"],
+  "moods": ["light", "quick"],
+  "minutes": {
+    "prep": 10,
+    "cook": 20,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "rice",
+      "text": "1 1/4 cups (250 g) rice",
+      "qty": 250,
+      "unit": "g",
+      "prep": "rinsed",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "600 ml water",
+      "qty": 600,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "2 tbsp oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "mustard_seeds",
+      "text": "1 tsp mustard seeds",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "chana_dal",
+      "text": "1 tbsp chana dal",
+      "qty": 12,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "urad_dal",
+      "text": "1/2 tbsp urad dal",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cashew",
+      "text": "15 cashews",
+      "qty": 25,
+      "unit": "g",
+      "prep": "halved",
+      "optional": true
+    },
+    {
+      "ingredient": "dry_red_chilli",
+      "text": "2 dried red chillies",
+      "qty": 2,
+      "unit": "piece",
+      "prep": "broken",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "1 green chilli",
+      "qty": 4,
+      "unit": "g",
+      "prep": "slit",
+      "optional": false
+    },
+    {
+      "ingredient": "curry_leaves",
+      "text": "12 curry leaves",
+      "qty": 12,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/2 tsp turmeric",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "asafoetida",
+      "text": "a pinch of hing",
+      "qty": 0.3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1 1/2 lemons",
+      "qty": 1.5,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 7,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in the water until just done, then spread it on a plate to cool a little.",
+      "timer_seconds": 840
+    },
+    {
+      "text": "Heat the oil. Add the mustard seeds and wait for them to pop.",
+      "timer_seconds": 30
+    },
+    {
+      "text": "Add the chana dal, urad dal and cashews and fry until golden.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Add both chillies, the curry leaves, turmeric and hing and stir for a few seconds.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Add the rice and salt and toss gently. Take off the heat and mix in the lemon juice.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Add the lemon juice off the heat, or it turns bitter.", "Many families use peanuts here. This version uses cashews, which can be left out."],
+  "storage": "Cool quickly, refrigerate and use within 1 day",
+  "source": "hand-checked",
+  "source_url": null,
+  "licence": "own",
+  "verified": true
+}

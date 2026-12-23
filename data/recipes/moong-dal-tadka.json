@@ -1,0 +1,151 @@
+{
+  "slug": "moong-dal-tadka",
+  "title": "Moong dal tadka",
+  "aliases": ["yellow dal", "dal tadka"],
+  "cuisine": "North Indian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["light", "comfort", "rainy"],
+  "minutes": {
+    "prep": 5,
+    "cook": 25,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "moong_dal",
+      "text": "1 cup (200 g) moong dal",
+      "qty": 200,
+      "unit": "g",
+      "prep": "rinsed",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "900 ml water",
+      "qty": 900,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/2 tsp turmeric",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 7,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "1 medium tomato",
+      "qty": 90,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "1 green chilli",
+      "qty": 4,
+      "unit": "g",
+      "prep": "slit",
+      "optional": false
+    },
+    {
+      "ingredient": "ghee",
+      "text": "1 1/2 tbsp ghee",
+      "qty": 20,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_seeds",
+      "text": "1 1/2 tsp cumin seeds",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "dry_red_chilli",
+      "text": "2 dried red chillies",
+      "qty": 2,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "asafoetida",
+      "text": "a pinch of asafoetida",
+      "qty": 0.3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "red_chilli_powder",
+      "text": "1/2 tsp red chilli powder",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "a handful of coriander leaves",
+      "qty": 10,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1/2 lemon",
+      "qty": 0.5,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Boil the dal with the water, turmeric, tomato and green chilli, skimming off the foam.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Lower the heat, half cover and cook until the dal is soft and breaks up. Add the salt.",
+      "timer_seconds": 1080
+    },
+    {
+      "text": "Heat the ghee in a small pan. Add the cumin seeds, dried chillies and asafoetida and let them crackle.",
+      "timer_seconds": 40
+    },
+    {
+      "text": "Take the pan off the heat, stir in the chilli powder and pour everything over the dal.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Finish with the lemon juice and coriander leaves.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["This version has no onion, garlic or ginger, so it works as a Jain dish."],
+  "storage": "Refrigerate and use within 2 days",
+  "source": "hand-checked",
+  "source_url": null,
+  "licence": "own",
+  "verified": true
+}

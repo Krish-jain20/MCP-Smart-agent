@@ -1,0 +1,131 @@
+{
+  "slug": "margherita-pizza",
+  "title": "Margherita pizza",
+  "aliases": ["cheese and tomato pizza"],
+  "cuisine": "Italian",
+  "meal": ["dinner", "snack"],
+  "moods": ["party", "weekend"],
+  "minutes": {
+    "prep": 25,
+    "cook": 15,
+    "wait": 90
+  },
+  "spice": 0,
+  "difficulty": "medium",
+  "equipment": ["oven"],
+  "servings": 2,
+  "ingredients": [
+    {
+      "ingredient": "maida",
+      "text": "2 cups (250 g) maida",
+      "qty": 250,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "yeast",
+      "text": "1 tsp instant yeast",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1 tsp sugar",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "165 ml warm water",
+      "qty": 165,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "olive_oil",
+      "text": "4 tsp olive oil",
+      "qty": 20,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "tomato_puree",
+      "text": "100 g tomato puree",
+      "qty": 100,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "oregano",
+      "text": "1 tsp dried oregano",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "mozzarella",
+      "text": "150 g mozzarella",
+      "qty": 150,
+      "unit": "g",
+      "prep": "torn",
+      "optional": false
+    },
+    {
+      "ingredient": "basil",
+      "text": "10 basil leaves",
+      "qty": 5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix the maida, yeast, sugar, salt, water and half the olive oil. Knead until smooth.",
+      "timer_seconds": 480
+    },
+    {
+      "text": "Cover and leave to rise until doubled, about 90 minutes.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Heat the oven as hot as it goes, at least 230 C, with a tray inside.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Stretch the dough into two rounds. Spread with the tomato puree and oregano and top with the mozzarella.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Bake on the hot tray until the edges are browned and the cheese bubbles.",
+      "timer_seconds": 660
+    },
+    {
+      "text": "Finish with the basil and the rest of the oil.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

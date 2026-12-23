@@ -1,0 +1,155 @@
+{
+  "slug": "green-curry-tofu",
+  "title": "Thai green curry with tofu",
+  "aliases": ["vegetarian green curry"],
+  "cuisine": "Thai",
+  "meal": ["lunch", "dinner"],
+  "moods": ["comfort", "rainy"],
+  "minutes": {
+    "prep": 15,
+    "cook": 20,
+    "wait": 0
+  },
+  "spice": 2,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "tofu",
+      "text": "300 g firm tofu",
+      "qty": 300,
+      "unit": "g",
+      "prep": "cubed",
+      "optional": false
+    },
+    {
+      "ingredient": "veg_green_curry_paste",
+      "text": "4 tbsp vegetarian green curry paste",
+      "qty": 60,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coconut_milk",
+      "text": "400 ml coconut milk",
+      "qty": 400,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "150 ml water",
+      "qty": 150,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "eggplant",
+      "text": "1 small aubergine",
+      "qty": 200,
+      "unit": "g",
+      "prep": "cubed",
+      "optional": false
+    },
+    {
+      "ingredient": "capsicum",
+      "text": "1 capsicum",
+      "qty": 120,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "french_beans",
+      "text": "a handful of green beans",
+      "qty": 80,
+      "unit": "g",
+      "prep": "halved",
+      "optional": false
+    },
+    {
+      "ingredient": "makrut_lime_leaves",
+      "text": "4 makrut lime leaves",
+      "qty": 4,
+      "unit": "piece",
+      "prep": "torn",
+      "optional": true
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "4 tsp oil",
+      "qty": 20,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "soy_sauce",
+      "text": "1 tbsp light soy sauce",
+      "qty": 15,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1 1/2 tsp sugar",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "thai_basil",
+      "text": "a handful of Thai basil",
+      "qty": 8,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1/2 lime",
+      "qty": 0.5,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Fry the tofu in half the oil until golden, then set aside.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Heat the rest of the oil with the curry paste and stir until fragrant.",
+      "timer_seconds": 90
+    },
+    {
+      "text": "Add a third of the coconut milk and cook until the oil starts to separate.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Add the rest of the coconut milk, the water, aubergine and lime leaves and simmer.",
+      "timer_seconds": 360
+    },
+    {
+      "text": "Add the beans, capsicum, soy sauce and sugar and cook until tender.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Return the tofu, then stir in the basil and lime juice.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Most green curry pastes contain shrimp. Buy one that is labelled vegetarian."],
+  "storage": "Refrigerate and use within 2 days",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

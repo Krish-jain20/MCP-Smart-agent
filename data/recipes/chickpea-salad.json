@@ -1,0 +1,127 @@
+{
+  "slug": "chickpea-salad",
+  "title": "Chickpea salad",
+  "aliases": ["chana salad"],
+  "cuisine": "Continental",
+  "meal": ["lunch", "snack", "tiffin"],
+  "moods": ["light", "summer"],
+  "minutes": {
+    "prep": 15,
+    "cook": 35,
+    "wait": 480
+  },
+  "spice": 0,
+  "difficulty": "easy",
+  "equipment": ["stove", "pressure cooker"],
+  "servings": 3,
+  "ingredients": [
+    {
+      "ingredient": "chickpeas",
+      "text": "1 cup (200 g) dried chickpeas",
+      "qty": 200,
+      "unit": "g",
+      "prep": "soaked overnight",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "800 ml water",
+      "qty": 800,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cucumber",
+      "text": "1 cucumber",
+      "qty": 200,
+      "unit": "g",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "2 tomatoes",
+      "qty": 180,
+      "unit": "g",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "capsicum",
+      "text": "1/2 capsicum",
+      "qty": 60,
+      "unit": "g",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1/2 small onion",
+      "qty": 50,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "mint_leaves",
+      "text": "a handful of mint leaves",
+      "qty": 8,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "olive_oil",
+      "text": "2 tbsp olive oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1 lemon",
+      "qty": 1,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "black_pepper",
+      "text": "1/2 tsp black pepper",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Drain the soaked chickpeas. Pressure cook with the water and half the salt until soft, then drain and cool.",
+      "timer_seconds": 1500
+    },
+    {
+      "text": "Toss with the cucumber, tomatoes, capsicum, onion and mint.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Dress with the olive oil, lemon juice, pepper and remaining salt.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

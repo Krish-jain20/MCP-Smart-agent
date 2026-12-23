@@ -1,0 +1,115 @@
+{
+  "slug": "tabbouleh",
+  "title": "Tabbouleh",
+  "aliases": ["parsley and bulgur salad"],
+  "cuisine": "Middle Eastern",
+  "meal": ["lunch", "snack"],
+  "moods": ["light", "summer"],
+  "minutes": {
+    "prep": 20,
+    "cook": 0,
+    "wait": 20
+  },
+  "spice": 0,
+  "difficulty": "easy",
+  "equipment": ["none"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "bulgur",
+      "text": "1/2 cup bulgur",
+      "qty": 80,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "1/2 cup boiled hot water",
+      "qty": 120,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "parsley",
+      "text": "2 large bunches parsley",
+      "qty": 100,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "mint_leaves",
+      "text": "1/2 cup mint leaves",
+      "qty": 15,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "3 tomatoes",
+      "qty": 270,
+      "unit": "g",
+      "prep": "finely diced",
+      "optional": false
+    },
+    {
+      "ingredient": "spring_onion",
+      "text": "3 spring onions",
+      "qty": 45,
+      "unit": "g",
+      "prep": "finely sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1 1/2 lemons",
+      "qty": 1.5,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    },
+    {
+      "ingredient": "olive_oil",
+      "text": "3 1/2 tbsp olive oil",
+      "qty": 50,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "qty": 5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Pour the freshly boiled water over the bulgur, cover and leave until soft.",
+      "timer_seconds": 1200
+    },
+    {
+      "text": "Drain off any extra water and let the bulgur cool.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Mix with the parsley, mint, tomatoes and spring onions.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Dress with the lemon juice, olive oil and salt just before eating.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

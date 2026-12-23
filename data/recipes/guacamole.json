@@ -1,0 +1,91 @@
+{
+  "slug": "guacamole",
+  "title": "Guacamole",
+  "aliases": ["avocado dip"],
+  "cuisine": "Mexican",
+  "meal": ["snack"],
+  "moods": ["party", "quick", "light"],
+  "minutes": {
+    "prep": 10,
+    "cook": 0,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["none"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "avocado",
+      "text": "3 ripe avocados",
+      "qty": 3,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1/2 small onion",
+      "qty": 50,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "1 tomato",
+      "qty": 90,
+      "unit": "g",
+      "prep": "seeded and diced",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "1 green chilli",
+      "qty": 4,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "1/4 cup coriander leaves",
+      "qty": 15,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1 lime",
+      "qty": 1,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Halve the avocados, scoop out the flesh and mash it roughly with the lime juice and salt.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Fold in the onion, tomato, chilli and coriander leaves. Taste and adjust.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Press cling film onto the surface to slow browning."],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

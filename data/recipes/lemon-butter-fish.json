@@ -1,0 +1,119 @@
+{
+  "slug": "lemon-butter-fish",
+  "title": "Lemon butter fish",
+  "aliases": ["pan-fried fish"],
+  "cuisine": "Continental",
+  "meal": ["dinner", "lunch"],
+  "moods": ["quick", "date night", "light"],
+  "minutes": {
+    "prep": 10,
+    "cook": 12,
+    "wait": 0
+  },
+  "spice": 0,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 2,
+  "ingredients": [
+    {
+      "ingredient": "fish_fillet",
+      "text": "2 white fish fillets",
+      "qty": 300,
+      "unit": "g",
+      "prep": "patted dry",
+      "optional": false
+    },
+    {
+      "ingredient": "maida",
+      "text": "2 1/2 tbsp maida",
+      "qty": 20,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "olive_oil",
+      "text": "1 tbsp olive oil",
+      "qty": 15,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "butter",
+      "text": "2 tbsp butter",
+      "qty": 30,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "2 garlic cloves",
+      "qty": 8,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1 lemon",
+      "qty": 1,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    },
+    {
+      "ingredient": "parsley",
+      "text": "1 tbsp parsley",
+      "qty": 5,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "black_pepper",
+      "text": "1/2 tsp black pepper",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Season the fish with the salt and pepper and dust with the maida.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Heat the olive oil and fry the fish until golden underneath.",
+      "timer_seconds": 210
+    },
+    {
+      "text": "Flip and fry until cooked through and it flakes easily. Lift onto plates.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Melt the butter in the pan with the garlic, then add the lemon juice and parsley.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Pour the sauce over the fish.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Best eaten fresh. Refrigerate within 2 hours and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "hummus",
+  "title": "Hummus",
+  "aliases": ["hummus bi tahini"],
+  "cuisine": "Middle Eastern",
+  "meal": ["snack", "breakfast"],
+  "moods": ["party", "light"],
+  "minutes": {
+    "prep": 10,
+    "cook": 45,
+    "wait": 480
+  },
+  "spice": 0,
+  "difficulty": "easy",
+  "equipment": ["stove", "pressure cooker", "blender"],
+  "servings": 6,
+  "ingredients": [
+    {
+      "ingredient": "chickpeas",
+      "text": "1 cup (200 g) dried chickpeas",
+      "qty": 200,
+      "unit": "g",
+      "prep": "soaked overnight",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "900 ml water",
+      "qty": 900,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "baking_soda",
+      "text": "1/2 tsp baking soda",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "tahini",
+      "text": "1/3 cup tahini",
+      "qty": 80,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1 1/2 lemons",
+      "qty": 1.5,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "2 garlic cloves",
+      "qty": 8,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_powder",
+      "text": "1/2 tsp ground cumin",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "olive_oil",
+      "text": "2 tbsp olive oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "paprika",
+      "text": "1/2 tsp paprika",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Drain the soaked chickpeas. Pressure cook with the water and baking soda until very soft.",
+      "timer_seconds": 2100
+    },
+    {
+      "text": "Drain, keeping a cup of the cooking water. Leave to cool a little.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Blend the garlic, lemon juice, tahini and salt until pale.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Add the chickpeas and cumin and blend until smooth, loosening with the cooking water.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Spread on a plate and top with the olive oil and paprika.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 3 days",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}
