@@ -84,6 +84,12 @@ class Summary(BaseModel):
     cooked_recently: bool
 
 
+class CheckedRecipe(Summary):
+    """A summary with each check by name. For our own code; models get the plain summary."""
+
+    checks: dict[str, bool]
+
+
 class SearchResult(BaseModel):
     recipes: list[Summary]
     checked_for: list[str]
@@ -188,6 +194,7 @@ class _Home:
         today = kitchen.today()
         self.stock: Counter[str] = Counter()
         self.soon: dict[str, str] = {}
+        self.days_left: dict[str, int] = {}
         # Food past its date does not count as food you have.
         for row in pantry_rows(
             connection,
@@ -198,8 +205,11 @@ class _Home:
             if row.key is None:
                 continue
             self.stock[row.key] += grams(row.qty, row.unit, row) or 0
-            if row.expires_on and (row.expires_on - today).days <= USE_SOON_DAYS:
-                self.soon[row.key] = row.label
+            if row.expires_on:
+                # Rows come the soonest first, so the first one seen is the one to use first.
+                days = self.days_left.setdefault(row.key, (row.expires_on - today).days)
+                if days <= USE_SOON_DAYS:
+                    self.soon[row.key] = row.label
         self.ratings = {
             recipe_id: float(average)
             for recipe_id, average in connection.execute(
@@ -314,7 +324,7 @@ def _diners(connection: Connection, kitchen: Kitchen) -> list[Diner]:
     return diners
 
 
-def check_recipes(kitchen: Kitchen, ids: list[int], limits: Limits) -> dict[int, Summary]:
+def check_recipes(kitchen: Kitchen, ids: list[int], limits: Limits) -> dict[int, CheckedRecipe]:
     """Check some recipes again, for whoever is eating today. Unknown ids are left out."""
     if not ids:
         return {}
@@ -326,17 +336,47 @@ def check_recipes(kitchen: Kitchen, ids: list[int], limits: Limits) -> dict[int,
         found = load_recipes(connection, kitchen.family_id, ids)
         diners = _diners(connection, kitchen)
         home = _Home(connection, kitchen)
-    return {
-        row.id: _summary(
-            row,
-            found[row.id],
-            check_recipe(found[row.id], diners, limits, catalogue),
-            home,
-            catalogue,
-            len(diners),
+    checked = {}
+    for row in rows:
+        verdict = check_recipe(found[row.id], diners, limits, catalogue)
+        summary = _summary(row, found[row.id], verdict, home, catalogue, len(diners))
+        checked[row.id] = CheckedRecipe(
+            **summary.model_dump(), checks={r.check: r.passed for r in verdict.results}
         )
-        for row in rows
-    }
+    return checked
+
+
+class Bowl(BaseModel):
+    """One ingredient of a dish, and how much of it is at home. Drawn as a bowl on the thali."""
+
+    key: str
+    name: str
+    section: str
+    share_at_home: float = Field(ge=0, le=1)
+    days_left: int | None = Field(description="Estimate, for what is at home")
+
+
+def bowls_for(kitchen: Kitchen, recipe_id: int) -> list[Bowl]:
+    """The ingredients of a dish: to buy first, then to use soon, then the largest amounts."""
+    with kitchen.begin() as connection:
+        found = load_recipes(connection, kitchen.family_id, [recipe_id]).get(recipe_id)
+        if found is None:
+            return []
+        catalogue = load_catalogue(connection)
+        needs = _needs(found, catalogue, len(_diners(connection, kitchen)))
+        home = _Home(connection, kitchen)
+        sections = dict(connection.execute(select(Ingredient.key, Ingredient.section)).all())
+    needs.sort(key=lambda n: (n.short_by(home) == 0, home.days_left.get(n.key, 999) > 7, -n.grams))
+    return [
+        Bowl(
+            key=need.key,
+            name=need.name,
+            section=sections[need.key],
+            share_at_home=round(1 - need.short_by(home), 2),
+            days_left=home.days_left.get(need.key),
+        )
+        for need in needs
+    ]
 
 
 @dataclass(frozen=True)
@@ -482,6 +522,8 @@ def build(kitchen: Kitchen, *, allow_writes: bool = False, limits: Limits | None
             note = f"No saved recipe matches {query!r}. Leave query empty to see what is suitable."
         elif not found:
             note = "No saved recipe matches these filters."
+        if note and (meal or cuisine):
+            note += " Search again without meal and cuisine before you give up."
         return SearchResult(
             note=note,
             recipes=[summary for _, summary in found[:limit]],

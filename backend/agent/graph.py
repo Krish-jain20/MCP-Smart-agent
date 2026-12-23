@@ -23,10 +23,10 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import Command, interrupt
 
 from backend.agent.changes import Proposal, SaveError, prepare, save
-from backend.agent.check import Dish, check_picks, limits_of, named_but_unsuitable
+from backend.agent.check import Dish, check_picks, describe_limits, limits_of, named_but_unsuitable
 from backend.agent.choose import Answer, run_model, servers_for
 from backend.mcp_servers.common import Kitchen
-from backend.mcp_servers.recipes import Summary
+from backend.mcp_servers.recipes import CheckedRecipe
 
 MAX_TRIES = 3
 MAX_MODEL_CALLS = 12  # for one request, over all tries
@@ -56,6 +56,7 @@ class State(TypedDict):
     saved: list[str]
     tools_used: list[str]
     tokens: list[int]
+    limits: list[str]
 
 
 @dataclass
@@ -72,6 +73,8 @@ class Outcome:
     seconds: float = 0
     input_tokens: int = 0
     output_tokens: int = 0
+    # What code read from everything said in this chat.
+    limits: list[str] = field(default_factory=list)
 
 
 class Chef:
@@ -80,19 +83,24 @@ class Chef:
     def __init__(
         self,
         kitchen: Kitchen,
-        model: BaseChatModel,
+        model: BaseChatModel | None,  # not needed to approve
         checkpointer: BaseCheckpointSaver,
         *,
         backup: BaseChatModel | None = None,
         servers: dict[str, FastMCP] | None = None,
         on_step: Callable[[str], None] = lambda step: None,
+        on_checks: Callable[[dict[str, bool]], None] = lambda checks: None,
     ):
-        """`on_step` hears each tool the model uses, and "retry" when a dish fails a check."""
+        """`on_step` hears each tool the model uses, and "retry" when a dish fails a check.
+
+        `on_checks` hears the result of each check by name. Both may be called from any thread.
+        """
         self.kitchen = kitchen
         self.model = model
         self.backup = backup
         self.servers = servers
         self.on_step = on_step
+        self.on_checks = on_checks
         graph = StateGraph(State)
         for node in (self._choose, self._check, self._prepare, self._approve, self._save):
             graph.add_node(node.__name__.strip("_"), node)
@@ -140,12 +148,13 @@ class Chef:
                 saved=[],
                 tools_used=[],
                 tokens=[0, 0],
+                limits=[],
             ),
             config,
         )
         return Outcome(
             reply=state["reply"],
-            dishes=[Dish(Summary(**d["facts"]), d["why"]) for d in state["dishes"]],
+            dishes=[Dish(CheckedRecipe(**d["facts"]), d["why"]) for d in state["dishes"]],
             warnings=state["warnings"],
             proposals=[Proposal(**p) for p in state["proposals"]],
             batch=state["batch"] if state["proposals"] else None,
@@ -154,6 +163,7 @@ class Chef:
             seconds=time.time() - started,
             input_tokens=state["tokens"][0],
             output_tokens=state["tokens"][1],
+            limits=state["limits"],
         )
 
     async def approve(self, chat: str, batch: str, numbers: list[int]) -> Outcome:
@@ -189,6 +199,7 @@ class Chef:
             "so this answer may be incomplete."
         ]
         return {
+            "limits": await asyncio.to_thread(describe_limits, limits, self.kitchen),
             "answer": turn.answer.model_dump() if turn.answer else None,
             "late": turn.late,
             "tries": state["tries"] + 1,
@@ -214,6 +225,8 @@ class Chef:
         answer = Answer(**state["answer"])
         limits = self._limits(state)
         checked = check_picks(answer, limits, self.kitchen)
+        if checked.results:
+            self.on_checks(checked.results)
         reasons = list(dict.fromkeys(r for problems in checked.bad.values() for r in problems))
 
         if limits.unrecognised and checked.bad:

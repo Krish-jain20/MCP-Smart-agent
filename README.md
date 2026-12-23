@@ -2,7 +2,7 @@
 
 SousChef MCP decides what a family should cook, using what is in their kitchen, who is eating, their time and their budget. The full design is in [PROJECT_SPEC.md](PROJECT_SPEC.md).
 
-**Status:** Phase 5 of 10, the data, the safety checks, the four MCP servers and an agent in the terminal that retries, asks before saving and can undo. There is no app to open yet.
+**Status:** Phase 6 of 10. The Cook screen works in the browser. The other screens come next.
 
 ## Set up
 
@@ -23,7 +23,18 @@ uv run python -m data.report             # check that every recipe line matches
 docker compose exec db createdb -U souschef souschef_test
 ```
 
-Uncomment `TEST_DATABASE_URL` in `.env`, then run `uv run pytest`. The tests wipe that database each time, so its name must end in `_test`. Without it, the database tests are skipped.
+Uncomment `TEST_DATABASE_URL` in `.env`, then run `uv run pytest`. For the frontend, run `npm test` in `frontend/`. The tests wipe that database each time, so its name must end in `_test`. Without it, the database tests are skipped.
+
+## Open the app
+
+You also need [Node](https://nodejs.org/) 22 or newer. Set `MODEL` and its key in `.env` first, as described in the next section.
+
+```bash
+uv run python -m backend.api                   # the API, on port 8000
+cd frontend && npm install && npm run dev      # in another terminal, then open http://localhost:5173
+```
+
+There is no sign-in yet, so the API serves the sample family and listens on your own computer only.
 
 ## Ask the agent
 
@@ -76,6 +87,8 @@ uv run fastmcp call http://127.0.0.1:8001/mcp search_recipes max_minutes=30 max_
 | `data/SOURCES.md` | Where every kind of value came from, and its limits |
 | `backend/rules/` | Allergy, diet, cooked-through, time and budget checks, in plain Python |
 | `data/substitutes.json` | What can replace an ingredient, and how much of it |
+| `frontend/` | The React app |
+| `backend/api/` | The web API, which streams each step of the agent |
 | `backend/agent/` | The model setting, the agent and its terminal command |
 | `backend/mcp_servers/` | The pantry, recipes, profiles and shopping servers |
 | `backend/db/` | Tables, migrations and the record of every change |
@@ -94,3 +107,8 @@ uv run fastmcp call http://127.0.0.1:8001/mcp search_recipes max_minutes=30 max_
 The checks cannot catch everything. They only know the words in `backend/rules/vocabulary.py` and the ingredient table, so people with allergies must still read labels.
 
 Expiry, price and nutrition values are estimates. Recipes marked `"verified": true` have been read by a person. The rest are unchecked drafts.
+
+## Credits
+
+- The Cook screen was reviewed with [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, CC BY 4.0.
+- Fonts: Anek Latin and Anek Devanagari, SIL Open Font License 1.1.
