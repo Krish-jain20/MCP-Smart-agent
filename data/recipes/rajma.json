@@ -176,8 +176,8 @@
   ],
   "tips": ["Kidney beans must be fully boiled until soft. Undercooked ones can make people ill.", "Start the soak the night before."],
   "storage": "Refrigerate and use within 2 days",
-  "source": "draft",
+  "source": "hand-checked",
   "source_url": null,
   "licence": "own",
-  "verified": false
+  "verified": true
 }

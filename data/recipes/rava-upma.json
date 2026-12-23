@@ -160,8 +160,8 @@
   ],
   "tips": ["Boiling water and slow pouring are what stop the lumps."],
   "storage": "Best eaten fresh. Refrigerate and use within 1 day",
-  "source": "draft",
+  "source": "hand-checked",
   "source_url": null,
   "licence": "own",
-  "verified": false
+  "verified": true
 }

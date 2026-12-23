@@ -36,4 +36,4 @@ Uncomment `TEST_DATABASE_URL` in `.env`, then run `uv run pytest`. The tests wip
 | `backend/db/` | Tables and migrations |
 | `tests/` | Checks on the data files, the loader and the database |
 
-Expiry, price and nutrition values are estimates. The recipes are drafts that nobody has checked yet.
+Expiry, price and nutrition values are estimates. Recipes marked `"verified": true` have been read by a person. The rest are unchecked drafts.

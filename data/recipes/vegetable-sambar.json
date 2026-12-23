@@ -176,8 +176,8 @@
   ],
   "tips": ["Check the sambar powder label: some brands contain wheat or mustard."],
   "storage": "Refrigerate and use within 2 days",
-  "source": "draft",
+  "source": "hand-checked",
   "source_url": null,
   "licence": "own",
-  "verified": false
+  "verified": true
 }

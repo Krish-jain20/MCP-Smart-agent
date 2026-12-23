@@ -4,7 +4,7 @@ Every value in this folder is an estimate, and the app must label it as one. A v
 
 | Data | Source | Licence | Where it is stored |
 |---|---|---|---|
-| Recipes | Drafted for this project by Claude, an AI model. Not cooked or tested | Own | `recipes/*.json` |
+| Recipes | Drafted for this project by Claude, an AI model. Not cooked or tested. Some have since been read and approved by a person (`"verified": true`) | Own | `recipes/*.json` |
 | Ingredient names, aliases, allergens, diet flags, seasons | Written for this project, also drafted by Claude | Own | `ingredients.json` |
 | Piece weights and densities | Rough kitchen figures written for this project | Own | `ingredients.json` |
 | Shelf life | Own cautious estimates, not taken from a dataset | Own | `shelf_life_days`, `source: "own estimate"` |

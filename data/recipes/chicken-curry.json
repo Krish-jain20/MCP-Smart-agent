@@ -184,8 +184,8 @@
   ],
   "tips": ["Do not rinse raw chicken. It spreads germs around the sink."],
   "storage": "Refrigerate within 2 hours and use within 2 days",
-  "source": "draft",
+  "source": "hand-checked",
   "source_url": null,
   "licence": "own",
-  "verified": false
+  "verified": true
 }

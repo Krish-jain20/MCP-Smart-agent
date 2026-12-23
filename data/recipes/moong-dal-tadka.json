@@ -144,8 +144,8 @@
   ],
   "tips": ["This version has no onion, garlic or ginger, so it works as a Jain dish."],
   "storage": "Refrigerate and use within 2 days",
-  "source": "draft",
+  "source": "hand-checked",
   "source_url": null,
   "licence": "own",
-  "verified": false
+  "verified": true
 }
