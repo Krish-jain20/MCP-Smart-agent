@@ -152,6 +152,7 @@ def wrong_amount(ingredients, recipe):
 
 
 def verified_too_early(ingredients, recipe):
+    recipe["source"] = "draft"
     recipe["verified"] = True
 
 
