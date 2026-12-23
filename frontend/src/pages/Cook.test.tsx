@@ -21,7 +21,12 @@ const dish = (id: number, title: string) => ({
     { key: "curd", name: "Curd", section: "dairy and eggs", share_at_home: 1, days_left: 2 },
   ],
   facts: {
-    id, title, cuisine: "West Indian", label: "Draft, not tested", notes: [], missing: ["Ajwain"],
+    id,
+    title,
+    cuisine: "West Indian",
+    label: "Draft, not tested",
+    notes: [],
+    missing: ["Ajwain"],
     minutes: { prep: 10, cook: 20, wait: 480, total: 510 },
   },
 });
@@ -34,7 +39,11 @@ const REPLY = {
     { number: 1, text: "Add to the shopping list: Ajwain, 1 g" },
     { number: 2, text: "Add to the shopping list: Cumin, 2 g" },
   ],
-  batch: "b-1", limits: ["30 minutes"], tries: 2, seconds: 2.5, tokens: 4000,
+  batch: "b-1",
+  limits: ["30 minutes"],
+  tries: 2,
+  seconds: 2.5,
+  tokens: 4000,
 };
 
 let answers: Record<string, () => Response | Promise<Response>>;
@@ -45,14 +54,24 @@ const events = (...list: [string, unknown][]) =>
 
 beforeEach(() => {
   calls.length = 0;
-  window.matchMedia = vi.fn().mockReturnValue({ matches: true, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} });
+  window.matchMedia = vi
+    .fn()
+    .mockReturnValue({
+      matches: true,
+      addEventListener() {},
+      removeEventListener() {},
+      addListener() {},
+      removeListener() {},
+    });
   Element.prototype.scrollIntoView = vi.fn();
   answers = {
     "/api/kitchen": () => json(KITCHEN),
     "/api/ask": () =>
       events(
         ["step", { tool: "search_recipes" }],
+        ["found", { tool: "search_recipes", count: 0, ruled_out: 0 }],
         ["step", { tool: "search_recipes" }],
+        ["found", { tool: "search_recipes", count: 9, ruled_out: 4 }],
         ["checks", { allergens: false, diet: true }],
         ["retry", {}],
         ["checks", { allergens: true, diet: true }],
@@ -83,12 +102,24 @@ test("shows who is eating and what to use soon", async () => {
 test("shows each step, the failed check and the retry, then the dish", async () => {
   await askSomething();
   expect(screen.getByText("Searched recipes for everyone eating, 2 times")).toBeInTheDocument();
+  const found = screen.getByText(/to choose from/);
+  expect(found).toHaveTextContent(/9 to choose from, .*4 ruled out/);
   expect(screen.getByText("did not pass")).toBeInTheDocument();
   expect(screen.getByText(/choosing again/)).toBeInTheDocument();
   expect(screen.getAllByText("Draft, not tested", { exact: false })).toHaveLength(2);
   expect(screen.getAllByText(/Includes 8 h of waiting/)).toHaveLength(2);
   expect(screen.getByText(/Keeping to: 30 minutes/)).toBeInTheDocument();
   expect(screen.getByText("Ajwain: to buy")).toBeInTheDocument();
+});
+
+test("motion can be paused, and stays paused", async () => {
+  window.matchMedia = vi.fn().mockReturnValue({ matches: false, addEventListener() {}, removeEventListener() {} });
+  localStorage.clear();
+  const { unmount } = render(<Cook />);
+  await userEvent.click(screen.getByRole("button", { name: "Pause motion" }));
+  unmount();
+  render(<Cook />);
+  expect(screen.getByRole("button", { name: "Play motion" })).toBeInTheDocument();
 });
 
 test("saves only what is ticked, and only after the button", async () => {

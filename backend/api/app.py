@@ -183,7 +183,7 @@ def _explain(problem: BaseException | None) -> str:
 async def ask(
     body: Ask, kitchen: TheKitchen, checkpointer: TheCheckpointer, models: TheModels
 ) -> AsyncIterable[ServerSentEvent]:
-    """Streams `step`, `checks` and `retry` as they happen, then one `answer` or `problem`."""
+    """Streams `step`, `found`, `checks` and `retry` live, then one `answer` or `problem`."""
     loop = asyncio.get_running_loop()
     events: asyncio.Queue[ServerSentEvent] = asyncio.Queue()
 
@@ -201,6 +201,7 @@ async def ask(
         backup=models[1],
         on_step=on_step,
         on_checks=lambda checks: send("checks", checks),
+        on_found=lambda found: send("found", found),
     )
 
     async def work() -> None:

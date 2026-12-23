@@ -1,15 +1,44 @@
 @import "tailwindcss";
 
+/* The painted wall behind the thali. Registering it lets the whole page fade from one to the next. */
+@property --wall {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0b4648;
+}
+.wall-host {
+  transition: --wall 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+[data-wall="peacock"] { --wall: #0b4648; }
+[data-wall="leaf"] { --wall: #1b5230; }
+[data-wall="chilli"] { --wall: #86241c; }
+[data-wall="aubergine"] { --wall: #532346; }
+
+@keyframes drift {
+  from { transform: translate(-50%, -50%) rotate(-14deg); }
+  to { transform: translate(-50%, calc(-50% + 14px)) rotate(18deg); }
+}
+.drift {
+  animation: drift 14s ease-in-out infinite alternate;
+}
+[data-still] .drift {
+  animation: none;
+}
+
+@theme inline {
+  --color-wall: var(--wall);
+}
+
 @theme {
-  --color-ground: #eceeed;
-  --color-card: #fbfcfb;
-  --color-raised: #f3f5f4;
+  --color-ground: #f1f4f2;
+  --color-card: #ffffff;
+  --color-raised: #f1f4f2;
   --color-ink: #1b2320;
   --color-ink-2: #4b5652;
   --color-ink-3: #5c6763;
   --color-line: rgb(27 35 32 / 0.11);
-  --color-turmeric: #f0ad1f;
-  --color-turmeric-deep: #dd9a0c;
+  --color-turmeric: #ffb41f;
+  --color-turmeric-deep: #f29f05;
   --color-leaf: #2c7536;
   --color-chilli: #b83220;
 
@@ -74,4 +103,12 @@
   .bowl-name {
     font-size: 18px;
   }
+}
+
+/* In the middle of the turn the plate names one bowl at a time. */
+.bowl {
+  transition: transform 420ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.bowl[data-on] {
+  transform: scale(1.13);
 }
