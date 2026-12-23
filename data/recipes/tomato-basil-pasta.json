@@ -1,0 +1,115 @@
+{
+  "slug": "tomato-basil-pasta",
+  "title": "Tomato basil pasta",
+  "aliases": ["penne al pomodoro"],
+  "cuisine": "Italian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["quick", "comfort"],
+  "minutes": {
+    "prep": 10,
+    "cook": 20,
+    "wait": 0
+  },
+  "spice": 0,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 3,
+  "ingredients": [
+    {
+      "ingredient": "penne",
+      "text": "250 g penne",
+      "qty": 250,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "5 to 6 ripe tomatoes",
+      "qty": 500,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "olive_oil",
+      "text": "2 tbsp olive oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "3 garlic cloves",
+      "qty": 12,
+      "unit": "g",
+      "prep": "crushed",
+      "optional": false
+    },
+    {
+      "ingredient": "basil",
+      "text": "20 basil leaves",
+      "qty": 10,
+      "unit": "g",
+      "prep": "torn",
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1/2 tsp sugar",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "black_pepper",
+      "text": "1/2 tsp black pepper",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "veg_hard_cheese",
+      "text": "30 g vegetarian parmesan",
+      "qty": 30,
+      "unit": "g",
+      "prep": "grated",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the olive oil and soften the garlic.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Add the tomatoes, sugar, salt and pepper and simmer until thick.",
+      "timer_seconds": 900
+    },
+    {
+      "text": "Meanwhile boil the penne until just firm.",
+      "timer_seconds": 660
+    },
+    {
+      "text": "Toss the drained pasta in the sauce with the basil and top with the cheese if using.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Ordinary parmesan is made with animal rennet, so it is not vegetarian."],
+  "storage": "Refrigerate and use within 2 days",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

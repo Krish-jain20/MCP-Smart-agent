@@ -1,0 +1,115 @@
+{
+  "slug": "mujaddara",
+  "title": "Mujaddara",
+  "aliases": ["lentils and rice with crisp onions"],
+  "cuisine": "Middle Eastern",
+  "meal": ["lunch", "dinner", "tiffin"],
+  "moods": ["comfort", "light"],
+  "minutes": {
+    "prep": 10,
+    "cook": 50,
+    "wait": 0
+  },
+  "spice": 0,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "brown_lentils",
+      "text": "1 cup (200 g) brown lentils",
+      "qty": 200,
+      "unit": "g",
+      "prep": "rinsed",
+      "optional": false
+    },
+    {
+      "ingredient": "basmati_rice",
+      "text": "3/4 cup (150 g) basmati rice",
+      "qty": 150,
+      "unit": "g",
+      "prep": "rinsed",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "3 large onions",
+      "qty": 350,
+      "unit": "g",
+      "prep": "thinly sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "olive_oil",
+      "text": "1/4 cup olive oil",
+      "qty": 60,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_powder",
+      "text": "1 1/2 tsp ground cumin",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cinnamon",
+      "text": "1 small cinnamon stick",
+      "qty": 1,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/2 tsp salt",
+      "qty": 9,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "black_pepper",
+      "text": "1/2 tsp black pepper",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "1 litre water",
+      "qty": 1000,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Fry the onions in the olive oil on medium heat, stirring, until deep brown and crisp. Lift out half for the top.",
+      "timer_seconds": 1200
+    },
+    {
+      "text": "Meanwhile boil the lentils in the water until half cooked.",
+      "timer_seconds": 900
+    },
+    {
+      "text": "Add the rice, cumin, cinnamon, salt, pepper and the remaining onions with their oil. Cover and cook on low heat until the water is gone.",
+      "timer_seconds": 1080
+    },
+    {
+      "text": "Rest, fluff and top with the crisp onions.",
+      "timer_seconds": 300
+    }
+  ],
+  "tips": [],
+  "storage": "Cool quickly, refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

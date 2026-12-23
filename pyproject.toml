@@ -1,0 +1,34 @@
+[project]
+name = "souschef-mcp"
+version = "0.1.0"
+description = "SousChef MCP: decides what a family should cook from what is in their kitchen"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20.1",
+    "pgvector>=0.5.1",
+    "psycopg[binary]>=3.3.11",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "sqlalchemy>=2.1.10",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["backend/db/migrations/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]

@@ -1,0 +1,147 @@
+{
+  "slug": "methi-thepla",
+  "title": "Methi thepla",
+  "aliases": ["gujarati thepla"],
+  "cuisine": "West Indian",
+  "meal": ["breakfast", "snack", "tiffin"],
+  "moods": ["quick", "travel"],
+  "minutes": {
+    "prep": 15,
+    "cook": 15,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "wheat_flour",
+      "text": "1 2/3 cups (200 g) whole wheat flour",
+      "qty": 200,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "besan",
+      "text": "1/3 cup besan",
+      "qty": 40,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "methi_leaves",
+      "text": "2 cups fresh methi leaves",
+      "qty": 80,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "curd",
+      "text": "1/3 cup curd",
+      "qty": 80,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/2 tsp turmeric",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "red_chilli_powder",
+      "text": "1 tsp red chilli powder",
+      "qty": 2.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_powder",
+      "text": "1/2 tsp cumin powder",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "ajwain",
+      "text": "1/2 tsp ajwain",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sesame_seeds",
+      "text": "1 tbsp sesame seeds",
+      "qty": 9,
+      "unit": "g",
+      "prep": null,
+      "optional": true
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1 tsp sugar",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "about 40 ml water",
+      "qty": 40,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "2 1/2 tbsp oil",
+      "qty": 40,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix everything except the water and 2 tablespoons of the oil, then add water a little at a time to make a soft dough.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Divide into 12 balls and roll each into a thin disc, dusting with flour.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Cook on a hot tawa, brushing with the remaining oil, until brown spots appear on both sides.",
+      "timer_seconds": 75
+    },
+    {
+      "text": "Stack in a cloth to keep them soft.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["This version leaves out ginger and garlic, so it works as a Jain dish."],
+  "storage": "Keeps at room temperature for 1 day. Refrigerate and use within 3 days",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

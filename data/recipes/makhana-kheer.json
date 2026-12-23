@@ -1,0 +1,111 @@
+{
+  "slug": "makhana-kheer",
+  "title": "Makhana kheer",
+  "aliases": ["fox nut pudding"],
+  "cuisine": "East Indian",
+  "meal": ["dessert", "fasting"],
+  "moods": ["festive", "comfort"],
+  "minutes": {
+    "prep": 5,
+    "cook": 30,
+    "wait": 0
+  },
+  "spice": 0,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "makhana",
+      "text": "2 1/2 cups (60 g) makhana",
+      "qty": 60,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "milk",
+      "text": "1 litre whole milk",
+      "qty": 1000,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "ghee",
+      "text": "2 tsp ghee",
+      "qty": 10,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1/3 cup sugar",
+      "qty": 60,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "green_cardamom",
+      "text": "4 green cardamom pods",
+      "qty": 4,
+      "unit": "piece",
+      "prep": "crushed",
+      "optional": false
+    },
+    {
+      "ingredient": "almond",
+      "text": "12 almonds",
+      "qty": 15,
+      "unit": "g",
+      "prep": "slivered",
+      "optional": true
+    },
+    {
+      "ingredient": "raisins",
+      "text": "1 1/2 tbsp raisins",
+      "qty": 15,
+      "unit": "g",
+      "prep": null,
+      "optional": true
+    },
+    {
+      "ingredient": "saffron",
+      "text": "a pinch of saffron",
+      "qty": 0.1,
+      "unit": "g",
+      "prep": null,
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the ghee and roast the makhana on low heat until crisp. Crush half of them.",
+      "timer_seconds": 360
+    },
+    {
+      "text": "Bring the milk to the boil in a heavy pan, then simmer, stirring often, until slightly thick.",
+      "timer_seconds": 720
+    },
+    {
+      "text": "Add all the makhana and cook until soft.",
+      "timer_seconds": 480
+    },
+    {
+      "text": "Stir in the sugar, cardamom and saffron.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Top with the almonds and raisins. Serve warm or cold.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 2 days",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

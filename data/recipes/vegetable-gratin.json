@@ -1,0 +1,143 @@
+{
+  "slug": "vegetable-gratin",
+  "title": "Vegetable gratin",
+  "aliases": ["vegetables au gratin"],
+  "cuisine": "Continental",
+  "meal": ["dinner"],
+  "moods": ["comfort", "weekend", "party"],
+  "minutes": {
+    "prep": 15,
+    "cook": 40,
+    "wait": 0
+  },
+  "spice": 0,
+  "difficulty": "medium",
+  "equipment": ["stove", "oven"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "cauliflower",
+      "text": "1/2 cauliflower",
+      "qty": 300,
+      "unit": "g",
+      "prep": "cut into florets",
+      "optional": false
+    },
+    {
+      "ingredient": "carrot",
+      "text": "2 carrots",
+      "qty": 140,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "french_beans",
+      "text": "100 g french beans",
+      "qty": 100,
+      "unit": "g",
+      "prep": "cut short",
+      "optional": false
+    },
+    {
+      "ingredient": "sweet_corn",
+      "text": "1/2 cup sweet corn",
+      "qty": 80,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "butter",
+      "text": "3 tbsp butter",
+      "qty": 40,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "maida",
+      "text": "1/4 cup maida",
+      "qty": 35,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "milk",
+      "text": "500 ml milk",
+      "qty": 500,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "processed_cheese",
+      "text": "100 g processed cheese",
+      "qty": 100,
+      "unit": "g",
+      "prep": "grated",
+      "optional": false
+    },
+    {
+      "ingredient": "breadcrumbs",
+      "text": "1/4 cup breadcrumbs",
+      "qty": 30,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "black_pepper",
+      "text": "1/2 tsp black pepper",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "nutmeg",
+      "text": "a pinch of ground nutmeg",
+      "qty": 0.3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "qty": 5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oven to 200 C. Boil the cauliflower, carrots and beans until nearly tender, then drain.",
+      "timer_seconds": 360
+    },
+    {
+      "text": "Melt the butter, stir in the maida and cook without browning.",
+      "timer_seconds": 90
+    },
+    {
+      "text": "Whisk in the milk a little at a time and cook until thick.",
+      "timer_seconds": 360
+    },
+    {
+      "text": "Stir in half the cheese, the salt, pepper and nutmeg, then the vegetables and corn.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Tip into a baking dish, top with the breadcrumbs and remaining cheese, and bake until golden.",
+      "timer_seconds": 1200
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 2 days",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

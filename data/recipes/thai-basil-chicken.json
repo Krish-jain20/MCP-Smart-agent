@@ -1,0 +1,123 @@
+{
+  "slug": "thai-basil-chicken",
+  "title": "Thai basil chicken",
+  "aliases": ["pad krapow gai"],
+  "cuisine": "Thai",
+  "meal": ["lunch", "dinner"],
+  "moods": ["quick", "high energy"],
+  "minutes": {
+    "prep": 10,
+    "cook": 10,
+    "wait": 0
+  },
+  "spice": 3,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 3,
+  "ingredients": [
+    {
+      "ingredient": "chicken_mince",
+      "text": "450 g chicken mince",
+      "qty": 450,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "thai_basil",
+      "text": "2 handfuls of Thai basil",
+      "qty": 20,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "6 garlic cloves",
+      "qty": 24,
+      "unit": "g",
+      "prep": "crushed",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "3 green chillies",
+      "qty": 12,
+      "unit": "g",
+      "prep": "crushed",
+      "optional": false
+    },
+    {
+      "ingredient": "french_beans",
+      "text": "a handful of green beans",
+      "qty": 80,
+      "unit": "g",
+      "prep": "chopped small",
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "2 tbsp oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "oyster_sauce",
+      "text": "4 tsp oyster sauce",
+      "qty": 20,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "soy_sauce",
+      "text": "1 tbsp soy sauce",
+      "qty": 15,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "fish_sauce",
+      "text": "1 tsp fish sauce",
+      "qty": 5,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1 1/2 tsp sugar",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the oil in a wok and fry the garlic and chillies.",
+      "timer_seconds": 30
+    },
+    {
+      "text": "Add the chicken mince and break it up on high heat until browned and cooked through, with no pink left.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Add the beans, oyster sauce, soy sauce, fish sauce and sugar and stir-fry.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Take off the heat and fold in the basil until it wilts.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate within 2 hours and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

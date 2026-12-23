@@ -1,0 +1,91 @@
+{
+  "slug": "aglio-e-olio",
+  "title": "Spaghetti aglio e olio",
+  "aliases": ["garlic and oil spaghetti"],
+  "cuisine": "Italian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["quick", "light"],
+  "minutes": {
+    "prep": 5,
+    "cook": 15,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 2,
+  "ingredients": [
+    {
+      "ingredient": "spaghetti",
+      "text": "200 g spaghetti",
+      "qty": 200,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "olive_oil",
+      "text": "3 1/2 tbsp olive oil",
+      "qty": 50,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "6 garlic cloves",
+      "qty": 24,
+      "unit": "g",
+      "prep": "thinly sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "chilli_flakes",
+      "text": "1 tsp chilli flakes",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "parsley",
+      "text": "a handful of parsley",
+      "qty": 10,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "qty": 6,
+      "unit": "g",
+      "prep": "for the pasta water",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Boil the spaghetti in salted water until just firm. Keep a cup of the water.",
+      "timer_seconds": 540
+    },
+    {
+      "text": "Meanwhile warm the olive oil on low heat with the garlic until pale gold.",
+      "timer_seconds": 240
+    },
+    {
+      "text": "Add the chilli flakes, then the drained pasta and a splash of pasta water. Toss until glossy.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Stir in the parsley and serve.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Pull the garlic off the heat while it is pale. Brown garlic is bitter."],
+  "storage": "Best eaten fresh",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

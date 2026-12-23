@@ -1,0 +1,167 @@
+{
+  "slug": "chilli-paneer",
+  "title": "Chilli paneer",
+  "aliases": ["paneer chilli"],
+  "cuisine": "Indo-Chinese",
+  "meal": ["snack", "dinner"],
+  "moods": ["party", "quick"],
+  "minutes": {
+    "prep": 15,
+    "cook": 15,
+    "wait": 0
+  },
+  "spice": 2,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 3,
+  "ingredients": [
+    {
+      "ingredient": "paneer",
+      "text": "300 g paneer",
+      "qty": 300,
+      "unit": "g",
+      "prep": "cubed",
+      "optional": false
+    },
+    {
+      "ingredient": "cornflour",
+      "text": "1/4 cup cornflour",
+      "qty": 30,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "3 tbsp oil",
+      "qty": 45,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "4 garlic cloves",
+      "qty": 16,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "ginger",
+      "text": "1 inch ginger",
+      "qty": 10,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "3 green chillies",
+      "qty": 12,
+      "unit": "g",
+      "prep": "slit",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 onion",
+      "qty": 110,
+      "unit": "g",
+      "prep": "cut into petals",
+      "optional": false
+    },
+    {
+      "ingredient": "capsicum",
+      "text": "1 capsicum",
+      "qty": 120,
+      "unit": "g",
+      "prep": "cubed",
+      "optional": false
+    },
+    {
+      "ingredient": "soy_sauce",
+      "text": "5 tsp soy sauce",
+      "qty": 25,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "chilli_sauce",
+      "text": "4 tsp red chilli sauce",
+      "qty": 20,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "vinegar",
+      "text": "1 tsp vinegar",
+      "qty": 5,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "black_pepper",
+      "text": "1/2 tsp black pepper",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1/3 tsp salt",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "100 ml water",
+      "qty": 100,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Toss the paneer with the salt, pepper and most of the cornflour.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Shallow fry the paneer in the oil until golden, then lift it out.",
+      "timer_seconds": 240
+    },
+    {
+      "text": "In the same pan fry the garlic, ginger and chillies.",
+      "timer_seconds": 40
+    },
+    {
+      "text": "Add the onion and capsicum and stir-fry on high heat.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Add the soy sauce, chilli sauce and vinegar.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Mix the remaining cornflour with the water, stir in and cook until glossy.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Return the paneer to the pan and toss.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

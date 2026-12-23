@@ -1,0 +1,167 @@
+{
+  "slug": "cholar-dal",
+  "title": "Cholar dal",
+  "aliases": ["bengali chana dal"],
+  "cuisine": "East Indian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["festive", "comfort"],
+  "minutes": {
+    "prep": 10,
+    "cook": 40,
+    "wait": 60
+  },
+  "spice": 1,
+  "difficulty": "medium",
+  "equipment": ["stove", "pressure cooker"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "chana_dal",
+      "text": "1 cup (200 g) chana dal",
+      "qty": 200,
+      "unit": "g",
+      "prep": "soaked for 1 hour",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "800 ml water",
+      "qty": 800,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coconut",
+      "text": "1/4 cup fresh coconut",
+      "qty": 40,
+      "unit": "g",
+      "prep": "cut into small bits",
+      "optional": false
+    },
+    {
+      "ingredient": "ghee",
+      "text": "2 tbsp ghee",
+      "qty": 30,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "bay_leaf",
+      "text": "2 bay leaves",
+      "qty": 2,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cinnamon",
+      "text": "1 small cinnamon stick",
+      "qty": 1,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "clove",
+      "text": "3 cloves",
+      "qty": 3,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "green_cardamom",
+      "text": "3 green cardamom pods",
+      "qty": 3,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "dry_red_chilli",
+      "text": "2 dried red chillies",
+      "qty": 2,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_seeds",
+      "text": "1 tsp cumin seeds",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "ginger",
+      "text": "1 inch ginger",
+      "qty": 10,
+      "unit": "g",
+      "prep": "grated",
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/2 tsp turmeric",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "raisins",
+      "text": "1 1/2 tbsp raisins",
+      "qty": 15,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "2 1/2 tsp sugar",
+      "qty": 10,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 8,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Pressure cook the soaked dal with the water, turmeric and salt until soft but still holding its shape.",
+      "timer_seconds": 1200
+    },
+    {
+      "text": "Heat the ghee and fry the coconut bits until golden. Lift them out.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "In the same ghee add the bay leaves, cinnamon, cloves, cardamom, dried chillies and cumin seeds.",
+      "timer_seconds": 30
+    },
+    {
+      "text": "Add the ginger, then the dal, sugar and raisins. Simmer until thick.",
+      "timer_seconds": 600
+    },
+    {
+      "text": "Scatter the fried coconut on top.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate and use within 2 days",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "chicken-burrito-bowl",
+  "title": "Chicken burrito bowl",
+  "aliases": ["chicken rice bowl"],
+  "cuisine": "Mexican",
+  "meal": ["lunch", "dinner"],
+  "moods": ["high energy", "weekend"],
+  "minutes": {
+    "prep": 20,
+    "cook": 30,
+    "wait": 0
+  },
+  "spice": 2,
+  "difficulty": "medium",
+  "equipment": ["stove"],
+  "servings": 3,
+  "ingredients": [
+    {
+      "ingredient": "chicken_breast",
+      "text": "400 g boneless chicken",
+      "qty": 400,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "basmati_rice",
+      "text": "1 cup minus 2 tbsp (180 g) basmati rice",
+      "qty": 180,
+      "unit": "g",
+      "prep": "rinsed",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "360 ml water",
+      "qty": 360,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "1 1/2 tbsp oil",
+      "qty": 25,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "2 garlic cloves",
+      "qty": 8,
+      "unit": "g",
+      "prep": "crushed",
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_powder",
+      "text": "1 tsp ground cumin",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "paprika",
+      "text": "1 tsp smoked paprika",
+      "qty": 2.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "red_chilli_powder",
+      "text": "1/2 tsp chilli powder",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 7,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1 lime",
+      "qty": 1,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    },
+    {
+      "ingredient": "sweet_corn",
+      "text": "2/3 cup sweet corn",
+      "qty": 100,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "2 tomatoes",
+      "qty": 180,
+      "unit": "g",
+      "prep": "diced",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1/2 onion",
+      "qty": 60,
+      "unit": "g",
+      "prep": "finely chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "lettuce",
+      "text": "1 cup lettuce",
+      "qty": 60,
+      "unit": "g",
+      "prep": "shredded",
+      "optional": false
+    },
+    {
+      "ingredient": "avocado",
+      "text": "1 avocado",
+      "qty": 1,
+      "unit": "piece",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "curd",
+      "text": "1/4 cup thick curd",
+      "qty": 60,
+      "unit": "g",
+      "prep": null,
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cook the rice in the water with a little of the salt until done.",
+      "timer_seconds": 720
+    },
+    {
+      "text": "Mix the chicken with the garlic, cumin, paprika, chilli powder, most of the remaining salt and half the lime juice.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Heat the oil and fry the chicken in one layer until browned and cooked through, with no pink inside.",
+      "timer_seconds": 540
+    },
+    {
+      "text": "Fry the corn in the same pan.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Mix the tomatoes, onion, remaining lime juice and a pinch of salt to make a salsa.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Build bowls of rice, chicken, corn, salsa, lettuce and avocado. Top with the curd if using.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Use a clean board and knife for the salad vegetables."],
+  "storage": "Refrigerate the chicken and rice within 1 hour and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

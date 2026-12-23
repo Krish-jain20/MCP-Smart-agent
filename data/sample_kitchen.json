@@ -1,0 +1,56 @@
+{
+  "family": {"name": "Sample family", "weekly_budget": 2500},
+  "people": [
+    {"name": "Arjun", "diet": "any", "allergies": ["peanut"], "language": "en"},
+    {"name": "Meera", "diet": "veg", "allergies": [], "language": "en"},
+    {"name": "Kabir", "diet": "eggless", "allergies": [], "language": "en"},
+    {"name": "Nirmala", "diet": "jain", "allergies": [], "language": "hi"}
+  ],
+  "pantry": [
+    {"ingredient": "spinach", "qty": 250, "unit": "g", "place": "fridge", "bought_days_ago": 2, "expires_in_days": 1},
+    {"ingredient": "methi_leaves", "qty": 100, "unit": "g", "place": "fridge", "bought_days_ago": 2, "expires_in_days": 2},
+    {"ingredient": "coriander_leaves", "qty": 50, "unit": "g", "place": "fridge", "bought_days_ago": 4, "expires_in_days": 2},
+    {"ingredient": "curd", "qty": 500, "unit": "g", "place": "fridge", "bought_days_ago": 3, "expires_in_days": 3},
+    {"ingredient": "paneer", "qty": 200, "unit": "g", "place": "fridge", "bought_days_ago": 2, "expires_in_days": 3},
+    {"ingredient": "milk", "qty": 1000, "unit": "ml", "place": "fridge", "bought_days_ago": 1, "expires_in_days": 2},
+    {"ingredient": "tomato", "qty": 500, "unit": "g", "place": "fridge", "bought_days_ago": 3, "expires_in_days": 5},
+    {"ingredient": "onion", "qty": 1000, "unit": "g", "place": "room", "bought_days_ago": 7, "expires_in_days": 23},
+    {"ingredient": "potato", "qty": 1000, "unit": "g", "place": "room", "bought_days_ago": 7, "expires_in_days": 14},
+    {"ingredient": "lemon", "qty": 4, "unit": "piece", "place": "fridge", "bought_days_ago": 5, "expires_in_days": 23},
+    {"ingredient": "green_chilli", "qty": 50, "unit": "g", "place": "fridge", "bought_days_ago": 4, "expires_in_days": 8},
+    {"ingredient": "curry_leaves", "qty": 10, "unit": "g", "place": "fridge", "bought_days_ago": 4, "expires_in_days": 8},
+    {"ingredient": "egg", "qty": 6, "unit": "piece", "place": "fridge", "bought_days_ago": 5, "expires_in_days": 23},
+    {"ingredient": "rice", "qty": 3000, "unit": "g", "place": "room", "bought_days_ago": 30, "expires_in_days": 335},
+    {"ingredient": "wheat_flour", "qty": 400, "unit": "g", "place": "room", "bought_days_ago": 40, "expires_in_days": 50, "low_stock_below": 1000},
+    {"ingredient": "besan", "qty": 500, "unit": "g", "place": "room", "bought_days_ago": 30, "expires_in_days": 90},
+    {"ingredient": "moong_dal", "qty": 500, "unit": "g", "place": "room", "bought_days_ago": 30, "expires_in_days": 335},
+    {"ingredient": "toor_dal", "qty": 100, "unit": "g", "place": "room", "bought_days_ago": 60, "expires_in_days": 305, "low_stock_below": 250},
+    {"ingredient": "chana_dal", "qty": 250, "unit": "g", "place": "room", "bought_days_ago": 60, "expires_in_days": 305},
+    {"ingredient": "urad_dal", "qty": 250, "unit": "g", "place": "room", "bought_days_ago": 60, "expires_in_days": 305},
+    {"ingredient": "sunflower_oil", "qty": 150, "unit": "ml", "place": "room", "bought_days_ago": 45, "expires_in_days": 135, "low_stock_below": 250},
+    {"ingredient": "ghee", "qty": 200, "unit": "g", "place": "room", "bought_days_ago": 30, "expires_in_days": 150},
+    {"ingredient": "sugar", "qty": 1000, "unit": "g", "place": "room", "bought_days_ago": 30, "expires_in_days": 700},
+    {"ingredient": "salt", "qty": 800, "unit": "g", "place": "room", "bought_days_ago": 60, "expires_in_days": 1000},
+    {"ingredient": "turmeric", "qty": 80, "unit": "g", "place": "room", "bought_days_ago": 60, "expires_in_days": 305},
+    {"ingredient": "red_chilli_powder", "qty": 80, "unit": "g", "place": "room", "bought_days_ago": 60, "expires_in_days": 210},
+    {"ingredient": "cumin_seeds", "qty": 60, "unit": "g", "place": "room", "bought_days_ago": 60, "expires_in_days": 305},
+    {"ingredient": "mustard_seeds", "qty": 60, "unit": "g", "place": "room", "bought_days_ago": 60, "expires_in_days": 305},
+    {"ingredient": "dry_red_chilli", "qty": 30, "unit": "g", "place": "room", "bought_days_ago": 60, "expires_in_days": 305},
+    {"ingredient": "asafoetida", "qty": 20, "unit": "g", "place": "room", "bought_days_ago": 60, "expires_in_days": 305}
+  ],
+  "cooked": [
+    {"recipe": "rajma", "days_ago": 1, "servings": 3},
+    {"recipe": "tomato-rasam", "days_ago": 3, "servings": 4},
+    {"recipe": "palak-paneer", "days_ago": 12, "servings": 3},
+    {"recipe": "vegetable-sambar", "days_ago": 5, "servings": 3},
+    {"recipe": "gujarati-kadhi", "days_ago": 16, "servings": 4}
+  ],
+  "ratings": [
+    {"person": "Arjun", "recipe": "rajma", "stars": 5},
+    {"person": "Arjun", "recipe": "vegetable-sambar", "stars": 3},
+    {"person": "Meera", "recipe": "palak-paneer", "stars": 5},
+    {"person": "Meera", "recipe": "vegetable-sambar", "stars": 4},
+    {"person": "Kabir", "recipe": "palak-paneer", "stars": 4},
+    {"person": "Nirmala", "recipe": "gujarati-kadhi", "stars": 5}
+  ]
+}

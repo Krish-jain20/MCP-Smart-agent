@@ -1,0 +1,6478 @@
+[
+  {
+    "key": "spinach",
+    "name": "Spinach",
+    "aliases": {
+      "en": ["spinach leaves", "baby spinach"],
+      "indian": ["palak"],
+      "hi": ["पालक"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 30,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Mumbai"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 3,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 23,
+      "protein": 2.86,
+      "carbs": 3.63,
+      "fat": 0.39,
+      "fibre": 2.2,
+      "source": "USDA FoodData Central 168462: Spinach, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": [10, 11, 12, 1, 2, 3]
+  },
+  {
+    "key": "potato",
+    "name": "Potato",
+    "aliases": {
+      "en": ["potatoes"],
+      "indian": ["aloo", "alu", "batata"],
+      "hi": ["आलू"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 120,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 22.37,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 21,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 77,
+      "protein": 2.05,
+      "carbs": 17.5,
+      "fat": 0.09,
+      "fibre": 2.1,
+      "source": "USDA FoodData Central 170026: Potatoes, flesh and skin, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "onion",
+    "name": "Onion",
+    "aliases": {
+      "en": ["onions", "red onion"],
+      "indian": ["pyaz", "pyaaz", "kanda"],
+      "hi": ["प्याज"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 110,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 43.64,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 30,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 40,
+      "protein": 1.1,
+      "carbs": 9.34,
+      "fat": 0.1,
+      "fibre": 1.7,
+      "source": "USDA FoodData Central 170000: Onions, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "tomato",
+    "name": "Tomato",
+    "aliases": {
+      "en": ["tomatoes"],
+      "indian": ["tamatar"],
+      "hi": ["टमाटर"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 90,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 33.02,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 4,
+      "fridge": 8,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 18,
+      "protein": 0.88,
+      "carbs": 3.89,
+      "fat": 0.2,
+      "fibre": 1.2,
+      "source": "USDA FoodData Central 170457: Tomatoes, red, ripe, raw, year round average"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "garlic",
+    "name": "Garlic",
+    "aliases": {
+      "en": ["garlic cloves", "garlic clove"],
+      "indian": ["lahsun", "lehsun"],
+      "hi": ["लहसुन"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 4,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 180,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Mumbai"
+    },
+    "shelf_life_days": {
+      "room": 45,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 149,
+      "protein": 6.36,
+      "carbs": 33.1,
+      "fat": 0.5,
+      "fibre": 2.1,
+      "source": "USDA FoodData Central 169230: Garlic, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "ginger",
+    "name": "Ginger",
+    "aliases": {
+      "en": ["fresh ginger", "ginger root"],
+      "indian": ["adrak"],
+      "hi": ["अदरक"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 110,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 10,
+      "fridge": 25,
+      "freezer": 120,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 80,
+      "protein": 1.82,
+      "carbs": 17.8,
+      "fat": 0.75,
+      "fibre": 2,
+      "source": "USDA FoodData Central 169231: Ginger root, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "green_chilli",
+    "name": "Green chilli",
+    "aliases": {
+      "en": ["green chillies", "green chili", "green chilies"],
+      "indian": ["hari mirch", "hari mirchi"],
+      "hi": ["हरी मिर्च"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 4,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 40,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 3,
+      "fridge": 12,
+      "freezer": 120,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 40,
+      "protein": 2,
+      "carbs": 9.46,
+      "fat": 0.2,
+      "fibre": 1.5,
+      "source": "USDA FoodData Central 170497: Peppers, hot chili, green, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "coriander_leaves",
+    "name": "Coriander leaves",
+    "aliases": {
+      "en": ["fresh coriander", "cilantro", "chopped coriander"],
+      "indian": ["hara dhania", "dhania patta", "kothimbir"],
+      "hi": ["हरा धनिया"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 90,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Mumbai"
+    },
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 6,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 23,
+      "protein": 2.13,
+      "carbs": 3.67,
+      "fat": 0.52,
+      "fibre": 2.8,
+      "source": "USDA FoodData Central 169997: Coriander (cilantro) leaves, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "mint_leaves",
+    "name": "Mint leaves",
+    "aliases": {
+      "en": ["mint", "fresh mint"],
+      "indian": ["pudina"],
+      "hi": ["पुदीना"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 6,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 44,
+      "protein": 3.29,
+      "carbs": 8.41,
+      "fat": 0.73,
+      "fibre": 6.8,
+      "source": "USDA FoodData Central 173475: Spearmint, fresh"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "curry_leaves",
+    "name": "Curry leaves",
+    "aliases": {
+      "en": ["curry leaf"],
+      "indian": ["kadi patta", "karivepaku"],
+      "hi": ["करी पत्ता"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 0.2,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 12,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "methi_leaves",
+    "name": "Fenugreek leaves",
+    "aliases": {
+      "en": ["fresh fenugreek"],
+      "indian": ["methi leaves", "methi patta"],
+      "hi": ["मेथी"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 40,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Mumbai"
+    },
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 4,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": [11, 12, 1, 2, 3]
+  },
+  {
+    "key": "cauliflower",
+    "name": "Cauliflower",
+    "aliases": {
+      "en": ["cauliflower florets"],
+      "indian": ["gobi", "gobhi", "phool gobhi"],
+      "hi": ["फूलगोभी"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 600,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 20,
+      "unit": "piece",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 6,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 25,
+      "protein": 1.92,
+      "carbs": 4.97,
+      "fat": 0.28,
+      "fibre": 2,
+      "source": "USDA FoodData Central 169986: Cauliflower, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": [10, 11, 12, 1, 2, 3]
+  },
+  {
+    "key": "cabbage",
+    "name": "Cabbage",
+    "aliases": {
+      "en": ["green cabbage"],
+      "indian": ["patta gobhi", "band gobhi"],
+      "hi": ["पत्ता गोभी"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 800,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 40,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 4,
+      "fridge": 20,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 25,
+      "protein": 1.28,
+      "carbs": 5.8,
+      "fat": 0.1,
+      "fibre": 2.5,
+      "source": "USDA FoodData Central 169975: Cabbage, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "carrot",
+    "name": "Carrot",
+    "aliases": {
+      "en": ["carrots"],
+      "indian": ["gajar"],
+      "hi": ["गाजर"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 70,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 70,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 4,
+      "fridge": 20,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 41,
+      "protein": 0.93,
+      "carbs": 9.58,
+      "fat": 0.24,
+      "fibre": 2.8,
+      "source": "USDA FoodData Central 170393: Carrots, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": [11, 12, 1, 2, 3]
+  },
+  {
+    "key": "beetroot",
+    "name": "Beetroot",
+    "aliases": {
+      "en": ["beet", "beets"],
+      "indian": ["chukandar"],
+      "hi": ["चुकंदर"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 120,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 45,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 5,
+      "fridge": 20,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 43,
+      "protein": 1.61,
+      "carbs": 9.56,
+      "fat": 0.17,
+      "fibre": 2.8,
+      "source": "USDA FoodData Central 169145: Beets, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "radish",
+    "name": "Radish",
+    "aliases": {
+      "en": ["white radish", "daikon"],
+      "indian": ["mooli", "muli"],
+      "hi": ["मूली"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 150,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 26,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 10,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 18,
+      "protein": 0.6,
+      "carbs": 4.1,
+      "fat": 0.1,
+      "fibre": 1.6,
+      "source": "USDA FoodData Central 168451: Radishes, oriental, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": [11, 12, 1, 2]
+  },
+  {
+    "key": "sweet_potato",
+    "name": "Sweet potato",
+    "aliases": {
+      "en": ["sweet potatoes"],
+      "indian": ["shakarkandi", "shakarkand"],
+      "hi": ["शकरकंद"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 150,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 90,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 14,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 86,
+      "protein": 1.57,
+      "carbs": 20.1,
+      "fat": 0.05,
+      "fibre": 3,
+      "source": "USDA FoodData Central 168482: Sweet potato, raw, unprepared"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": [10, 11, 12, 1, 2]
+  },
+  {
+    "key": "capsicum",
+    "name": "Capsicum",
+    "aliases": {
+      "en": ["bell pepper", "bell peppers", "green capsicum", "red capsicum"],
+      "indian": ["shimla mirch"],
+      "hi": ["शिमला मिर्च"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 120,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 110,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 3,
+      "fridge": 8,
+      "freezer": 120,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 20,
+      "protein": 0.86,
+      "carbs": 4.64,
+      "fat": 0.17,
+      "fibre": 1.7,
+      "source": "USDA FoodData Central 170427: Peppers, sweet, green, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "green_peas",
+    "name": "Green peas",
+    "aliases": {
+      "en": ["peas", "frozen peas"],
+      "indian": ["matar", "hara matar"],
+      "hi": ["मटर"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 80,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Mumbai"
+    },
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 4,
+      "freezer": 240,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 81,
+      "protein": 5.42,
+      "carbs": 14.4,
+      "fat": 0.4,
+      "fibre": 5.7,
+      "source": "USDA FoodData Central 170419: Peas, green, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "french_beans",
+    "name": "French beans",
+    "aliases": {
+      "en": ["green beans"],
+      "indian": ["farasbi"],
+      "hi": ["फ्रेंच बीन्स"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 90,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 6,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 31,
+      "protein": 1.83,
+      "carbs": 6.97,
+      "fat": 0.22,
+      "fibre": 2.7,
+      "source": "USDA FoodData Central 169961: Beans, snap, green, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "okra",
+    "name": "Okra",
+    "aliases": {
+      "en": ["ladyfinger", "lady finger", "ladies finger"],
+      "indian": ["bhindi"],
+      "hi": ["भिंडी"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 12,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 95,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 4,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 33,
+      "protein": 1.93,
+      "carbs": 7.45,
+      "fat": 0.19,
+      "fibre": 3.2,
+      "source": "USDA FoodData Central 169260: Okra, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": [4, 5, 6, 7, 8, 9]
+  },
+  {
+    "key": "eggplant",
+    "name": "Eggplant",
+    "aliases": {
+      "en": ["aubergine", "brinjal"],
+      "indian": ["baingan"],
+      "hi": ["बैंगन"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 250,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 42.05,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 3,
+      "fridge": 6,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 25,
+      "protein": 0.98,
+      "carbs": 5.88,
+      "fat": 0.18,
+      "fibre": 3,
+      "source": "USDA FoodData Central 169228: Eggplant, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "bottle_gourd",
+    "name": "Bottle gourd",
+    "aliases": {
+      "en": ["calabash"],
+      "indian": ["lauki", "doodhi", "ghiya"],
+      "hi": ["लौकी"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 600,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 32,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 4,
+      "fridge": 12,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 14,
+      "protein": 0.62,
+      "carbs": 3.39,
+      "fat": 0.02,
+      "fibre": 0.5,
+      "source": "USDA FoodData Central 169232: Gourd, white-flowered (calabash), raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": [4, 5, 6, 7, 8, 9]
+  },
+  {
+    "key": "bitter_gourd",
+    "name": "Bitter gourd",
+    "aliases": {
+      "en": ["bitter melon"],
+      "indian": ["karela"],
+      "hi": ["करेला"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 80,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 90,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 5,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 17,
+      "protein": 1,
+      "carbs": 3.7,
+      "fat": 0.17,
+      "fibre": 2.8,
+      "source": "USDA FoodData Central 168393: Balsam-pear (bitter gourd), pods, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": [4, 5, 6, 7, 8, 9]
+  },
+  {
+    "key": "pumpkin",
+    "name": "Pumpkin",
+    "aliases": {
+      "en": ["yellow pumpkin"],
+      "indian": ["kaddu", "sitaphal sabzi"],
+      "hi": ["कद्दू"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 55,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 20,
+      "fridge": 5,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 26,
+      "protein": 1,
+      "carbs": 6.5,
+      "fat": 0.1,
+      "fibre": 0.5,
+      "source": "USDA FoodData Central 168448: Pumpkin, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "drumstick",
+    "name": "Drumstick",
+    "aliases": {
+      "en": ["moringa pods", "drumsticks"],
+      "indian": ["sahjan", "saragwa"],
+      "hi": ["सहजन"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 60,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 60,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 6,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 37,
+      "protein": 2.1,
+      "carbs": 8.53,
+      "fat": 0.2,
+      "fibre": 3.2,
+      "source": "USDA FoodData Central 170483: Drumstick pods, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "cucumber",
+    "name": "Cucumber",
+    "aliases": {
+      "en": ["cucumbers"],
+      "indian": ["kheera", "kakdi"],
+      "hi": ["खीरा"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 200,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 50,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Delhi"
+    },
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 6,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 15,
+      "protein": 0.65,
+      "carbs": 3.63,
+      "fat": 0.11,
+      "fibre": 0.5,
+      "source": "USDA FoodData Central 168409: Cucumber, with peel, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": [3, 4, 5, 6, 7]
+  },
+  {
+    "key": "zucchini",
+    "name": "Zucchini",
+    "aliases": {
+      "en": ["courgette"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 200,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 6,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 17,
+      "protein": 1.21,
+      "carbs": 3.11,
+      "fat": 0.32,
+      "fibre": 1,
+      "source": "USDA FoodData Central 169291: Squash, summer, zucchini, includes skin, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "spring_onion",
+    "name": "Spring onion",
+    "aliases": {
+      "en": ["spring onions", "scallions", "scallion", "green onion"],
+      "indian": ["hara pyaz"],
+      "hi": ["हरा प्याज"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 15,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 140,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Mumbai"
+    },
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 6,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 32,
+      "protein": 1.83,
+      "carbs": 7.34,
+      "fat": 0.19,
+      "fibre": 2.6,
+      "source": "USDA FoodData Central 170005: Onions, spring or scallions (includes tops and bulb), raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "lettuce",
+    "name": "Lettuce",
+    "aliases": {
+      "en": ["lettuce leaves", "iceberg lettuce"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 6,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 14,
+      "protein": 0.9,
+      "carbs": 2.97,
+      "fat": 0.14,
+      "fibre": 1.2,
+      "source": "USDA FoodData Central 169248: Lettuce, iceberg (includes crisphead types), raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "celery",
+    "name": "Celery",
+    "aliases": {
+      "en": ["celery stalk", "celery stick"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 40,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 12,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 14,
+      "protein": 0.69,
+      "carbs": 2.97,
+      "fat": 0.17,
+      "fibre": 1.6,
+      "source": "USDA FoodData Central 169988: Celery, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "mushroom",
+    "name": "Mushroom",
+    "aliases": {
+      "en": ["mushrooms", "button mushrooms"],
+      "indian": ["khumb", "dhingri"],
+      "hi": ["मशरूम"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 15,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 220,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Mumbai"
+    },
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 4,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 22,
+      "protein": 3.09,
+      "carbs": 3.26,
+      "fat": 0.34,
+      "fibre": 1,
+      "source": "USDA FoodData Central 169251: Mushrooms, white, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["mushroom"],
+    "season_months": []
+  },
+  {
+    "key": "sweet_corn",
+    "name": "Sweet corn",
+    "aliases": {
+      "en": ["corn kernels", "sweetcorn"],
+      "indian": ["makai dana"],
+      "hi": ["स्वीट कॉर्न"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 3,
+      "freezer": 240,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 86,
+      "protein": 3.27,
+      "carbs": 18.7,
+      "fat": 1.35,
+      "fibre": 2,
+      "source": "USDA FoodData Central 169998: Corn, sweet, yellow, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "basil",
+    "name": "Basil",
+    "aliases": {
+      "en": ["basil leaves", "sweet basil"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 0.5,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 4,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 23,
+      "protein": 3.15,
+      "carbs": 2.65,
+      "fat": 0.64,
+      "fibre": 1.6,
+      "source": "USDA FoodData Central 172232: Basil, fresh"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "thai_basil",
+    "name": "Thai basil",
+    "aliases": {
+      "en": ["thai basil leaves"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 0.5,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 4,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 23,
+      "protein": 3.15,
+      "carbs": 2.65,
+      "fat": 0.64,
+      "fibre": 1.6,
+      "source": "USDA FoodData Central 172232: Basil, fresh"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "parsley",
+    "name": "Parsley",
+    "aliases": {
+      "en": ["parsley leaves", "flat leaf parsley"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 7,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 36,
+      "protein": 2.97,
+      "carbs": 6.33,
+      "fat": 0.79,
+      "fibre": 3.3,
+      "source": "USDA FoodData Central 170416: Parsley, fresh"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "lemongrass",
+    "name": "Lemongrass",
+    "aliases": {
+      "en": ["lemon grass"],
+      "indian": ["gavti chai", "hari chai patti"],
+      "hi": []
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 15,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 3,
+      "fridge": 14,
+      "freezer": 120,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 99,
+      "protein": 1.82,
+      "carbs": 25.3,
+      "fat": 0.49,
+      "fibre": null,
+      "source": "USDA FoodData Central 168573: Lemon grass (citronella), raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "makrut_lime_leaves",
+    "name": "Makrut lime leaves",
+    "aliases": {
+      "en": ["kaffir lime leaves", "lime leaves"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 0.5,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 14,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "galangal",
+    "name": "Galangal",
+    "aliases": {
+      "en": ["thai ginger"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 4,
+      "fridge": 14,
+      "freezer": 120,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "raw_banana",
+    "name": "Raw banana",
+    "aliases": {
+      "en": ["green banana", "plantain"],
+      "indian": ["kaccha kela"],
+      "hi": ["कच्चा केला"]
+    },
+    "section": "vegetables",
+    "base_unit": "g",
+    "grams_per_piece": 120,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 4,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 152,
+      "protein": 1.25,
+      "carbs": 36.7,
+      "fat": 0.07,
+      "fibre": 2.2,
+      "source": "USDA FoodData Central 168215: Plantains, green, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "lemon",
+    "name": "Lemon",
+    "aliases": {
+      "en": ["lemons", "lime", "limes", "lemon juice", "lime juice"],
+      "indian": ["nimbu", "nimbu ras"],
+      "hi": ["नींबू"]
+    },
+    "section": "fruit",
+    "base_unit": "piece",
+    "grams_per_piece": 60,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 180,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "OneIndia vegetable prices, Mumbai"
+    },
+    "shelf_life_days": {
+      "room": 6,
+      "fridge": 28,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 29,
+      "protein": 1.1,
+      "carbs": 9.32,
+      "fat": 0.3,
+      "fibre": 2.8,
+      "source": "USDA FoodData Central 167746: Lemons, raw, without peel"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "banana",
+    "name": "Banana",
+    "aliases": {
+      "en": ["bananas", "ripe banana", "ripe bananas"],
+      "indian": ["kela"],
+      "hi": ["केला"]
+    },
+    "section": "fruit",
+    "base_unit": "piece",
+    "grams_per_piece": 110,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 4,
+      "fridge": null,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 89,
+      "protein": 1.09,
+      "carbs": 22.8,
+      "fat": 0.33,
+      "fibre": 2.6,
+      "source": "USDA FoodData Central 173944: Bananas, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "mango",
+    "name": "Mango",
+    "aliases": {
+      "en": ["ripe mango", "mangoes", "mangoes ripe"],
+      "indian": ["aam"],
+      "hi": ["आम"]
+    },
+    "section": "fruit",
+    "base_unit": "piece",
+    "grams_per_piece": 250,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 4,
+      "fridge": 6,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 60,
+      "protein": 0.82,
+      "carbs": 15,
+      "fat": 0.38,
+      "fibre": 1.6,
+      "source": "USDA FoodData Central 169910: Mangos, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": [4, 5, 6, 7]
+  },
+  {
+    "key": "apple",
+    "name": "Apple",
+    "aliases": {
+      "en": ["apples"],
+      "indian": ["seb"],
+      "hi": ["सेब"]
+    },
+    "section": "fruit",
+    "base_unit": "piece",
+    "grams_per_piece": 170,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 6,
+      "fridge": 30,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 52,
+      "protein": 0.26,
+      "carbs": 13.8,
+      "fat": 0.17,
+      "fibre": 2.4,
+      "source": "USDA FoodData Central 171688: Apples, raw, with skin"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "grapes",
+    "name": "Grapes",
+    "aliases": {
+      "en": ["green grapes", "seedless grapes"],
+      "indian": ["angoor"],
+      "hi": ["अंगूर"]
+    },
+    "section": "fruit",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 1,
+      "fridge": 7,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 69,
+      "protein": 0.72,
+      "carbs": 18.1,
+      "fat": 0.16,
+      "fibre": 0.9,
+      "source": "USDA FoodData Central 174683: Grapes, red or green (European type, such as Thompson seedless), raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": [1, 2, 3, 4]
+  },
+  {
+    "key": "pomegranate",
+    "name": "Pomegranate",
+    "aliases": {
+      "en": ["pomegranate seeds"],
+      "indian": ["anar", "anardana fresh"],
+      "hi": ["अनार"]
+    },
+    "section": "fruit",
+    "base_unit": "piece",
+    "grams_per_piece": 250,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 7,
+      "fridge": 30,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 83,
+      "protein": 1.67,
+      "carbs": 18.7,
+      "fat": 1.17,
+      "fibre": 4,
+      "source": "USDA FoodData Central 169134: Pomegranates, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "orange",
+    "name": "Orange",
+    "aliases": {
+      "en": ["oranges"],
+      "indian": ["santra"],
+      "hi": ["संतरा"]
+    },
+    "section": "fruit",
+    "base_unit": "piece",
+    "grams_per_piece": 150,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 6,
+      "fridge": 21,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 47,
+      "protein": 0.94,
+      "carbs": 11.8,
+      "fat": 0.12,
+      "fibre": 2.4,
+      "source": "USDA FoodData Central 169097: Oranges, raw, all commercial varieties"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": [11, 12, 1, 2, 3]
+  },
+  {
+    "key": "papaya",
+    "name": "Papaya",
+    "aliases": {
+      "en": ["ripe papaya"],
+      "indian": ["papita"],
+      "hi": ["पपीता"]
+    },
+    "section": "fruit",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 3,
+      "fridge": 5,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 43,
+      "protein": 0.47,
+      "carbs": 10.8,
+      "fat": 0.26,
+      "fibre": 1.7,
+      "source": "USDA FoodData Central 169926: Papayas, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "avocado",
+    "name": "Avocado",
+    "aliases": {
+      "en": ["avocados", "ripe avocado", "ripe avocados"],
+      "indian": ["makhanphal"],
+      "hi": []
+    },
+    "section": "fruit",
+    "base_unit": "piece",
+    "grams_per_piece": 150,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 4,
+      "fridge": 4,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 160,
+      "protein": 2,
+      "carbs": 8.53,
+      "fat": 14.7,
+      "fibre": 6.7,
+      "source": "USDA FoodData Central 171705: Avocados, raw, all commercial varieties"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "milk",
+    "name": "Milk",
+    "aliases": {
+      "en": ["whole milk", "cow milk", "full cream milk", "toned milk"],
+      "indian": ["doodh", "dudh"],
+      "hi": ["दूध"]
+    },
+    "section": "dairy and eggs",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.03,
+    "price": {
+      "per_unit": 62.48,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 3,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 61,
+      "protein": 3.15,
+      "carbs": 4.8,
+      "fat": 3.25,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171265: Milk, whole, 3.25% milkfat, with added vitamin D"
+    },
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "curd",
+    "name": "Curd",
+    "aliases": {
+      "en": ["yogurt", "yoghurt", "plain curd", "plain yogurt"],
+      "indian": ["dahi"],
+      "hi": ["दही"]
+    },
+    "section": "dairy and eggs",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.03,
+    "price": {
+      "per_unit": 85,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 6,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 61,
+      "protein": 3.47,
+      "carbs": 4.66,
+      "fat": 3.25,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171284: Yogurt, plain, whole milk"
+    },
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "paneer",
+    "name": "Paneer",
+    "aliases": {
+      "en": ["indian cottage cheese", "paneer cubes"],
+      "indian": [],
+      "hi": ["पनीर"]
+    },
+    "section": "dairy and eggs",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 380,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 5,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "ghee",
+    "name": "Ghee",
+    "aliases": {
+      "en": ["clarified butter"],
+      "indian": ["desi ghee"],
+      "hi": ["घी"]
+    },
+    "section": "dairy and eggs",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.91,
+    "price": {
+      "per_unit": 721.48,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": 365,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 900,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 100,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171314: Butter, Clarified butter (ghee)"
+    },
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "butter",
+    "name": "Butter",
+    "aliases": {
+      "en": ["unsalted butter", "salted butter"],
+      "indian": ["makhan"],
+      "hi": ["मक्खन"]
+    },
+    "section": "dairy and eggs",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 460,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 45,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 717,
+      "protein": 0.85,
+      "carbs": 0.06,
+      "fat": 81.1,
+      "fibre": 0,
+      "source": "USDA FoodData Central 173430: Butter, without salt"
+    },
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "cream",
+    "name": "Cream",
+    "aliases": {
+      "en": ["fresh cream", "cooking cream"],
+      "indian": ["malai"],
+      "hi": ["मलाई"]
+    },
+    "section": "dairy and eggs",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 1,
+    "price": {
+      "per_unit": 230,
+      "unit": "litre",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 4,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 195,
+      "protein": 2.96,
+      "carbs": 3.66,
+      "fat": 19.1,
+      "fibre": 0,
+      "source": "USDA FoodData Central 170857: Cream, fluid, light (coffee cream or table cream)"
+    },
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "mozzarella",
+    "name": "Mozzarella",
+    "aliases": {
+      "en": ["mozzarella cheese", "pizza cheese"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "dairy and eggs",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 7,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 299,
+      "protein": 22.2,
+      "carbs": 2.4,
+      "fat": 22.1,
+      "fibre": 0,
+      "source": "USDA FoodData Central 170845: Cheese, mozzarella, whole milk"
+    },
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "processed_cheese",
+    "name": "Processed cheese",
+    "aliases": {
+      "en": ["cheese slices", "cheese slice", "cheese cubes", "amul cheese"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "dairy and eggs",
+    "base_unit": "g",
+    "grams_per_piece": 20,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 545.33,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 60,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 371,
+      "protein": 18.1,
+      "carbs": 3.7,
+      "fat": 31.8,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171290: Cheese, pasteurized process, American, without added vitamin D"
+    },
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "veg_hard_cheese",
+    "name": "Vegetarian hard cheese",
+    "aliases": {
+      "en": ["vegetarian parmesan", "vegetarian italian hard cheese"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "dairy and eggs",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 30,
+      "freezer": 120,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 392,
+      "protein": 35.8,
+      "carbs": 3.22,
+      "fat": 25,
+      "fibre": 0,
+      "source": "USDA FoodData Central 170848: Cheese, parmesan, hard"
+    },
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "milk_powder",
+    "name": "Milk powder",
+    "aliases": {
+      "en": ["dried milk", "skimmed milk powder"],
+      "indian": ["doodh powder"],
+      "hi": []
+    },
+    "section": "dairy and eggs",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 362,
+      "protein": 36.2,
+      "carbs": 52,
+      "fat": 0.77,
+      "fibre": 0,
+      "source": "USDA FoodData Central 170877: Milk, dry, nonfat, regular, without added vitamin A and vitamin D"
+    },
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "khoya",
+    "name": "Khoya",
+    "aliases": {
+      "en": ["milk solids"],
+      "indian": ["mawa", "khoa"],
+      "hi": ["खोया"]
+    },
+    "section": "dairy and eggs",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 3,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": ["dairy"],
+    "possible_allergens": [],
+    "diet_flags": ["dairy"],
+    "season_months": []
+  },
+  {
+    "key": "egg",
+    "name": "Egg",
+    "aliases": {
+      "en": ["eggs", "hen egg", "boiled egg", "boiled eggs"],
+      "indian": ["anda", "ande"],
+      "hi": ["अंडा"]
+    },
+    "section": "dairy and eggs",
+    "base_unit": "piece",
+    "grams_per_piece": 50,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 9.63,
+      "unit": "piece",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 7,
+      "fridge": 28,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 143,
+      "protein": 12.6,
+      "carbs": 0.72,
+      "fat": 9.51,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171287: Egg, whole, raw, fresh"
+    },
+    "allergens": ["egg"],
+    "possible_allergens": [],
+    "diet_flags": ["egg"],
+    "season_months": []
+  },
+  {
+    "key": "chicken_curry_cut",
+    "name": "Chicken, curry cut",
+    "aliases": {
+      "en": ["chicken on the bone", "chicken with bone"],
+      "indian": ["murgh", "murg"],
+      "hi": []
+    },
+    "section": "meat and fish",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 278,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 1,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["meat"],
+    "season_months": []
+  },
+  {
+    "key": "chicken_breast",
+    "name": "Chicken breast",
+    "aliases": {
+      "en": ["boneless chicken", "chicken fillet", "chicken breasts"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "meat and fish",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 409,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 1,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 120,
+      "protein": 22.5,
+      "carbs": 0,
+      "fat": 2.62,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171077: Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["meat"],
+    "season_months": []
+  },
+  {
+    "key": "chicken_mince",
+    "name": "Chicken mince",
+    "aliases": {
+      "en": ["minced chicken", "ground chicken"],
+      "indian": ["chicken keema", "murgh keema"],
+      "hi": []
+    },
+    "section": "meat and fish",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 554.44,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 1,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 143,
+      "protein": 17.4,
+      "carbs": 0.04,
+      "fat": 8.1,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171116: Chicken, ground, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["meat"],
+    "season_months": []
+  },
+  {
+    "key": "mutton",
+    "name": "Mutton",
+    "aliases": {
+      "en": ["goat meat", "lamb"],
+      "indian": ["bakre ka gosht"],
+      "hi": ["मटन"]
+    },
+    "section": "meat and fish",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 1038,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 2,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 109,
+      "protein": 20.6,
+      "carbs": 0,
+      "fat": 2.31,
+      "fibre": 0,
+      "source": "USDA FoodData Central 175303: Game meat, goat, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["meat"],
+    "season_months": []
+  },
+  {
+    "key": "fish_fillet",
+    "name": "White fish fillet",
+    "aliases": {
+      "en": ["fish fillet", "fish fillets", "white fish", "basa fillet", "basa fillets"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "meat and fish",
+    "base_unit": "g",
+    "grams_per_piece": 150,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 590,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 1,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 96,
+      "protein": 20.1,
+      "carbs": 0,
+      "fat": 1.7,
+      "fibre": 0,
+      "source": "USDA FoodData Central 175176: Fish, tilapia, raw"
+    },
+    "allergens": ["fish"],
+    "possible_allergens": [],
+    "diet_flags": ["seafood"],
+    "season_months": []
+  },
+  {
+    "key": "fish_steaks",
+    "name": "Fish steaks",
+    "aliases": {
+      "en": ["kingfish", "seer fish", "fish pieces", "fish curry pieces"],
+      "indian": ["surmai", "machli", "machhli"],
+      "hi": ["मछली"]
+    },
+    "section": "meat and fish",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 1,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 105,
+      "protein": 20.3,
+      "carbs": 0,
+      "fat": 2,
+      "fibre": 0,
+      "source": "USDA FoodData Central 175122: Fish, mackerel, king, raw"
+    },
+    "allergens": ["fish"],
+    "possible_allergens": [],
+    "diet_flags": ["seafood"],
+    "season_months": []
+  },
+  {
+    "key": "prawns",
+    "name": "Prawns",
+    "aliases": {
+      "en": ["prawn", "shrimp", "shrimps"],
+      "indian": ["jhinga"],
+      "hi": ["झींगा"]
+    },
+    "section": "meat and fish",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 892.25,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 1,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 85,
+      "protein": 20.1,
+      "carbs": 0,
+      "fat": 0.51,
+      "fibre": null,
+      "source": "USDA FoodData Central 175179: Crustaceans, shrimp, raw"
+    },
+    "allergens": ["shellfish"],
+    "possible_allergens": [],
+    "diet_flags": ["seafood"],
+    "season_months": []
+  },
+  {
+    "key": "basmati_rice",
+    "name": "Basmati rice",
+    "aliases": {
+      "en": ["basmati", "long grain rice"],
+      "indian": ["basmati chawal"],
+      "hi": ["बासमती चावल"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.8,
+    "price": {
+      "per_unit": 104.8,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 365,
+      "protein": 7.13,
+      "carbs": 80,
+      "fat": 0.66,
+      "fibre": 1.3,
+      "source": "USDA FoodData Central 169756: Rice, white, long-grain, regular, raw, unenriched"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "rice",
+    "name": "Rice, short or medium grain",
+    "aliases": {
+      "en": ["rice", "raw rice", "white rice", "everyday rice", "sona masoori rice", "sona masoori"],
+      "indian": ["chawal"],
+      "hi": ["चावल"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.8,
+    "price": {
+      "per_unit": 48.46,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 360,
+      "protein": 6.61,
+      "carbs": 79.3,
+      "fat": 0.58,
+      "fibre": null,
+      "source": "USDA FoodData Central 169760: Rice, white, medium-grain, raw, unenriched"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "arborio_rice",
+    "name": "Arborio rice",
+    "aliases": {
+      "en": ["risotto rice"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.8,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 358,
+      "protein": 6.5,
+      "carbs": 79.2,
+      "fat": 0.52,
+      "fibre": null,
+      "source": "USDA FoodData Central 168931: Rice, white, short-grain, raw, unenriched"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "sticky_rice",
+    "name": "Sticky rice",
+    "aliases": {
+      "en": ["glutinous rice", "thai sticky rice"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.8,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 370,
+      "protein": 6.81,
+      "carbs": 81.7,
+      "fat": 0.55,
+      "fibre": 2.8,
+      "source": "USDA FoodData Central 168883: Rice, white, glutinous, unenriched, uncooked"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "poha",
+    "name": "Poha",
+    "aliases": {
+      "en": ["flattened rice", "beaten rice", "thick poha"],
+      "indian": ["chivda poha", "aval"],
+      "hi": ["पोहा"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.4,
+    "price": null,
+    "shelf_life_days": {
+      "room": 120,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "rice_flour",
+    "name": "Rice flour",
+    "aliases": {
+      "en": ["ground rice"],
+      "indian": ["chawal ka atta"],
+      "hi": ["चावल का आटा"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.6,
+    "price": null,
+    "shelf_life_days": {
+      "room": 120,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 366,
+      "protein": 5.95,
+      "carbs": 80.1,
+      "fat": 1.42,
+      "fibre": 2.4,
+      "source": "USDA FoodData Central 169714: Rice flour, white, unenriched"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "wheat_flour",
+    "name": "Whole wheat flour",
+    "aliases": {
+      "en": ["wheat flour", "chapati flour", "wholemeal flour"],
+      "indian": ["atta", "gehu ka atta"],
+      "hi": ["आटा"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.55,
+    "price": {
+      "per_unit": 38.12,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 90,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 340,
+      "protein": 13.2,
+      "carbs": 72,
+      "fat": 2.5,
+      "fibre": 10.7,
+      "source": "USDA FoodData Central 168893: Wheat flour, whole-grain"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "maida",
+    "name": "Maida",
+    "aliases": {
+      "en": ["all purpose flour", "plain flour", "refined flour", "white flour"],
+      "indian": [],
+      "hi": ["मैदा"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.53,
+    "price": {
+      "per_unit": 43.01,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 120,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 364,
+      "protein": 10.3,
+      "carbs": 76.3,
+      "fat": 0.98,
+      "fibre": 2.7,
+      "source": "USDA FoodData Central 169761: Wheat flour, white, all-purpose, unenriched"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "semolina",
+    "name": "Semolina",
+    "aliases": {
+      "en": ["coarse semolina"],
+      "indian": ["suji", "sooji", "rava", "rawa"],
+      "hi": ["सूजी"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.68,
+    "price": {
+      "per_unit": 47.88,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 90,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 360,
+      "protein": 12.7,
+      "carbs": 72.8,
+      "fat": 1.05,
+      "fibre": 3.9,
+      "source": "USDA FoodData Central 168933: Semolina, unenriched"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "besan",
+    "name": "Besan",
+    "aliases": {
+      "en": ["gram flour", "chickpea flour"],
+      "indian": ["chane ka atta"],
+      "hi": ["बेसन"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.4,
+    "price": {
+      "per_unit": 100.75,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 120,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 387,
+      "protein": 22.4,
+      "carbs": 57.8,
+      "fat": 6.69,
+      "fibre": 10.8,
+      "source": "USDA FoodData Central 174288: Chickpea flour (besan)"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "cornflour",
+    "name": "Cornflour",
+    "aliases": {
+      "en": ["cornstarch", "corn starch"],
+      "indian": ["makki starch"],
+      "hi": ["कॉर्नफ्लोर"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.5,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 381,
+      "protein": 0.26,
+      "carbs": 91.3,
+      "fat": 0.05,
+      "fibre": 0.9,
+      "source": "USDA FoodData Central 169698: Cornstarch"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "makki_atta",
+    "name": "Maize flour",
+    "aliases": {
+      "en": ["cornmeal", "corn meal"],
+      "indian": ["makki ka atta"],
+      "hi": ["मक्की का आटा"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.55,
+    "price": null,
+    "shelf_life_days": {
+      "room": 60,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 362,
+      "protein": 8.12,
+      "carbs": 76.9,
+      "fat": 3.59,
+      "fibre": 7.3,
+      "source": "USDA FoodData Central 169697: Cornmeal, whole-grain, yellow"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "ragi_flour",
+    "name": "Ragi flour",
+    "aliases": {
+      "en": ["finger millet flour"],
+      "indian": ["ragi", "nachni"],
+      "hi": ["रागी"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.55,
+    "price": null,
+    "shelf_life_days": {
+      "room": 90,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "bajra_flour",
+    "name": "Bajra flour",
+    "aliases": {
+      "en": ["pearl millet flour"],
+      "indian": ["bajra", "bajra atta"],
+      "hi": ["बाजरा"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.55,
+    "price": null,
+    "shelf_life_days": {
+      "room": 45,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "buckwheat_flour",
+    "name": "Buckwheat flour",
+    "aliases": {
+      "en": ["buckwheat"],
+      "indian": ["kuttu", "kuttu ka atta"],
+      "hi": ["कुट्टू"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.5,
+    "price": null,
+    "shelf_life_days": {
+      "room": 60,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 335,
+      "protein": 12.6,
+      "carbs": 70.6,
+      "fat": 3.1,
+      "fibre": 10,
+      "source": "USDA FoodData Central 170687: Buckwheat flour, whole-groat"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "samak_rice",
+    "name": "Barnyard millet",
+    "aliases": {
+      "en": ["samak rice", "samo rice"],
+      "indian": ["sama ke chawal", "vrat ke chawal"],
+      "hi": ["समा के चावल"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.8,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "sabudana",
+    "name": "Sabudana",
+    "aliases": {
+      "en": ["sago", "tapioca pearls"],
+      "indian": ["sabudana pearls", "javvarisi"],
+      "hi": ["साबूदाना"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.75,
+    "price": {
+      "per_unit": 137,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 358,
+      "protein": 0.19,
+      "carbs": 88.7,
+      "fat": 0.02,
+      "fibre": 0.9,
+      "source": "USDA FoodData Central 169717: Tapioca, pearl, dry"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "oats",
+    "name": "Rolled oats",
+    "aliases": {
+      "en": ["oats", "oatmeal"],
+      "indian": ["jai"],
+      "hi": ["ओट्स"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.4,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 371,
+      "protein": 13.7,
+      "carbs": 68.2,
+      "fat": 6.87,
+      "fibre": 9.4,
+      "source": "USDA FoodData Central 172989: Cereals, QUAKER, Quick Oats, Dry"
+    },
+    "allergens": [],
+    "possible_allergens": ["gluten"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "bulgur",
+    "name": "Bulgur",
+    "aliases": {
+      "en": ["bulgur wheat", "burghul"],
+      "indian": ["dalia", "daliya"],
+      "hi": ["दलिया"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.75,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 342,
+      "protein": 12.3,
+      "carbs": 75.9,
+      "fat": 1.33,
+      "fibre": 12.5,
+      "source": "USDA FoodData Central 170688: Bulgur, dry"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "spaghetti",
+    "name": "Spaghetti",
+    "aliases": {
+      "en": ["spaghetti pasta"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 540,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 371,
+      "protein": 13,
+      "carbs": 74.7,
+      "fat": 1.51,
+      "fibre": 3.2,
+      "source": "USDA FoodData Central 168927: Pasta, dry, unenriched"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": ["egg"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "penne",
+    "name": "Penne",
+    "aliases": {
+      "en": ["pasta", "penne pasta", "short pasta", "macaroni"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 540,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 371,
+      "protein": 13,
+      "carbs": 74.7,
+      "fat": 1.51,
+      "fibre": 3.2,
+      "source": "USDA FoodData Central 168927: Pasta, dry, unenriched"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": ["egg"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "hakka_noodles",
+    "name": "Hakka noodles",
+    "aliases": {
+      "en": ["wheat noodles", "chinese noodles"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 270,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 371,
+      "protein": 13,
+      "carbs": 74.7,
+      "fat": 1.51,
+      "fibre": 3.2,
+      "source": "USDA FoodData Central 168927: Pasta, dry, unenriched"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": ["egg"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "rice_noodles",
+    "name": "Rice noodles",
+    "aliases": {
+      "en": ["flat rice noodles", "rice sticks"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 364,
+      "protein": 5.95,
+      "carbs": 80.2,
+      "fat": 0.56,
+      "fibre": 1.6,
+      "source": "USDA FoodData Central 169742: Rice noodles, dry"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "vermicelli",
+    "name": "Wheat vermicelli",
+    "aliases": {
+      "en": ["vermicelli", "roasted vermicelli"],
+      "indian": ["seviyan", "semiya"],
+      "hi": ["सेवई"]
+    },
+    "section": "grains and flours",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 270,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 371,
+      "protein": 13,
+      "carbs": 74.7,
+      "fat": 1.51,
+      "fibre": 3.2,
+      "source": "USDA FoodData Central 168927: Pasta, dry, unenriched"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "moong_dal",
+    "name": "Split yellow moong dal",
+    "aliases": {
+      "en": ["yellow moong dal", "split mung beans", "yellow lentils"],
+      "indian": ["moong dal", "mung dal"],
+      "hi": ["मूंग दाल"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.85,
+    "price": {
+      "per_unit": 115.56,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 347,
+      "protein": 23.9,
+      "carbs": 62.6,
+      "fat": 1.15,
+      "fibre": 16.3,
+      "source": "USDA FoodData Central 174256: Mung beans, mature seeds, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "whole_moong",
+    "name": "Whole green moong",
+    "aliases": {
+      "en": ["green gram", "mung beans"],
+      "indian": ["sabut moong", "hara moong"],
+      "hi": ["साबुत मूंग"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.85,
+    "price": {
+      "per_unit": 138.24,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 347,
+      "protein": 23.9,
+      "carbs": 62.6,
+      "fat": 1.15,
+      "fibre": 16.3,
+      "source": "USDA FoodData Central 174256: Mung beans, mature seeds, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "toor_dal",
+    "name": "Toor dal",
+    "aliases": {
+      "en": ["split pigeon peas", "pigeon peas"],
+      "indian": ["arhar dal", "tur dal", "tuvar dal"],
+      "hi": ["अरहर दाल"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.85,
+    "price": {
+      "per_unit": 137.51,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 343,
+      "protein": 21.7,
+      "carbs": 62.8,
+      "fat": 1.49,
+      "fibre": 15,
+      "source": "USDA FoodData Central 172436: Pigeon peas (red gram), mature seeds, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "chana_dal",
+    "name": "Chana dal",
+    "aliases": {
+      "en": ["split bengal gram", "split chickpeas"],
+      "indian": ["cholar dal", "gram dal"],
+      "hi": ["चना दाल"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.85,
+    "price": {
+      "per_unit": 96.71,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 378,
+      "protein": 20.5,
+      "carbs": 63,
+      "fat": 6.04,
+      "fibre": 12.2,
+      "source": "USDA FoodData Central 173756: Chickpeas (garbanzo beans, bengal gram), mature seeds, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "urad_dal",
+    "name": "Split urad dal",
+    "aliases": {
+      "en": ["split black gram", "white urad dal"],
+      "indian": ["urad dal", "urad ki dal"],
+      "hi": ["उड़द दाल"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.85,
+    "price": {
+      "per_unit": 127.58,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 341,
+      "protein": 25.2,
+      "carbs": 59,
+      "fat": 1.64,
+      "fibre": 18.3,
+      "source": "USDA FoodData Central 174259: Mungo beans, mature seeds, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "masoor_dal",
+    "name": "Masoor dal",
+    "aliases": {
+      "en": ["red lentils", "split red lentils"],
+      "indian": ["masur dal"],
+      "hi": ["मसूर दाल"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.85,
+    "price": {
+      "per_unit": 90.42,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 358,
+      "protein": 23.9,
+      "carbs": 63.1,
+      "fat": 2.17,
+      "fibre": 10.8,
+      "source": "USDA FoodData Central 174284: Lentils, pink or red, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "brown_lentils",
+    "name": "Brown lentils",
+    "aliases": {
+      "en": ["whole brown lentils", "green lentils"],
+      "indian": ["sabut masoor", "whole masoor"],
+      "hi": ["साबुत मसूर"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.85,
+    "price": {
+      "per_unit": 144,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 352,
+      "protein": 24.6,
+      "carbs": 63.4,
+      "fat": 1.06,
+      "fibre": 10.7,
+      "source": "USDA FoodData Central 172420: Lentils, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "rajma",
+    "name": "Rajma",
+    "aliases": {
+      "en": ["red kidney beans", "kidney beans", "dried kidney beans"],
+      "indian": [],
+      "hi": ["राजमा"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.8,
+    "price": {
+      "per_unit": 153.6,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 337,
+      "protein": 22.5,
+      "carbs": 61.3,
+      "fat": 1.06,
+      "fibre": 15.2,
+      "source": "USDA FoodData Central 173744: Beans, kidney, red, mature seeds, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "chickpeas",
+    "name": "Chickpeas",
+    "aliases": {
+      "en": ["dried chickpeas", "garbanzo beans", "white chickpeas"],
+      "indian": ["kabuli chana", "chole"],
+      "hi": ["काबुली चना"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.8,
+    "price": {
+      "per_unit": 165.12,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 378,
+      "protein": 20.5,
+      "carbs": 63,
+      "fat": 6.04,
+      "fibre": 12.2,
+      "source": "USDA FoodData Central 173756: Chickpeas (garbanzo beans, bengal gram), mature seeds, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "black_chickpeas",
+    "name": "Black chickpeas",
+    "aliases": {
+      "en": ["brown chickpeas"],
+      "indian": ["kala chana"],
+      "hi": ["काला चना"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.8,
+    "price": {
+      "per_unit": 111,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 378,
+      "protein": 20.5,
+      "carbs": 63,
+      "fat": 6.04,
+      "fibre": 12.2,
+      "source": "USDA FoodData Central 173756: Chickpeas (garbanzo beans, bengal gram), mature seeds, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "black_beans",
+    "name": "Black beans",
+    "aliases": {
+      "en": ["dried black beans", "turtle beans"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.8,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 341,
+      "protein": 21.6,
+      "carbs": 62.4,
+      "fat": 1.42,
+      "fibre": 15.5,
+      "source": "USDA FoodData Central 173734: Beans, black, mature seeds, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "moong_sprouts",
+    "name": "Moong sprouts",
+    "aliases": {
+      "en": ["bean sprouts", "mung bean sprouts"],
+      "indian": ["ankurit moong"],
+      "hi": []
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 3,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 30,
+      "protein": 3.04,
+      "carbs": 5.94,
+      "fat": 0.18,
+      "fibre": 1.8,
+      "source": "USDA FoodData Central 169957: Mung beans, mature seeds, sprouted, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "tofu",
+    "name": "Tofu",
+    "aliases": {
+      "en": ["firm tofu", "bean curd"],
+      "indian": ["soya paneer"],
+      "hi": ["टोफू"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 4,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 144,
+      "protein": 17.3,
+      "carbs": 2.78,
+      "fat": 8.72,
+      "fibre": 2.3,
+      "source": "USDA FoodData Central 172475: Tofu, raw, firm, prepared with calcium sulfate"
+    },
+    "allergens": ["soy"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "soya_chunks",
+    "name": "Soya chunks",
+    "aliases": {
+      "en": ["soy chunks", "textured soy protein", "nutrela"],
+      "indian": ["soya badi"],
+      "hi": ["सोया बड़ी"]
+    },
+    "section": "pulses",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 141.24,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": ["soy"],
+    "possible_allergens": ["gluten"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "salt",
+    "name": "Salt",
+    "aliases": {
+      "en": ["table salt", "sea salt", "iodised salt"],
+      "indian": ["namak"],
+      "hi": ["नमक"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.2,
+    "price": {
+      "per_unit": 22.47,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "fibre": 0,
+      "source": "USDA FoodData Central 173468: Salt, table"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "rock_salt",
+    "name": "Rock salt",
+    "aliases": {
+      "en": ["fasting salt"],
+      "indian": ["sendha namak", "vrat ka namak"],
+      "hi": ["सेंधा नमक"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.2,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "fibre": 0,
+      "source": "USDA FoodData Central 173468: Salt, table"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "black_salt",
+    "name": "Black salt",
+    "aliases": {
+      "en": ["himalayan black salt"],
+      "indian": ["kala namak"],
+      "hi": ["काला नमक"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.2,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "fibre": 0,
+      "source": "USDA FoodData Central 173468: Salt, table"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "turmeric",
+    "name": "Turmeric powder",
+    "aliases": {
+      "en": ["turmeric", "ground turmeric"],
+      "indian": ["haldi", "haldi powder"],
+      "hi": ["हल्दी"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.6,
+    "price": {
+      "per_unit": 280,
+      "unit": "kg",
+      "updated_on": "2026-10-10",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 312,
+      "protein": 9.68,
+      "carbs": 67.1,
+      "fat": 3.25,
+      "fibre": 22.7,
+      "source": "USDA FoodData Central 172231: Spices, turmeric, ground"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "red_chilli_powder",
+    "name": "Red chilli powder",
+    "aliases": {
+      "en": ["chilli powder", "chili powder", "kashmiri chilli powder"],
+      "indian": ["lal mirch powder", "lal mirch"],
+      "hi": ["लाल मिर्च पाउडर"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.5,
+    "price": {
+      "per_unit": 385,
+      "unit": "kg",
+      "updated_on": "2026-10-10",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 270,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 318,
+      "protein": 12,
+      "carbs": 56.6,
+      "fat": 17.3,
+      "fibre": 27.2,
+      "source": "USDA FoodData Central 170932: Spices, pepper, red or cayenne"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "dry_red_chilli",
+    "name": "Dried red chilli",
+    "aliases": {
+      "en": ["dried red chillies", "dry red chillies", "dry red chilli", "dried red chili"],
+      "indian": ["sukhi lal mirch"],
+      "hi": ["सूखी लाल मिर्च"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": 1,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 650,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 318,
+      "protein": 12,
+      "carbs": 56.6,
+      "fat": 17.3,
+      "fibre": 27.2,
+      "source": "USDA FoodData Central 170932: Spices, pepper, red or cayenne"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "chilli_flakes",
+    "name": "Chilli flakes",
+    "aliases": {
+      "en": ["red chilli flakes", "chili flakes", "red pepper flakes"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.4,
+    "price": null,
+    "shelf_life_days": {
+      "room": 270,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 318,
+      "protein": 12,
+      "carbs": 56.6,
+      "fat": 17.3,
+      "fibre": 27.2,
+      "source": "USDA FoodData Central 170932: Spices, pepper, red or cayenne"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "cumin_seeds",
+    "name": "Cumin seeds",
+    "aliases": {
+      "en": ["cumin", "cumin seed"],
+      "indian": ["jeera", "zeera"],
+      "hi": ["जीरा"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.4,
+    "price": {
+      "per_unit": 387,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 375,
+      "protein": 17.8,
+      "carbs": 44.2,
+      "fat": 22.3,
+      "fibre": 10.5,
+      "source": "USDA FoodData Central 170923: Spices, cumin seed"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "cumin_powder",
+    "name": "Cumin powder",
+    "aliases": {
+      "en": ["ground cumin", "roasted cumin powder"],
+      "indian": ["jeera powder", "bhuna jeera powder"],
+      "hi": ["जीरा पाउडर"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.45,
+    "price": {
+      "per_unit": 664,
+      "unit": "kg",
+      "updated_on": "2026-10-10",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 375,
+      "protein": 17.8,
+      "carbs": 44.2,
+      "fat": 22.3,
+      "fibre": 10.5,
+      "source": "USDA FoodData Central 170923: Spices, cumin seed"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "coriander_powder",
+    "name": "Coriander powder",
+    "aliases": {
+      "en": ["ground coriander"],
+      "indian": ["dhania powder"],
+      "hi": ["धनिया पाउडर"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.4,
+    "price": {
+      "per_unit": 273,
+      "unit": "kg",
+      "updated_on": "2026-10-10",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 298,
+      "protein": 12.4,
+      "carbs": 55,
+      "fat": 17.8,
+      "fibre": 41.9,
+      "source": "USDA FoodData Central 170922: Spices, coriander seed"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "coriander_seeds",
+    "name": "Coriander seeds",
+    "aliases": {
+      "en": ["whole coriander seeds"],
+      "indian": ["sabut dhania"],
+      "hi": ["साबुत धनिया"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.35,
+    "price": {
+      "per_unit": 320,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 298,
+      "protein": 12.4,
+      "carbs": 55,
+      "fat": 17.8,
+      "fibre": 41.9,
+      "source": "USDA FoodData Central 170922: Spices, coriander seed"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "garam_masala",
+    "name": "Garam masala",
+    "aliases": {
+      "en": ["garam masala powder"],
+      "indian": [],
+      "hi": ["गरम मसाला"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.45,
+    "price": {
+      "per_unit": 880,
+      "unit": "kg",
+      "updated_on": "2026-10-10",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": ["mustard"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "mustard_seeds",
+    "name": "Black mustard seeds",
+    "aliases": {
+      "en": ["mustard seeds", "mustard seed", "brown mustard seeds"],
+      "indian": ["rai", "sarson dana"],
+      "hi": ["राई"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.6,
+    "price": {
+      "per_unit": 210,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 508,
+      "protein": 26.1,
+      "carbs": 28.1,
+      "fat": 36.2,
+      "fibre": 12.2,
+      "source": "USDA FoodData Central 170929: Spices, mustard seed, ground"
+    },
+    "allergens": ["mustard"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "fenugreek_seeds",
+    "name": "Fenugreek seeds",
+    "aliases": {
+      "en": ["fenugreek seed"],
+      "indian": ["methi dana", "methi seeds"],
+      "hi": ["मेथी दाना"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.7,
+    "price": {
+      "per_unit": 172,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 323,
+      "protein": 23,
+      "carbs": 58.4,
+      "fat": 6.41,
+      "fibre": 24.6,
+      "source": "USDA FoodData Central 171324: Spices, fenugreek seed"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "kasuri_methi",
+    "name": "Dried fenugreek leaves",
+    "aliases": {
+      "en": ["dry fenugreek leaves"],
+      "indian": ["kasuri methi", "kasoori methi"],
+      "hi": ["कसूरी मेथी"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 900,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "asafoetida",
+    "name": "Asafoetida",
+    "aliases": {
+      "en": ["asafetida"],
+      "indian": ["hing", "heeng"],
+      "hi": ["हींग"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.5,
+    "price": {
+      "per_unit": 1800,
+      "unit": "kg",
+      "updated_on": "2026-10-10",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": ["gluten"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "ajwain",
+    "name": "Ajwain",
+    "aliases": {
+      "en": ["carom seeds", "carom seed"],
+      "indian": [],
+      "hi": ["अजवाइन"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.45,
+    "price": {
+      "per_unit": 445,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "fennel_seeds",
+    "name": "Fennel seeds",
+    "aliases": {
+      "en": ["fennel seed"],
+      "indian": ["saunf"],
+      "hi": ["सौंफ"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.4,
+    "price": {
+      "per_unit": 510,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 345,
+      "protein": 15.8,
+      "carbs": 52.3,
+      "fat": 14.9,
+      "fibre": 39.8,
+      "source": "USDA FoodData Central 171323: Spices, fennel seed"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "nigella_seeds",
+    "name": "Nigella seeds",
+    "aliases": {
+      "en": ["black onion seeds", "nigella"],
+      "indian": ["kalonji"],
+      "hi": ["कलौंजी"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.5,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "bay_leaf",
+    "name": "Bay leaf",
+    "aliases": {
+      "en": ["bay leaves", "indian bay leaf"],
+      "indian": ["tej patta"],
+      "hi": ["तेज पत्ता"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": 0.3,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 400,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 313,
+      "protein": 7.61,
+      "carbs": 75,
+      "fat": 8.36,
+      "fibre": 26.3,
+      "source": "USDA FoodData Central 170917: Spices, bay leaf"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "cinnamon",
+    "name": "Cinnamon",
+    "aliases": {
+      "en": ["cinnamon stick", "cinnamon powder", "ground cinnamon"],
+      "indian": ["dalchini"],
+      "hi": ["दालचीनी"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": 3,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 247,
+      "protein": 3.99,
+      "carbs": 80.6,
+      "fat": 1.24,
+      "fibre": 53.1,
+      "source": "USDA FoodData Central 171320: Spices, cinnamon, ground"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "clove",
+    "name": "Cloves",
+    "aliases": {
+      "en": ["clove", "whole cloves"],
+      "indian": ["laung", "lavang"],
+      "hi": ["लौंग"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": 0.1,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 1980,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 274,
+      "protein": 5.97,
+      "carbs": 65.5,
+      "fat": 13,
+      "fibre": 33.9,
+      "source": "USDA FoodData Central 171321: Spices, cloves, ground"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "green_cardamom",
+    "name": "Green cardamom",
+    "aliases": {
+      "en": ["cardamom", "cardamom pods", "cardamom powder"],
+      "indian": ["elaichi", "hari elaichi", "elaichi powder"],
+      "hi": ["हरी इलायची"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": 0.2,
+    "grams_per_ml": null,
+    "price": {
+      "per_unit": 5170,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 311,
+      "protein": 10.8,
+      "carbs": 68.5,
+      "fat": 6.7,
+      "fibre": 28,
+      "source": "USDA FoodData Central 170919: Spices, cardamom"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "black_cardamom",
+    "name": "Black cardamom",
+    "aliases": {
+      "en": ["black cardamom pod"],
+      "indian": ["badi elaichi"],
+      "hi": ["बड़ी इलायची"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": 1,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "black_pepper",
+    "name": "Black pepper",
+    "aliases": {
+      "en": ["ground black pepper", "peppercorns", "black peppercorns"],
+      "indian": ["kali mirch"],
+      "hi": ["काली मिर्च"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.45,
+    "price": {
+      "per_unit": 1417.5,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 251,
+      "protein": 10.4,
+      "carbs": 64,
+      "fat": 3.26,
+      "fibre": 25.3,
+      "source": "USDA FoodData Central 170931: Spices, pepper, black"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "nutmeg",
+    "name": "Nutmeg",
+    "aliases": {
+      "en": ["ground nutmeg"],
+      "indian": ["jaiphal"],
+      "hi": ["जायफल"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": 5,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 525,
+      "protein": 5.84,
+      "carbs": 49.3,
+      "fat": 36.3,
+      "fibre": 20.8,
+      "source": "USDA FoodData Central 171326: Spices, nutmeg, ground"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "amchur",
+    "name": "Dry mango powder",
+    "aliases": {
+      "en": ["mango powder"],
+      "indian": ["amchur", "aamchur"],
+      "hi": ["अमचूर"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.45,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "chaat_masala",
+    "name": "Chaat masala",
+    "aliases": {
+      "en": ["chat masala"],
+      "indian": [],
+      "hi": ["चाट मसाला"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.5,
+    "price": {
+      "per_unit": 890,
+      "unit": "kg",
+      "updated_on": "2026-10-10",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": ["gluten", "mustard"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "sambar_powder",
+    "name": "Sambar powder",
+    "aliases": {
+      "en": ["sambar masala"],
+      "indian": ["sambhar powder"],
+      "hi": ["सांभर पाउडर"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.45,
+    "price": {
+      "per_unit": 432,
+      "unit": "kg",
+      "updated_on": "2026-10-10",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": ["gluten", "mustard"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "rasam_powder",
+    "name": "Rasam powder",
+    "aliases": {
+      "en": ["rasam masala"],
+      "indian": [],
+      "hi": ["रसम पाउडर"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.45,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": ["gluten", "mustard"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "oregano",
+    "name": "Dried oregano",
+    "aliases": {
+      "en": ["oregano", "mixed italian herbs"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.2,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 265,
+      "protein": 9,
+      "carbs": 68.9,
+      "fat": 4.28,
+      "fibre": 42.5,
+      "source": "USDA FoodData Central 171328: Spices, oregano, dried"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "saffron",
+    "name": "Saffron",
+    "aliases": {
+      "en": ["saffron strands"],
+      "indian": ["kesar"],
+      "hi": ["केसर"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 310,
+      "protein": 11.4,
+      "carbs": 65.4,
+      "fat": 5.85,
+      "fibre": 3.9,
+      "source": "USDA FoodData Central 170934: Spices, saffron"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "poppy_seeds",
+    "name": "Poppy seeds",
+    "aliases": {
+      "en": ["white poppy seeds"],
+      "indian": ["khus khus", "posto", "khas khas"],
+      "hi": ["खसखस"]
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.55,
+    "price": {
+      "per_unit": 1994,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 120,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 525,
+      "protein": 18,
+      "carbs": 28.1,
+      "fat": 41.6,
+      "fibre": 19.5,
+      "source": "USDA FoodData Central 171330: Spices, poppy seed"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "paprika",
+    "name": "Paprika",
+    "aliases": {
+      "en": ["sweet paprika", "smoked paprika"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "spices",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.45,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 282,
+      "protein": 14.1,
+      "carbs": 54,
+      "fat": 12.9,
+      "fibre": 34.9,
+      "source": "USDA FoodData Central 171329: Spices, paprika"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "peanut",
+    "name": "Peanuts",
+    "aliases": {
+      "en": ["peanut", "groundnut", "groundnuts", "roasted peanuts"],
+      "indian": ["moongphali", "mungfali", "shengdana"],
+      "hi": ["मूंगफली"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.6,
+    "price": {
+      "per_unit": 218,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 60,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 567,
+      "protein": 25.8,
+      "carbs": 16.1,
+      "fat": 49.2,
+      "fibre": 8.5,
+      "source": "USDA FoodData Central 172430: Peanuts, all types, raw"
+    },
+    "allergens": ["peanut"],
+    "possible_allergens": ["tree nut"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "cashew",
+    "name": "Cashews",
+    "aliases": {
+      "en": ["cashew", "cashew nut", "cashew nuts"],
+      "indian": ["kaju"],
+      "hi": ["काजू"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": 1.5,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 60,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 553,
+      "protein": 18.2,
+      "carbs": 30.2,
+      "fat": 43.8,
+      "fibre": 3.3,
+      "source": "USDA FoodData Central 170162: Nuts, cashew nuts, raw"
+    },
+    "allergens": ["tree nut"],
+    "possible_allergens": ["peanut"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "almond",
+    "name": "Almonds",
+    "aliases": {
+      "en": ["almond"],
+      "indian": ["badam"],
+      "hi": ["बादाम"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": 1.2,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 60,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 579,
+      "protein": 21.2,
+      "carbs": 21.6,
+      "fat": 49.9,
+      "fibre": 12.5,
+      "source": "USDA FoodData Central 170567: Nuts, almonds"
+    },
+    "allergens": ["tree nut"],
+    "possible_allergens": ["peanut"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "pistachio",
+    "name": "Pistachios",
+    "aliases": {
+      "en": ["pistachio"],
+      "indian": ["pista"],
+      "hi": ["पिस्ता"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": 0.7,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 60,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 560,
+      "protein": 20.2,
+      "carbs": 27.2,
+      "fat": 45.3,
+      "fibre": 10.6,
+      "source": "USDA FoodData Central 170184: Nuts, pistachio nuts, raw"
+    },
+    "allergens": ["tree nut"],
+    "possible_allergens": ["peanut"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "walnut",
+    "name": "Walnuts",
+    "aliases": {
+      "en": ["walnut"],
+      "indian": ["akhrot"],
+      "hi": ["अखरोट"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": 4,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 30,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 654,
+      "protein": 15.2,
+      "carbs": 13.7,
+      "fat": 65.2,
+      "fibre": 6.7,
+      "source": "USDA FoodData Central 170187: Nuts, walnuts, english"
+    },
+    "allergens": ["tree nut"],
+    "possible_allergens": ["peanut"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "sesame_seeds",
+    "name": "Sesame seeds",
+    "aliases": {
+      "en": ["sesame", "white sesame seeds"],
+      "indian": ["til", "safed til"],
+      "hi": ["तिल"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.6,
+    "price": {
+      "per_unit": 298,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 90,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 573,
+      "protein": 17.7,
+      "carbs": 23.4,
+      "fat": 49.7,
+      "fibre": 11.8,
+      "source": "USDA FoodData Central 170150: Seeds, sesame seeds, whole, dried"
+    },
+    "allergens": ["sesame"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "coconut",
+    "name": "Fresh coconut",
+    "aliases": {
+      "en": ["grated coconut", "fresh grated coconut", "coconut"],
+      "indian": ["nariyal"],
+      "hi": ["नारियल"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 5,
+      "freezer": 180,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 354,
+      "protein": 3.33,
+      "carbs": 15.2,
+      "fat": 33.5,
+      "fibre": 9,
+      "source": "USDA FoodData Central 170169: Nuts, coconut meat, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "desiccated_coconut",
+    "name": "Desiccated coconut",
+    "aliases": {
+      "en": ["dried coconut", "dry coconut"],
+      "indian": ["copra", "sukha nariyal"],
+      "hi": ["सूखा नारियल"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.35,
+    "price": null,
+    "shelf_life_days": {
+      "room": 120,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 660,
+      "protein": 6.88,
+      "carbs": 23.6,
+      "fat": 64.5,
+      "fibre": 16.3,
+      "source": "USDA FoodData Central 170170: Nuts, coconut meat, dried (desiccated), not sweetened"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "makhana",
+    "name": "Makhana",
+    "aliases": {
+      "en": ["fox nuts", "foxnuts"],
+      "indian": ["phool makhana"],
+      "hi": ["मखाना"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 120,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "raisins",
+    "name": "Raisins",
+    "aliases": {
+      "en": ["golden raisins", "sultanas"],
+      "indian": ["kishmish"],
+      "hi": ["किशमिश"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.65,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 301,
+      "protein": 3.28,
+      "carbs": 80,
+      "fat": 0.2,
+      "fibre": 3.3,
+      "source": "USDA FoodData Central 168164: Raisins, golden, seedless"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "dates",
+    "name": "Dates",
+    "aliases": {
+      "en": ["pitted dates"],
+      "indian": ["khajoor", "khajur"],
+      "hi": ["खजूर"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": 8,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 60,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 282,
+      "protein": 2.45,
+      "carbs": 75,
+      "fat": 0.39,
+      "fibre": 8,
+      "source": "USDA FoodData Central 171726: Dates, deglet noor"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "flax_seeds",
+    "name": "Flax seeds",
+    "aliases": {
+      "en": ["flaxseed", "linseed"],
+      "indian": ["alsi"],
+      "hi": ["अलसी"]
+    },
+    "section": "nuts and seeds",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.65,
+    "price": null,
+    "shelf_life_days": {
+      "room": 90,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 534,
+      "protein": 18.3,
+      "carbs": 28.9,
+      "fat": 42.2,
+      "fibre": 27.3,
+      "source": "USDA FoodData Central 169414: Seeds, flaxseed"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "sunflower_oil",
+    "name": "Sunflower oil",
+    "aliases": {
+      "en": ["oil", "vegetable oil", "cooking oil", "neutral oil"],
+      "indian": ["surajmukhi tel"],
+      "hi": ["सूरजमुखी तेल"]
+    },
+    "section": "oils",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.92,
+    "price": {
+      "per_unit": 190.78,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 884,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 100,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171025: Oil, sunflower, linoleic, (approx. 65%)"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "mustard_oil",
+    "name": "Mustard oil",
+    "aliases": {
+      "en": ["kachi ghani mustard oil"],
+      "indian": ["sarson ka tel", "sarson tel"],
+      "hi": ["सरसों का तेल"]
+    },
+    "section": "oils",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.92,
+    "price": {
+      "per_unit": 225.74,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 884,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 100,
+      "fibre": 0,
+      "source": "USDA FoodData Central 172337: Oil, mustard"
+    },
+    "allergens": ["mustard"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "groundnut_oil",
+    "name": "Groundnut oil",
+    "aliases": {
+      "en": ["peanut oil"],
+      "indian": ["moongphali tel"],
+      "hi": ["मूंगफली का तेल"]
+    },
+    "section": "oils",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.92,
+    "price": {
+      "per_unit": 212.94,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 884,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 100,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171410: Oil, peanut, salad or cooking"
+    },
+    "allergens": ["peanut"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "olive_oil",
+    "name": "Olive oil",
+    "aliases": {
+      "en": ["extra virgin olive oil"],
+      "indian": ["jaitun tel"],
+      "hi": ["जैतून का तेल"]
+    },
+    "section": "oils",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.92,
+    "price": null,
+    "shelf_life_days": {
+      "room": 270,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 884,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 100,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171413: Oil, olive, salad or cooking"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "sesame_oil",
+    "name": "Sesame oil",
+    "aliases": {
+      "en": ["toasted sesame oil", "gingelly oil"],
+      "indian": ["til ka tel", "til oil"],
+      "hi": ["तिल का तेल"]
+    },
+    "section": "oils",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.92,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 884,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 100,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171016: Oil, sesame, salad or cooking"
+    },
+    "allergens": ["sesame"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "coconut_oil",
+    "name": "Coconut oil",
+    "aliases": {
+      "en": ["virgin coconut oil"],
+      "indian": ["nariyal tel"],
+      "hi": ["नारियल तेल"]
+    },
+    "section": "oils",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.92,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 892,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 99.1,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171412: Oil, coconut"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "bread",
+    "name": "Bread",
+    "aliases": {
+      "en": ["bread slices", "bread slice", "white bread", "sandwich bread"],
+      "indian": ["double roti"],
+      "hi": ["ब्रेड"]
+    },
+    "section": "bakery",
+    "base_unit": "g",
+    "grams_per_piece": 28,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 3,
+      "fridge": 6,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 266,
+      "protein": 8.85,
+      "carbs": 49.4,
+      "fat": 3.33,
+      "fibre": 2.7,
+      "source": "USDA FoodData Central 174924: Bread, white, commercially prepared (includes soft bread crumbs)"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": ["dairy", "egg", "soy", "sesame"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "pav",
+    "name": "Pav",
+    "aliases": {
+      "en": ["bread rolls", "dinner rolls"],
+      "indian": ["pav buns", "ladi pav"],
+      "hi": ["पाव"]
+    },
+    "section": "bakery",
+    "base_unit": "piece",
+    "grams_per_piece": 40,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 4,
+      "freezer": 30,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": ["gluten"],
+    "possible_allergens": ["dairy", "egg", "soy", "sesame"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "pita",
+    "name": "Pita bread",
+    "aliases": {
+      "en": ["pita", "pita breads", "pitta"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "bakery",
+    "base_unit": "piece",
+    "grams_per_piece": 60,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 2,
+      "fridge": 5,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 275,
+      "protein": 9.1,
+      "carbs": 55.7,
+      "fat": 1.2,
+      "fibre": 2.2,
+      "source": "USDA FoodData Central 174915: Bread, pita, white, enriched"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": ["dairy", "sesame"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "wheat_tortilla",
+    "name": "Wheat tortilla",
+    "aliases": {
+      "en": ["wheat tortillas", "flour tortilla", "flour tortillas"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "bakery",
+    "base_unit": "piece",
+    "grams_per_piece": 45,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 5,
+      "fridge": 14,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 306,
+      "protein": 8.2,
+      "carbs": 49.4,
+      "fat": 7.99,
+      "fibre": 3.5,
+      "source": "USDA FoodData Central 175037: Tortillas, ready-to-bake or -fry, flour, refrigerated"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": ["dairy", "soy"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "corn_tortilla",
+    "name": "Corn tortilla",
+    "aliases": {
+      "en": ["corn tortillas", "taco shells", "taco shell"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "bakery",
+    "base_unit": "piece",
+    "grams_per_piece": 25,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 5,
+      "fridge": 14,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 218,
+      "protein": 5.7,
+      "carbs": 44.6,
+      "fat": 2.85,
+      "fibre": 6.3,
+      "source": "USDA FoodData Central 175036: Tortillas, ready-to-bake or -fry, corn"
+    },
+    "allergens": [],
+    "possible_allergens": ["gluten"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "aliases": {
+      "en": ["bread crumbs"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "bakery",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.45,
+    "price": null,
+    "shelf_life_days": {
+      "room": 90,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 395,
+      "protein": 13.4,
+      "carbs": 72,
+      "fat": 5.3,
+      "fibre": 4.5,
+      "source": "USDA FoodData Central 174928: Bread, crumbs, dry, grated, plain"
+    },
+    "allergens": ["gluten"],
+    "possible_allergens": ["dairy", "egg", "soy", "sesame"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "coconut_milk",
+    "name": "Coconut milk",
+    "aliases": {
+      "en": ["tinned coconut milk", "thick coconut milk"],
+      "indian": ["nariyal doodh"],
+      "hi": ["नारियल दूध"]
+    },
+    "section": "sauces and tins",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.97,
+    "price": {
+      "per_unit": 391.6,
+      "unit": "litre",
+      "updated_on": "2026-10-10",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": 3,
+      "freezer": 60,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 197,
+      "protein": 2.02,
+      "carbs": 2.81,
+      "fat": 21.3,
+      "fibre": null,
+      "source": "USDA FoodData Central 170173: Nuts, coconut milk, canned (liquid expressed from grated meat and water)"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "soy_sauce",
+    "name": "Soy sauce",
+    "aliases": {
+      "en": ["soya sauce", "dark soy sauce", "light soy sauce"],
+      "indian": [],
+      "hi": ["सोया सॉस"]
+    },
+    "section": "sauces and tins",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.15,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": 365,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 53,
+      "protein": 8.14,
+      "carbs": 4.93,
+      "fat": 0.57,
+      "fibre": 0.8,
+      "source": "USDA FoodData Central 174277: Soy sauce made from soy and wheat (shoyu)"
+    },
+    "allergens": ["soy", "gluten"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "fish_sauce",
+    "name": "Fish sauce",
+    "aliases": {
+      "en": ["nam pla"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.2,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": 365,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 35,
+      "protein": 5.06,
+      "carbs": 3.64,
+      "fat": 0.01,
+      "fibre": 0,
+      "source": "USDA FoodData Central 174531: Sauce, fish, ready-to-serve"
+    },
+    "allergens": ["fish"],
+    "possible_allergens": [],
+    "diet_flags": ["seafood"],
+    "season_months": []
+  },
+  {
+    "key": "oyster_sauce",
+    "name": "Oyster sauce",
+    "aliases": {
+      "en": ["oyster flavoured sauce"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.25,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 51,
+      "protein": 1.35,
+      "carbs": 10.9,
+      "fat": 0.25,
+      "fibre": 0.3,
+      "source": "USDA FoodData Central 174529: Sauce, oyster, ready-to-serve"
+    },
+    "allergens": ["shellfish"],
+    "possible_allergens": ["soy", "gluten"],
+    "diet_flags": ["seafood"],
+    "season_months": []
+  },
+  {
+    "key": "vinegar",
+    "name": "White vinegar",
+    "aliases": {
+      "en": ["vinegar", "synthetic vinegar"],
+      "indian": ["sirka"],
+      "hi": ["सिरका"]
+    },
+    "section": "sauces and tins",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.01,
+    "price": null,
+    "shelf_life_days": {
+      "room": 730,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 18,
+      "protein": 0,
+      "carbs": 0.04,
+      "fat": 0,
+      "fibre": 0,
+      "source": "USDA FoodData Central 172237: Vinegar, distilled"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "tomato_ketchup",
+    "name": "Tomato ketchup",
+    "aliases": {
+      "en": ["ketchup"],
+      "indian": [],
+      "hi": ["टोमैटो केचप"]
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.15,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 60,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 101,
+      "protein": 1.04,
+      "carbs": 27.4,
+      "fat": 0.1,
+      "fibre": 0.3,
+      "source": "USDA FoodData Central 168556: Catsup"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "tomato_puree",
+    "name": "Tomato puree",
+    "aliases": {
+      "en": ["passata", "tomato purée"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.05,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": 4,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 38,
+      "protein": 1.65,
+      "carbs": 8.98,
+      "fat": 0.21,
+      "fibre": 1.9,
+      "source": "USDA FoodData Central 170460: Tomato products, canned, puree, without salt added"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "chilli_sauce",
+    "name": "Red chilli sauce",
+    "aliases": {
+      "en": ["chilli sauce", "chili sauce", "sriracha"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.1,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 90,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 93,
+      "protein": 1.93,
+      "carbs": 19.2,
+      "fat": 0.93,
+      "fibre": 2.2,
+      "source": "USDA FoodData Central 171186: Sauce, hot chile, sriracha"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "schezwan_sauce",
+    "name": "Schezwan sauce",
+    "aliases": {
+      "en": ["schezwan chutney", "sichuan sauce"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.1,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 60,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": ["soy", "gluten"],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "mayonnaise",
+    "name": "Mayonnaise",
+    "aliases": {
+      "en": ["mayo", "egg mayonnaise"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.95,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 45,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 680,
+      "protein": 0.96,
+      "carbs": 0.57,
+      "fat": 74.8,
+      "fibre": 0,
+      "source": "USDA FoodData Central 171009: Salad dressing, mayonnaise, regular"
+    },
+    "allergens": ["egg"],
+    "possible_allergens": ["mustard", "soy"],
+    "diet_flags": ["egg"],
+    "season_months": []
+  },
+  {
+    "key": "eggless_mayonnaise",
+    "name": "Eggless mayonnaise",
+    "aliases": {
+      "en": ["eggless mayo", "veg mayonnaise"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.95,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 45,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": ["mustard", "soy", "dairy"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "tahini",
+    "name": "Tahini",
+    "aliases": {
+      "en": ["sesame paste"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.05,
+    "price": null,
+    "shelf_life_days": {
+      "room": 90,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 595,
+      "protein": 17,
+      "carbs": 21.2,
+      "fat": 53.8,
+      "fibre": 9.3,
+      "source": "USDA FoodData Central 170189: Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)"
+    },
+    "allergens": ["sesame"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "peanut_butter",
+    "name": "Peanut butter",
+    "aliases": {
+      "en": ["creamy peanut butter"],
+      "indian": [],
+      "hi": ["पीनट बटर"]
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.08,
+    "price": null,
+    "shelf_life_days": {
+      "room": 90,
+      "fridge": 150,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 598,
+      "protein": 22.2,
+      "carbs": 22.3,
+      "fat": 51.4,
+      "fibre": 5,
+      "source": "USDA FoodData Central 172470: Peanut butter, smooth style, without salt"
+    },
+    "allergens": ["peanut"],
+    "possible_allergens": ["tree nut"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "veg_green_curry_paste",
+    "name": "Vegetarian green curry paste",
+    "aliases": {
+      "en": ["vegan green curry paste", "vegetarian thai green curry paste"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.1,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 21,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": ["soy", "shellfish", "fish"],
+    "diet_flags": ["root"],
+    "season_months": []
+  },
+  {
+    "key": "green_curry_paste",
+    "name": "Thai green curry paste",
+    "aliases": {
+      "en": ["green curry paste"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.1,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 21,
+      "freezer": 90,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": ["shellfish"],
+    "possible_allergens": ["fish", "soy"],
+    "diet_flags": ["seafood", "root"],
+    "season_months": []
+  },
+  {
+    "key": "tamarind_paste",
+    "name": "Tamarind paste",
+    "aliases": {
+      "en": ["tamarind", "tamarind pulp"],
+      "indian": ["imli", "imli paste"],
+      "hi": ["इमली"]
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.2,
+    "price": {
+      "per_unit": 285,
+      "unit": "kg",
+      "updated_on": "2026-10-10",
+      "source": "BigBasket listing (page shows no date; this is the day it was looked up)"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": 365,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 239,
+      "protein": 2.8,
+      "carbs": 62.5,
+      "fat": 0.6,
+      "fibre": 5.1,
+      "source": "USDA FoodData Central 167763: Tamarinds, raw"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "olives",
+    "name": "Black olives",
+    "aliases": {
+      "en": ["olives", "pitted olives"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": 4,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": 10,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 116,
+      "protein": 0.84,
+      "carbs": 6.04,
+      "fat": 10.9,
+      "fibre": 1.6,
+      "source": "USDA FoodData Central 169094: Olives, ripe, canned (small-extra large)"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "jalapenos",
+    "name": "Pickled jalapenos",
+    "aliases": {
+      "en": ["jalapenos", "jalapeno", "jalapeño"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": null,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": 45,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 27,
+      "protein": 0.92,
+      "carbs": 4.74,
+      "fat": 0.94,
+      "fibre": 2.6,
+      "source": "USDA FoodData Central 170080: Peppers, jalapeno, canned, solids and liquids"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "mustard_paste",
+    "name": "Mustard paste",
+    "aliases": {
+      "en": ["dijon mustard", "prepared mustard", "mustard sauce"],
+      "indian": ["kasundi"],
+      "hi": []
+    },
+    "section": "sauces and tins",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.05,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 60,
+      "protein": 3.74,
+      "carbs": 5.83,
+      "fat": 3.34,
+      "fibre": 4,
+      "source": "USDA FoodData Central 172234: Mustard, prepared, yellow"
+    },
+    "allergens": ["mustard"],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "sugar",
+    "name": "Sugar",
+    "aliases": {
+      "en": ["white sugar", "granulated sugar", "caster sugar"],
+      "indian": ["cheeni", "chini", "shakkar"],
+      "hi": ["चीनी"]
+    },
+    "section": "baking and sweeteners",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.85,
+    "price": {
+      "per_unit": 60.76,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": null,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 387,
+      "protein": 0,
+      "carbs": 100,
+      "fat": 0,
+      "fibre": 0,
+      "source": "USDA FoodData Central 169655: Sugars, granulated"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "jaggery",
+    "name": "Jaggery",
+    "aliases": {
+      "en": ["palm jaggery", "grated jaggery"],
+      "indian": ["gud", "gur"],
+      "hi": ["गुड़"]
+    },
+    "section": "baking and sweeteners",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.8,
+    "price": {
+      "per_unit": 66.89,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "honey",
+    "name": "Honey",
+    "aliases": {
+      "en": ["raw honey"],
+      "indian": ["shahad", "madhu"],
+      "hi": ["शहद"]
+    },
+    "section": "baking and sweeteners",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 1.4,
+    "price": null,
+    "shelf_life_days": {
+      "room": 730,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 304,
+      "protein": 0.3,
+      "carbs": 82.4,
+      "fat": 0,
+      "fibre": 0.2,
+      "source": "USDA FoodData Central 169640: Honey"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": ["honey"],
+    "season_months": []
+  },
+  {
+    "key": "baking_powder",
+    "name": "Baking powder",
+    "aliases": {
+      "en": ["double acting baking powder"],
+      "indian": [],
+      "hi": ["बेकिंग पाउडर"]
+    },
+    "section": "baking and sweeteners",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.9,
+    "price": null,
+    "shelf_life_days": {
+      "room": 180,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 53,
+      "protein": 0,
+      "carbs": 27.7,
+      "fat": 0,
+      "fibre": 0.2,
+      "source": "USDA FoodData Central 172803: Leavening agents, baking powder, double-acting, sodium aluminum sulfate"
+    },
+    "allergens": [],
+    "possible_allergens": ["gluten"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "baking_soda",
+    "name": "Baking soda",
+    "aliases": {
+      "en": ["bicarbonate of soda", "cooking soda", "sodium bicarbonate"],
+      "indian": ["meetha soda", "khane ka soda"],
+      "hi": ["मीठा सोडा"]
+    },
+    "section": "baking and sweeteners",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.95,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "fibre": 0,
+      "source": "USDA FoodData Central 175040: Leavening agents, baking soda"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "fruit_salt",
+    "name": "Fruit salt",
+    "aliases": {
+      "en": ["eno", "eno fruit salt"],
+      "indian": [],
+      "hi": ["ईनो"]
+    },
+    "section": "baking and sweeteners",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.9,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "yeast",
+    "name": "Instant yeast",
+    "aliases": {
+      "en": ["dry yeast", "yeast", "active dry yeast"],
+      "indian": ["khameer"],
+      "hi": []
+    },
+    "section": "baking and sweeteners",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.6,
+    "price": null,
+    "shelf_life_days": {
+      "room": 120,
+      "fridge": 180,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 325,
+      "protein": 40.4,
+      "carbs": 41.2,
+      "fat": 7.61,
+      "fibre": 26.9,
+      "source": "USDA FoodData Central 175043: Leavening agents, yeast, baker's, active dry"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "custard_powder",
+    "name": "Custard powder",
+    "aliases": {
+      "en": ["vanilla custard powder", "eggless custard powder"],
+      "indian": [],
+      "hi": ["कस्टर्ड पाउडर"]
+    },
+    "section": "baking and sweeteners",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.55,
+    "price": null,
+    "shelf_life_days": {
+      "room": 270,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": ["dairy", "gluten"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "vanilla",
+    "name": "Vanilla extract",
+    "aliases": {
+      "en": ["vanilla essence", "vanilla"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "baking and sweeteners",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.88,
+    "price": null,
+    "shelf_life_days": {
+      "room": 730,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 288,
+      "protein": 0.06,
+      "carbs": 12.6,
+      "fat": 0.06,
+      "fibre": 0,
+      "source": "USDA FoodData Central 173471: Vanilla extract"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "cocoa_powder",
+    "name": "Cocoa powder",
+    "aliases": {
+      "en": ["cocoa", "unsweetened cocoa"],
+      "indian": [],
+      "hi": []
+    },
+    "section": "baking and sweeteners",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.45,
+    "price": null,
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 228,
+      "protein": 19.6,
+      "carbs": 57.9,
+      "fat": 13.7,
+      "fibre": 37,
+      "source": "USDA FoodData Central 169593: Cocoa, dry powder, unsweetened"
+    },
+    "allergens": [],
+    "possible_allergens": ["dairy", "soy", "tree nut"],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "water",
+    "name": "Water",
+    "aliases": {
+      "en": ["drinking water", "hot water", "cold water", "warm water"],
+      "indian": ["pani"],
+      "hi": ["पानी"]
+    },
+    "section": "other",
+    "base_unit": "ml",
+    "grams_per_piece": null,
+    "grams_per_ml": 1,
+    "price": null,
+    "shelf_life_days": {
+      "room": null,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": {
+      "kcal": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "fibre": 0,
+      "source": "USDA FoodData Central 173647: Beverages, water, tap, drinking"
+    },
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  },
+  {
+    "key": "tea_leaves",
+    "name": "Tea leaves",
+    "aliases": {
+      "en": ["black tea", "tea powder"],
+      "indian": ["chai patti"],
+      "hi": ["चाय पत्ती"]
+    },
+    "section": "other",
+    "base_unit": "g",
+    "grams_per_piece": null,
+    "grams_per_ml": 0.35,
+    "price": {
+      "per_unit": 273.39,
+      "unit": "kg",
+      "updated_on": "2026-12-23",
+      "source": "Department of Consumer Affairs, all-India average retail"
+    },
+    "shelf_life_days": {
+      "room": 365,
+      "fridge": null,
+      "freezer": null,
+      "source": "own estimate"
+    },
+    "nutrition": null,
+    "allergens": [],
+    "possible_allergens": [],
+    "diet_flags": [],
+    "season_months": []
+  }
+]

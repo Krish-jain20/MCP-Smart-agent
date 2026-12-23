@@ -1,0 +1,175 @@
+{
+  "slug": "pad-thai",
+  "title": "Pad thai",
+  "aliases": ["thai fried noodles"],
+  "cuisine": "Thai",
+  "meal": ["lunch", "dinner"],
+  "moods": ["quick", "weekend"],
+  "minutes": {
+    "prep": 20,
+    "cook": 12,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "medium",
+  "equipment": ["stove"],
+  "servings": 2,
+  "ingredients": [
+    {
+      "ingredient": "rice_noodles",
+      "text": "160 g flat rice noodles",
+      "qty": 160,
+      "unit": "g",
+      "prep": "soaked in warm water while you prepare",
+      "optional": false
+    },
+    {
+      "ingredient": "prawns",
+      "text": "150 g prawns",
+      "qty": 150,
+      "unit": "g",
+      "prep": "peeled",
+      "optional": false
+    },
+    {
+      "ingredient": "tofu",
+      "text": "100 g firm tofu",
+      "qty": 100,
+      "unit": "g",
+      "prep": "cut into small strips",
+      "optional": false
+    },
+    {
+      "ingredient": "egg",
+      "text": "2 eggs",
+      "qty": 2,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "moong_sprouts",
+      "text": "1 cup bean sprouts",
+      "qty": 100,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "spring_onion",
+      "text": "3 spring onions",
+      "qty": 45,
+      "unit": "g",
+      "prep": "cut into lengths",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "3 garlic cloves",
+      "qty": 12,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "tamarind_paste",
+      "text": "1 1/2 tbsp tamarind paste",
+      "qty": 30,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "fish_sauce",
+      "text": "5 tsp fish sauce",
+      "qty": 25,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "jaggery",
+      "text": "2 tbsp palm jaggery",
+      "qty": 25,
+      "unit": "g",
+      "prep": "grated",
+      "optional": false
+    },
+    {
+      "ingredient": "chilli_flakes",
+      "text": "1/2 tsp chilli flakes",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "2 1/2 tbsp oil",
+      "qty": 40,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "peanut",
+      "text": "3 tbsp roasted peanuts",
+      "qty": 30,
+      "unit": "g",
+      "prep": "crushed",
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1/2 lime",
+      "qty": 0.5,
+      "unit": "piece",
+      "prep": "in wedges",
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "1/4 cup water",
+      "qty": 60,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix the tamarind, fish sauce, jaggery, chilli flakes and water until the jaggery dissolves.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Heat half the oil and fry the prawns until pink and cooked through, then lift them out.",
+      "timer_seconds": 150
+    },
+    {
+      "text": "Fry the tofu and garlic in the remaining oil.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Add the drained noodles and the sauce and toss until the noodles soften.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Push to one side, crack in the eggs, scramble until cooked through, then mix in.",
+      "timer_seconds": 90
+    },
+    {
+      "text": "Add the sprouts, spring onions and prawns and toss until the sprouts are steaming hot.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Serve with the peanuts and lime.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Best eaten fresh",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

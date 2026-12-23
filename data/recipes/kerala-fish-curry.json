@@ -1,0 +1,179 @@
+{
+  "slug": "kerala-fish-curry",
+  "title": "Kerala fish curry",
+  "aliases": ["meen curry"],
+  "cuisine": "South Indian",
+  "meal": ["lunch", "dinner"],
+  "moods": ["comfort", "weekend"],
+  "minutes": {
+    "prep": 15,
+    "cook": 20,
+    "wait": 0
+  },
+  "spice": 3,
+  "difficulty": "medium",
+  "equipment": ["stove"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "fish_steaks",
+      "text": "500 g fish steaks",
+      "qty": 500,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coconut_milk",
+      "text": "300 ml coconut milk",
+      "qty": 300,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "150 ml water",
+      "qty": 150,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coconut_oil",
+      "text": "2 tbsp coconut oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "mustard_seeds",
+      "text": "1 tsp mustard seeds",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "fenugreek_seeds",
+      "text": "1/4 tsp fenugreek seeds",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 onion",
+      "qty": 110,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "4 garlic cloves",
+      "qty": 16,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "ginger",
+      "text": "1 inch ginger",
+      "qty": 10,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "2 green chillies",
+      "qty": 8,
+      "unit": "g",
+      "prep": "slit",
+      "optional": false
+    },
+    {
+      "ingredient": "curry_leaves",
+      "text": "15 curry leaves",
+      "qty": 15,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "red_chilli_powder",
+      "text": "2 tsp red chilli powder",
+      "qty": 5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/2 tsp turmeric",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_powder",
+      "text": "2 tsp coriander powder",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "tamarind_paste",
+      "text": "1 1/2 tbsp tamarind paste",
+      "qty": 20,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 8,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the coconut oil. Pop the mustard seeds, then add the fenugreek seeds.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Add the onion, garlic, ginger, green chillies and curry leaves and cook until soft.",
+      "timer_seconds": 300
+    },
+    {
+      "text": "Lower the heat, stir in the chilli powder, turmeric and coriander powder.",
+      "timer_seconds": 30
+    },
+    {
+      "text": "Add the tamarind, salt and water and bring to a simmer.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Slide in the fish in one layer and simmer without stirring until cooked through and it flakes easily.",
+      "timer_seconds": 480
+    },
+    {
+      "text": "Pour in the coconut milk and warm gently without boiling.",
+      "timer_seconds": 120
+    }
+  ],
+  "tips": ["Swirl the pan instead of stirring, so the fish stays whole."],
+  "storage": "Refrigerate within 2 hours and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

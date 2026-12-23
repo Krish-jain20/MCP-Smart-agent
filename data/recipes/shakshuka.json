@@ -1,0 +1,135 @@
+{
+  "slug": "shakshuka",
+  "title": "Shakshuka",
+  "aliases": ["eggs in tomato sauce"],
+  "cuisine": "Middle Eastern",
+  "meal": ["breakfast", "dinner"],
+  "moods": ["quick", "comfort"],
+  "minutes": {
+    "prep": 10,
+    "cook": 25,
+    "wait": 0
+  },
+  "spice": 2,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 2,
+  "ingredients": [
+    {
+      "ingredient": "egg",
+      "text": "4 eggs",
+      "qty": 4,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "5 tomatoes",
+      "qty": 450,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 onion",
+      "qty": 110,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "capsicum",
+      "text": "1 capsicum",
+      "qty": 120,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "3 garlic cloves",
+      "qty": 12,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "olive_oil",
+      "text": "2 tbsp olive oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_powder",
+      "text": "1 tsp ground cumin",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "paprika",
+      "text": "1 tsp paprika",
+      "qty": 2.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "chilli_flakes",
+      "text": "1/2 tsp chilli flakes",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "3/4 tsp salt",
+      "qty": 5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "parsley",
+      "text": "1 tbsp parsley",
+      "qty": 5,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Heat the olive oil and soften the onion and capsicum.",
+      "timer_seconds": 360
+    },
+    {
+      "text": "Add the garlic, cumin, paprika and chilli flakes.",
+      "timer_seconds": 40
+    },
+    {
+      "text": "Add the tomatoes and salt and simmer until thick.",
+      "timer_seconds": 600
+    },
+    {
+      "text": "Make four wells and crack in the eggs. Cover and cook until the whites are set and the yolks are firm and cooked through.",
+      "timer_seconds": 480
+    },
+    {
+      "text": "Top with the parsley.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Best eaten fresh",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

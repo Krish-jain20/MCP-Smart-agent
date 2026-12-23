@@ -1,0 +1,167 @@
+{
+  "slug": "bean-tacos",
+  "title": "Bean tacos",
+  "aliases": ["black bean tacos"],
+  "cuisine": "Mexican",
+  "meal": ["lunch", "dinner", "snack"],
+  "moods": ["party", "quick"],
+  "minutes": {
+    "prep": 15,
+    "cook": 50,
+    "wait": 480
+  },
+  "spice": 2,
+  "difficulty": "easy",
+  "equipment": ["stove", "pressure cooker"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "black_beans",
+      "text": "3/4 cup (150 g) dried black beans",
+      "qty": 150,
+      "unit": "g",
+      "prep": "soaked overnight",
+      "optional": false
+    },
+    {
+      "ingredient": "corn_tortilla",
+      "text": "8 corn tortillas",
+      "qty": 8,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "4 tsp oil",
+      "qty": 20,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 onion",
+      "qty": 110,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "3 garlic cloves",
+      "qty": 12,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_powder",
+      "text": "1 1/2 tsp ground cumin",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "paprika",
+      "text": "1 tsp smoked paprika",
+      "qty": 2.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "red_chilli_powder",
+      "text": "1/2 tsp chilli powder",
+      "qty": 1,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 7,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "water",
+      "text": "500 ml water",
+      "qty": 500,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "tomato",
+      "text": "2 tomatoes",
+      "qty": 180,
+      "unit": "g",
+      "prep": "finely diced",
+      "optional": false
+    },
+    {
+      "ingredient": "lettuce",
+      "text": "1 cup lettuce",
+      "qty": 60,
+      "unit": "g",
+      "prep": "shredded",
+      "optional": false
+    },
+    {
+      "ingredient": "avocado",
+      "text": "1 avocado",
+      "qty": 1,
+      "unit": "piece",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1 lime",
+      "qty": 1,
+      "unit": "piece",
+      "prep": "cut into wedges",
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "1/4 cup coriander leaves",
+      "qty": 15,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Drain the soaked beans. Pressure cook them with the water until completely soft.",
+      "timer_seconds": 1500
+    },
+    {
+      "text": "Heat the oil and fry the onion until golden, then add the garlic.",
+      "timer_seconds": 360
+    },
+    {
+      "text": "Add the cumin, paprika, chilli powder, salt and beans with a little of their liquid. Mash lightly and cook until thick.",
+      "timer_seconds": 420
+    },
+    {
+      "text": "Warm the tortillas in a dry pan.",
+      "timer_seconds": 30
+    },
+    {
+      "text": "Fill with the beans, tomatoes, lettuce, avocado and coriander leaves. Serve with the lime.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": [],
+  "storage": "Refrigerate the beans and use within 2 days",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

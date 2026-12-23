@@ -1,0 +1,147 @@
+{
+  "slug": "kanda-poha",
+  "title": "Poha",
+  "aliases": ["kanda poha", "flattened rice"],
+  "cuisine": "West Indian",
+  "meal": ["breakfast", "snack", "tiffin"],
+  "moods": ["light", "quick"],
+  "minutes": {
+    "prep": 10,
+    "cook": 12,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 3,
+  "ingredients": [
+    {
+      "ingredient": "poha",
+      "text": "2 1/2 cups (200 g) thick poha",
+      "qty": 200,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 onion",
+      "qty": 110,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "peanut",
+      "text": "3 tbsp peanuts",
+      "qty": 30,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "1 1/2 tbsp oil",
+      "qty": 25,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "mustard_seeds",
+      "text": "1 tsp mustard seeds",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "green_chilli",
+      "text": "2 green chillies",
+      "qty": 8,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "curry_leaves",
+      "text": "10 curry leaves",
+      "qty": 10,
+      "unit": "piece",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "turmeric",
+      "text": "1/2 tsp turmeric",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sugar",
+      "text": "1 tsp sugar",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 tsp salt",
+      "qty": 6,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "lemon",
+      "text": "1/2 lemon",
+      "qty": 0.5,
+      "unit": "piece",
+      "prep": "juiced",
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "a handful of coriander leaves",
+      "qty": 10,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Rinse the poha in a sieve until just soft, drain, and mix in the salt and sugar.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Heat the oil and fry the peanuts until crunchy. Lift them out.",
+      "timer_seconds": 120
+    },
+    {
+      "text": "Pop the mustard seeds, then add the chillies, curry leaves and onion and cook until soft.",
+      "timer_seconds": 240
+    },
+    {
+      "text": "Add the turmeric and then the poha and toss gently.",
+      "timer_seconds": 60
+    },
+    {
+      "text": "Cover and steam on low heat.",
+      "timer_seconds": 180
+    },
+    {
+      "text": "Mix in the peanuts and lemon juice and top with coriander leaves.",
+      "timer_seconds": null
+    }
+  ],
+  "tips": ["Do not soak the poha, or it turns to mush."],
+  "storage": "Best eaten fresh",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

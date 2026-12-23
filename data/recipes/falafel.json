@@ -1,0 +1,123 @@
+{
+  "slug": "falafel",
+  "title": "Falafel",
+  "aliases": ["chickpea fritters"],
+  "cuisine": "Middle Eastern",
+  "meal": ["snack", "lunch", "dinner"],
+  "moods": ["party"],
+  "minutes": {
+    "prep": 20,
+    "cook": 20,
+    "wait": 720
+  },
+  "spice": 1,
+  "difficulty": "medium",
+  "equipment": ["stove", "blender"],
+  "servings": 4,
+  "ingredients": [
+    {
+      "ingredient": "chickpeas",
+      "text": "1 1/4 cups (250 g) dried chickpeas",
+      "qty": 250,
+      "unit": "g",
+      "prep": "soaked overnight",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 onion",
+      "qty": 110,
+      "unit": "g",
+      "prep": "roughly chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "4 garlic cloves",
+      "qty": 16,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "parsley",
+      "text": "1 cup parsley",
+      "qty": 30,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_leaves",
+      "text": "1/2 cup coriander leaves",
+      "qty": 20,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "cumin_powder",
+      "text": "2 tsp ground cumin",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "coriander_powder",
+      "text": "2 tsp ground coriander",
+      "qty": 4,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1 1/4 tsp salt",
+      "qty": 7,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "baking_soda",
+      "text": "1/2 tsp baking soda",
+      "qty": 2,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "400 ml oil",
+      "qty": 400,
+      "unit": "ml",
+      "prep": "for frying, most is left over",
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soak the chickpeas in plenty of water for 12 hours. Drain and dry them well. Do not boil them.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Pulse with the onion, garlic, parsley, coriander leaves, cumin, ground coriander and salt until it looks like coarse crumbs.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Mix in the baking soda and shape into 20 small balls.",
+      "timer_seconds": null
+    },
+    {
+      "text": "Fry in hot oil, a few at a time, until deep brown and cooked in the middle.",
+      "timer_seconds": 300
+    }
+  ],
+  "tips": ["Tinned chickpeas are too wet and the balls fall apart."],
+  "storage": "Refrigerate the uncooked mix for 1 day, or cooked falafel for 2 days",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}

@@ -1,0 +1,151 @@
+{
+  "slug": "veg-hakka-noodles",
+  "title": "Veg hakka noodles",
+  "aliases": ["vegetable chow mein"],
+  "cuisine": "Indo-Chinese",
+  "meal": ["lunch", "dinner", "snack"],
+  "moods": ["quick"],
+  "minutes": {
+    "prep": 15,
+    "cook": 12,
+    "wait": 0
+  },
+  "spice": 1,
+  "difficulty": "easy",
+  "equipment": ["stove"],
+  "servings": 3,
+  "ingredients": [
+    {
+      "ingredient": "hakka_noodles",
+      "text": "200 g hakka noodles",
+      "qty": 200,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "sunflower_oil",
+      "text": "2 tbsp oil",
+      "qty": 30,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "garlic",
+      "text": "3 garlic cloves",
+      "qty": 12,
+      "unit": "g",
+      "prep": "chopped",
+      "optional": false
+    },
+    {
+      "ingredient": "dry_red_chilli",
+      "text": "2 dried red chillies",
+      "qty": 2,
+      "unit": "piece",
+      "prep": "broken",
+      "optional": false
+    },
+    {
+      "ingredient": "onion",
+      "text": "1 onion",
+      "qty": 110,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "carrot",
+      "text": "1 carrot",
+      "qty": 70,
+      "unit": "g",
+      "prep": "cut into matchsticks",
+      "optional": false
+    },
+    {
+      "ingredient": "capsicum",
+      "text": "1 capsicum",
+      "qty": 120,
+      "unit": "g",
+      "prep": "sliced",
+      "optional": false
+    },
+    {
+      "ingredient": "cabbage",
+      "text": "1 1/4 cups cabbage",
+      "qty": 100,
+      "unit": "g",
+      "prep": "shredded",
+      "optional": false
+    },
+    {
+      "ingredient": "soy_sauce",
+      "text": "5 tsp soy sauce",
+      "qty": 25,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "chilli_sauce",
+      "text": "1 tbsp red chilli sauce",
+      "qty": 15,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "vinegar",
+      "text": "1 tsp vinegar",
+      "qty": 5,
+      "unit": "ml",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "black_pepper",
+      "text": "1/2 tsp black pepper",
+      "qty": 1.5,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    },
+    {
+      "ingredient": "salt",
+      "text": "1/2 tsp salt",
+      "qty": 3,
+      "unit": "g",
+      "prep": null,
+      "optional": false
+    }
+  ],
+  "steps": [
+    {
+      "text": "Boil the noodles in salted water until just firm, drain, rinse in cold water and toss with a little of the oil.",
+      "timer_seconds": 240
+    },
+    {
+      "text": "Heat the rest of the oil in a wok on high heat. Add the garlic and dried chillies.",
+      "timer_seconds": 20
+    },
+    {
+      "text": "Add the onion and carrot and stir-fry.",
+      "timer_seconds": 90
+    },
+    {
+      "text": "Add the capsicum and cabbage and stir-fry.",
+      "timer_seconds": 90
+    },
+    {
+      "text": "Add the noodles, soy sauce, chilli sauce, vinegar, pepper and salt and toss until hot.",
+      "timer_seconds": 120
+    }
+  ],
+  "tips": ["Some hakka noodles contain egg, so read the packet."],
+  "storage": "Refrigerate and use within 1 day",
+  "source": "draft",
+  "source_url": null,
+  "licence": "own",
+  "verified": false
+}
