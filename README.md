@@ -2,7 +2,7 @@
 
 SousChef MCP decides what a family should cook, using what is in their kitchen, who is eating, their time and their budget. The full design is in [PROJECT_SPEC.md](PROJECT_SPEC.md).
 
-**Status:** Phase 3 of 10, the data, the safety checks and the four MCP servers. There is no app to open yet.
+**Status:** Phase 4 of 10, the data, the safety checks, the four MCP servers and a first agent in the terminal. There is no app to open yet.
 
 ## Set up
 
@@ -24,6 +24,20 @@ docker compose exec db createdb -U souschef souschef_test
 ```
 
 Uncomment `TEST_DATABASE_URL` in `.env`, then run `uv run pytest`. The tests wipe that database each time, so its name must end in `_test`. Without it, the database tests are skipped.
+
+## Ask the agent
+
+Set `MODEL` in `.env` as `provider:name`, and the key for that provider. It works with `google_genai`, `anthropic`, `openai` and `ollama`.
+
+```bash
+uv run python -m backend.agent "Plan dinner for my family tonight, under ₹200, 30 minutes."
+```
+
+- The model can only read. It chooses recipe ids and says why.
+- Code reads the limits in your words, checks each chosen recipe again and supplies the facts shown. A dish that fails is not shown.
+- The model's own sentences are not fully checked. If one names a saved dish that is unsuitable, a warning is added. Only the numbered dishes have passed.
+- It does not try again after a failed check, save anything or remember the last question yet. Those come in Phase 5.
+- Your question and what the tools return, including names, diets and allergies, go to the provider you choose. Ollama keeps them on your computer.
 
 ## Try the MCP servers
 
@@ -57,6 +71,7 @@ uv run fastmcp call http://127.0.0.1:8001/mcp search_recipes max_minutes=30 max_
 | `data/SOURCES.md` | Where every kind of value came from, and its limits |
 | `backend/rules/` | Allergy, diet, cooked-through, time and budget checks, in plain Python |
 | `data/substitutes.json` | What can replace an ingredient, and how much of it |
+| `backend/agent/` | The model setting, the agent and its terminal command |
 | `backend/mcp_servers/` | The pantry, recipes, profiles and shopping servers |
 | `backend/db/` | Tables, migrations and the record of every change |
 | `tests/` | Checks on the data files, the loader, the database, every safety rule and every MCP tool |

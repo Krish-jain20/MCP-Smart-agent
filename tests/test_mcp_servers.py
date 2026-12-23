@@ -289,6 +289,14 @@ async def test_search_understands_indian_names_and_filters(call):
     assert "Margherita pizza" not in {r["title"] for r in no_oven["recipes"]}
 
 
+async def test_an_empty_search_says_why(call):
+    unknown = await call("recipes", "search_recipes", query="sushi")
+    assert "No saved recipe matches" in unknown["note"]
+    blocked = await call("recipes", "search_recipes", query="chicken curry", cuisine="North Indian")
+    assert blocked["recipes"] == [] and "none suits everyone" in blocked["note"]
+    assert (await call("recipes", "search_recipes"))["note"] is None
+
+
 async def test_food_past_its_date_does_not_count_as_food_at_home(connection, call, family):
     wanted = {"query": "methi thepla", "limit": 1}
     before = (await call("recipes", "search_recipes", **wanted))["recipes"][0]
