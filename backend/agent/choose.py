@@ -3,7 +3,7 @@
 import asyncio
 from collections.abc import Callable
 from dataclasses import dataclass, field
-from typing import Annotated, Any, Literal
+from typing import Annotated, Any, Literal, TypedDict
 
 from fastmcp import Client, FastMCP
 from langchain.agents import create_agent
@@ -12,7 +12,7 @@ from langchain.agents.structured_output import ToolStrategy
 from langchain_core._api import suppress_langchain_beta_warning
 from langchain_core.callbacks import UsageMetadataCallbackHandler
 from langchain_core.language_models import BaseChatModel
-from langchain_core.messages import AIMessage, BaseMessage
+from langchain_core.messages import AIMessage, BaseMessage, ToolMessage
 from langchain_core.tools import BaseTool
 from pydantic import BaseModel, Field
 
@@ -137,6 +137,24 @@ async def read_tools(servers: dict[str, FastMCP]) -> tuple[list[BaseTool], list[
     return tools, down
 
 
+class Found(TypedDict):
+    """How many things a tool returned. Never which, because a dish may still fail a check."""
+
+    tool: str
+    count: int
+    ruled_out: int
+
+
+def _found(message: ToolMessage) -> Found | None:
+    data = (message.artifact or {}).get("structured_content") or {}
+    for name in ("recipes", "use_soon", "items"):
+        if isinstance(data.get(name), list):
+            return Found(
+                tool=message.name or "", count=len(data[name]), ruled_out=data.get("blocked", 0)
+            )
+    return None
+
+
 async def run_model(
     messages: list[Any],
     model: BaseChatModel,
@@ -146,6 +164,7 @@ async def run_model(
     max_calls: int,
     seconds: float,
     on_step: Callable[[str], None],
+    on_found: Callable[[Found], None],
 ) -> Turn:
     turn = Turn()
     tools, turn.down = await read_tools(servers)
@@ -175,6 +194,8 @@ async def run_model(
                             if call["name"] != Answer.__name__:
                                 turn.tools_used.append(call["name"])
                                 on_step(call["name"])
+                        if isinstance(message, ToolMessage) and (found := _found(message)):
+                            on_found(found)
     except TimeoutError:
         turn.late = True
     turn.input_tokens = sum(u["input_tokens"] for u in usage.usage_metadata.values())

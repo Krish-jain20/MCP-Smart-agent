@@ -61,8 +61,12 @@ export type Recipe = {
   storage: string;
 };
 
+/** How many things a tool returned, and how many recipes a check ruled out. */
+export type Found = { tool: string; count: number; ruled_out: number };
+
 export type StreamEvent =
   | { event: "step"; data: { tool: string } }
+  | { event: "found"; data: Found }
   | { event: "checks"; data: Record<string, boolean> }
   | { event: "retry"; data: object }
   | { event: "answer"; data: Reply }

@@ -2,8 +2,8 @@ import { expect, test } from "vitest";
 
 import { twoLines } from "../components/Thali";
 import { readEvents, type StreamEvent } from "./api";
-import { steady } from "./look";
-import { amount, ingredientName, minutes } from "./words";
+import { steady, wallFor } from "./look";
+import { amount, ingredientName, mealAt, minutes, useBy } from "./words";
 
 test("events survive being cut anywhere, even inside a Hindi letter", async () => {
   const bytes = new TextEncoder().encode('event: problem\r\ndata: {"message":"दही नहीं"}\r\n\r\n: ping\r\n\r\nevent: retry\r\ndata: {}\r\n\r\n');
@@ -53,4 +53,24 @@ test("an ingredient's name is shown without its amount", () => {
     ["2 large lemons", "Large lemons"],
   ])
     expect(ingredientName(text!)).toBe(name);
+});
+
+test("the wall takes its colour from the food, not from the spices", () => {
+  const food = (key: string, section: string) => ({ key, section });
+  expect(wallFor([])).toBe("peacock");
+  expect(wallFor([food("spinach", "vegetables"), food("turmeric", "spices"), food("salt", "spices")])).toBe("leaf");
+  expect(wallFor([food("tomato", "vegetables"), food("cumin_seeds", "spices")])).toBe("chilli");
+  expect(wallFor([food("toor_dal", "pulses"), food("curd", "dairy and eggs")])).toBe("aubergine");
+  expect(wallFor([food("curd", "dairy and eggs"), food("basmati_rice", "grains and flours")])).toBe("peacock");
+});
+
+test("days left are called an estimate, and old food is never called usable", () => {
+  expect(useBy(3)).toBe("about 3 days left");
+  expect(useBy(0)).toBe("use today");
+  expect(useBy(-1)).toBe("past its date");
+  expect(useBy(null)).toBe("at home");
+});
+
+test("the meal follows the clock", () => {
+  expect([2, 8, 13, 17, 20].map(mealAt)).toEqual(["dinner", "breakfast", "lunch", "a snack", "dinner"]);
 });

@@ -24,7 +24,7 @@ from langgraph.types import Command, interrupt
 
 from backend.agent.changes import Proposal, SaveError, prepare, save
 from backend.agent.check import Dish, check_picks, describe_limits, limits_of, named_but_unsuitable
-from backend.agent.choose import Answer, run_model, servers_for
+from backend.agent.choose import Answer, Found, run_model, servers_for
 from backend.mcp_servers.common import Kitchen
 from backend.mcp_servers.recipes import CheckedRecipe
 
@@ -90,10 +90,12 @@ class Chef:
         servers: dict[str, FastMCP] | None = None,
         on_step: Callable[[str], None] = lambda step: None,
         on_checks: Callable[[dict[str, bool]], None] = lambda checks: None,
+        on_found: Callable[[Found], None] = lambda found: None,
     ):
         """`on_step` hears each tool the model uses, and "retry" when a dish fails a check.
 
-        `on_checks` hears the result of each check by name. Both may be called from any thread.
+        `on_checks` hears the result of each check by name, and `on_found` how
+        many things a tool returned. All may be called from any thread.
         """
         self.kitchen = kitchen
         self.model = model
@@ -101,6 +103,7 @@ class Chef:
         self.servers = servers
         self.on_step = on_step
         self.on_checks = on_checks
+        self.on_found = on_found
         graph = StateGraph(State)
         for node in (self._choose, self._check, self._prepare, self._approve, self._save):
             graph.add_node(node.__name__.strip("_"), node)
@@ -193,6 +196,7 @@ class Chef:
             max_calls=max(MAX_MODEL_CALLS - state["calls"], 1),
             seconds=MAX_SECONDS - (time.time() - state["started"]),
             on_step=self.on_step,
+            on_found=self.on_found,
         )
         warnings = [
             f"I could not reach the {' or '.join(turn.down)} data, "

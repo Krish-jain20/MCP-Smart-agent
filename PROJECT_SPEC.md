@@ -240,7 +240,8 @@ Prefer copying one component's source over installing a whole library. Restyle e
 
 - **World:** an Indian kitchen. Steel, ink, turmeric yellow, leaf green, chilli red.
 - **One memorable element:** a steel thali seen from above. Its bowls hold real ingredients. A full bowl means you have it, and a dashed one means you need to buy it. A ring shows how soon it expires.
-- **Everything else stays quiet,** so the thali stands out.
+- **The wall behind the thali carries the colour:** peacock, leaf, chilli or aubergine, taken from the food on it. Pieces of that food lie around it. The side with the text stays light and quiet.
+- **Motion can always be paused,** and stops by itself when the device asks for less motion.
 - **Font:** Anek Latin with Anek Devanagari, so English and Hindi match.
 
 ### Animation

@@ -137,6 +137,30 @@ export function lookOf(key: string, section: string | null): Look {
   return LOOKS[key] ?? BY_SECTION[section ?? ""] ?? { texture: "powder", color: "#b9b3a6" };
 }
 
+export type Wall = "peacock" | "leaf" | "chilli" | "aubergine";
+
+/**
+ * The painted wall behind the thali takes its colour from the most colourful food on it. Yellow and
+ * orange food gets aubergine, because a dark yellow is only brown.
+ */
+export function wallFor(foods: { key: string; section: string }[]): Wall {
+  const votes: Record<Wall, number> = { peacock: 0.3, leaf: 0, chilli: 0, aubergine: 0 };
+  for (const { key, section } of foods) {
+    // Every dish has oil and spices, so they say nothing about how this one looks.
+    if (section === "spices" || section === "oils") continue;
+    const { color } = lookOf(key, section);
+    const [r, g, b] = [1, 3, 5].map((i) => parseInt(color.slice(i, i + 2), 16) / 255) as [number, number, number];
+    const most = Math.max(r, g, b);
+    const range = most - Math.min(r, g, b);
+    // Rice, curd and flour are nearly white, so they have no say.
+    if (range / most < 0.35) continue;
+    const hue = most === r ? (60 * (g - b)) / range : most === g ? 120 + (60 * (b - r)) / range : 240 + (60 * (r - g)) / range;
+    const wall = hue < 24 ? "chilli" : hue < 65 ? "aubergine" : hue < 170 ? "leaf" : "aubergine";
+    votes[wall] += range / most;
+  }
+  return (Object.keys(votes) as Wall[]).reduce((a, b) => (votes[b] > votes[a] ? b : a));
+}
+
 /** Moves a hex colour towards black (below 0) or white (above 0). */
 export function shade(hex: string, amount: number): string {
   const target = amount < 0 ? 0 : 255;

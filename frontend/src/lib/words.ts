@@ -17,7 +17,22 @@ export function daysLeft(days: number): string {
 
 /** "1.5 cups (200 g) whole wheat flour" is just the flour, because the amount has its own column. */
 export function ingredientName(text: string): string {
-  const measure = /^(?:about\s+)?[\d\s./½¼¾⅓⅔-]+(?:(?:g|kg|ml|l|tsp|tbsp|teaspoons?|tablespoons?|cups?|litres?|pieces?|pinch(?:es)?)\b)?\s*(?:\([^)]*\)\s*)?/i;
+  const measure =
+    /^(?:about\s+)?[\d\s./½¼¾⅓⅔-]+(?:(?:g|kg|ml|l|tsp|tbsp|teaspoons?|tablespoons?|cups?|litres?|pieces?|pinch(?:es)?)\b)?\s*(?:\([^)]*\)\s*)?/i;
   const name = text.replace(measure, "").trim() || text;
   return name[0]!.toUpperCase() + name.slice(1);
+}
+
+/** For the middle of the thali. A day count is only ever an estimate, so it never says "safe". */
+export function useBy(days: number | null): string {
+  if (days === null) return "at home";
+  if (days < 0) return "past its date";
+  return days === 0 ? "use today" : `about ${daysLeft(days)} left`;
+}
+
+export function mealAt(hour: number): string {
+  if (hour >= 4 && hour < 11) return "breakfast";
+  if (hour >= 11 && hour < 16) return "lunch";
+  if (hour >= 16 && hour < 18) return "a snack";
+  return "dinner";
 }

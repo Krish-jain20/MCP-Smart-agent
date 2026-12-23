@@ -65,8 +65,11 @@ async def test_the_kitchen_before_anyone_asks(client):
 async def test_steps_and_checks_stream_before_the_answer(client, ids):
     [poha, thepla] = ids("kanda-poha", "methi-thepla")
     events = await stream(client, turn("expiring_soon"), say(picks=[poha]), say(picks=[thepla]))
-    assert [name for name, _ in events] == ["step", "checks", "retry", "checks", "answer"]
-    assert events[1][1]["allergens"] is False and events[3][1]["allergens"] is True
+    assert [name for name, _ in events] == [
+        "step", "found", "checks", "retry", "checks", "answer",
+    ]  # fmt: skip
+    assert events[1][1]["tool"] == "expiring_soon" and events[1][1]["count"] > 0
+    assert events[2][1]["allergens"] is False and events[4][1]["allergens"] is True
     answer = events[-1][1]
     assert "poha" not in json.dumps(events).lower()
     [dish] = answer["dishes"]
