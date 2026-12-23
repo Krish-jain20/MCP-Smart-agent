@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ground: #eceeed;
+  --color-card: #fbfcfb;
+  --color-raised: #f3f5f4;
+  --color-ink: #1b2320;
+  --color-ink-2: #4b5652;
+  --color-ink-3: #5c6763;
+  --color-line: rgb(27 35 32 / 0.11);
+  --color-turmeric: #f0ad1f;
+  --color-turmeric-deep: #dd9a0c;
+  --color-leaf: #2c7536;
+  --color-chilli: #b83220;
+
+  --font-sans: "Anek Latin Variable", "Anek Devanagari Variable", system-ui, sans-serif;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.125rem;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.375rem;
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.5625rem;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    background: var(--color-ground);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Anek has a width axis. Titles are set a little narrow, like lettering on a masala tin. */
+@utility title {
+  font-stretch: 88%;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+@utility press {
+  transition:
+    background-color 150ms var(--ease-out),
+    transform 150ms var(--ease-out);
+  &:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Small screens show the plate smaller, so its lettering has to be larger to stay readable. */
+.bowl-name {
+  font-size: 24px;
+}
+@media (min-width: 40rem) {
+  .bowl-name {
+    font-size: 18px;
+  }
+}
