@@ -358,25 +358,33 @@ class Bowl(BaseModel):
 
 def bowls_for(kitchen: Kitchen, recipe_id: int) -> list[Bowl]:
     """The ingredients of a dish: to buy first, then to use soon, then the largest amounts."""
+    return bowls_for_all(kitchen, [recipe_id]).get(recipe_id, [])
+
+
+def bowls_for_all(kitchen: Kitchen, ids: list[int]) -> dict[int, list[Bowl]]:
     with kitchen.begin() as connection:
-        found = load_recipes(connection, kitchen.family_id, [recipe_id]).get(recipe_id)
-        if found is None:
-            return []
+        found = load_recipes(connection, kitchen.family_id, ids)
         catalogue = load_catalogue(connection)
-        needs = _needs(found, catalogue, len(_diners(connection, kitchen)))
+        people = len(_diners(connection, kitchen))
         home = _Home(connection, kitchen)
         sections = dict(connection.execute(select(Ingredient.key, Ingredient.section)).all())
-    needs.sort(key=lambda n: (n.short_by(home) == 0, home.days_left.get(n.key, 999) > 7, -n.grams))
-    return [
-        Bowl(
-            key=need.key,
-            name=need.name,
-            section=sections[need.key],
-            share_at_home=round(1 - need.short_by(home), 2),
-            days_left=home.days_left.get(need.key),
-        )
-        for need in needs
-    ]
+
+    def order(need: _Need) -> tuple[bool, bool, float]:
+        return need.short_by(home) == 0, home.days_left.get(need.key, 999) > 7, -need.grams
+
+    return {
+        recipe_id: [
+            Bowl(
+                key=need.key,
+                name=need.name,
+                section=sections[need.key],
+                share_at_home=round(1 - need.short_by(home), 2),
+                days_left=home.days_left.get(need.key),
+            )
+            for need in sorted(_needs(recipe, catalogue, people), key=order)
+        ]
+        for recipe_id, recipe in found.items()
+    }
 
 
 @dataclass(frozen=True)
@@ -433,6 +441,88 @@ _IGNORED = set(
 )
 
 
+def find_recipes(
+    kitchen: Kitchen,
+    known: Limits | None = None,
+    *,
+    query: str = "",
+    request: str = "",
+    cuisine: str | None = None,
+    meal: str | None = None,
+    equipment: list[str] | None = None,
+    max_minutes: int | None = None,
+    max_rupees: float | None = None,
+    max_spice: int | None = None,
+    include_unsuitable: bool = False,
+    limit: int | None = None,
+) -> SearchResult:
+    """The search behind `search_recipes`, which the Recipes screen also uses."""
+    where = [visible_to(kitchen.family_id)]
+    if cuisine:
+        where.append(Recipe.cuisine == cuisine)
+    if meal:
+        where.append(Recipe.meal.contains([meal]))
+    if max_spice is not None:
+        where.append(Recipe.spice <= max_spice)
+    if equipment is not None:
+        where.append(Recipe.equipment.contained_by([*equipment, "none"]))
+    wanted = [w for w in dict.fromkeys(words_of(query)) if w not in _IGNORED]
+
+    with kitchen.begin() as connection:
+        rows = connection.execute(select(Recipe.__table__).where(*where)).all()
+        catalogue = load_catalogue(connection)
+        recipes = load_recipes(connection, kitchen.family_id, [r.id for r in rows])
+        diners = _diners(connection, kitchen)
+        home = _Home(connection, kitchen)
+    limits = _limits(
+        (known or Limits()).then(parse_request(request, catalogue)), max_minutes, max_rupees
+    )
+
+    found: list[tuple[int, Summary]] = []
+    blocked, reasons = 0, Counter()
+    for row in rows:
+        recipe = recipes[row.id]
+        score = _text_score(wanted, row, recipe, catalogue) if wanted else 0
+        if wanted and not score:
+            continue
+        verdict = check_recipe(recipe, diners, limits, catalogue)
+        if not verdict.passed:
+            blocked += 1
+            reasons.update(result.check for result in verdict.problems)
+            if not include_unsuitable:
+                continue
+        found.append((score, _summary(row, recipe, verdict, home, catalogue, len(diners))))
+
+    found.sort(
+        key=lambda pair: (
+            not pair[1].suitable,
+            -pair[0],
+            -len(pair[1].uses_soon),
+            len(pair[1].missing),
+            -(pair[1].family_rating or 3),
+            pair[1].cooked_recently,
+            pair[1].minutes.total,
+            pair[1].id,
+        )
+    )
+    note = None
+    if not found and blocked:
+        note = "Saved recipes matched, but none suits everyone eating and every limit."
+    elif not found and wanted:
+        note = f"No saved recipe matches {query!r}. Leave query empty to see what is suitable."
+    elif not found:
+        note = "No saved recipe matches these filters."
+    if note and (meal or cuisine):
+        note += " Search again without meal and cuisine before you give up."
+    return SearchResult(
+        note=note,
+        recipes=[summary for _, summary in found[:limit]],
+        checked_for=[d.name for d in diners],
+        blocked=blocked,
+        blocked_reasons=dict(reasons),
+    )
+
+
 def build(kitchen: Kitchen, *, allow_writes: bool = False, limits: Limits | None = None) -> FastMCP:
     """`limits` are ones our code already read. Every search obeys them, whatever is asked."""
     known = limits or Limits()
@@ -469,67 +559,19 @@ def build(kitchen: Kitchen, *, allow_writes: bool = False, limits: Limits | None
         limit: Annotated[int, Field(ge=1, le=50)] = 10,
     ) -> SearchResult:
         """Search saved recipes. Best first: food to use soon, food at home, ratings, then time."""
-        where = [visible_to(kitchen.family_id)]
-        if cuisine:
-            where.append(Recipe.cuisine == cuisine)
-        if meal:
-            where.append(Recipe.meal.contains([meal]))
-        if max_spice is not None:
-            where.append(Recipe.spice <= max_spice)
-        if equipment is not None:
-            where.append(Recipe.equipment.contained_by([*equipment, "none"]))
-        wanted = [w for w in dict.fromkeys(words_of(query)) if w not in _IGNORED]
-
-        with kitchen.begin() as connection:
-            rows = connection.execute(select(Recipe.__table__).where(*where)).all()
-            catalogue = load_catalogue(connection)
-            recipes = load_recipes(connection, kitchen.family_id, [r.id for r in rows])
-            diners = _diners(connection, kitchen)
-            home = _Home(connection, kitchen)
-        limits = _limits(known.then(parse_request(request, catalogue)), max_minutes, max_rupees)
-
-        found: list[tuple[int, Summary]] = []
-        blocked, reasons = 0, Counter()
-        for row in rows:
-            recipe = recipes[row.id]
-            score = _text_score(wanted, row, recipe, catalogue) if wanted else 0
-            if wanted and not score:
-                continue
-            verdict = check_recipe(recipe, diners, limits, catalogue)
-            if not verdict.passed:
-                blocked += 1
-                reasons.update(result.check for result in verdict.problems)
-                if not include_unsuitable:
-                    continue
-            found.append((score, _summary(row, recipe, verdict, home, catalogue, len(diners))))
-
-        found.sort(
-            key=lambda pair: (
-                not pair[1].suitable,
-                -pair[0],
-                -len(pair[1].uses_soon),
-                len(pair[1].missing),
-                -(pair[1].family_rating or 3),
-                pair[1].cooked_recently,
-                pair[1].minutes.total,
-                pair[1].id,
-            )
-        )
-        note = None
-        if not found and blocked:
-            note = "Saved recipes matched, but none suits everyone eating and every limit."
-        elif not found and wanted:
-            note = f"No saved recipe matches {query!r}. Leave query empty to see what is suitable."
-        elif not found:
-            note = "No saved recipe matches these filters."
-        if note and (meal or cuisine):
-            note += " Search again without meal and cuisine before you give up."
-        return SearchResult(
-            note=note,
-            recipes=[summary for _, summary in found[:limit]],
-            checked_for=[d.name for d in diners],
-            blocked=blocked,
-            blocked_reasons=dict(reasons),
+        return find_recipes(
+            kitchen,
+            known,
+            query=query,
+            request=request,
+            cuisine=cuisine,
+            meal=meal,
+            equipment=equipment,
+            max_minutes=max_minutes,
+            max_rupees=max_rupees,
+            max_spice=max_spice,
+            include_unsuitable=include_unsuitable,
+            limit=limit,
         )
 
     @server.tool(**READ)

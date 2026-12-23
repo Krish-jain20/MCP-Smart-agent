@@ -9,14 +9,26 @@
 .wall-host {
   transition: --wall 900ms cubic-bezier(0.22, 1, 0.36, 1);
 }
-[data-wall="peacock"] { --wall: #0b4648; }
-[data-wall="leaf"] { --wall: #1b5230; }
-[data-wall="chilli"] { --wall: #86241c; }
-[data-wall="aubergine"] { --wall: #532346; }
+[data-wall="peacock"] {
+  --wall: #0b4648;
+}
+[data-wall="leaf"] {
+  --wall: #1b5230;
+}
+[data-wall="chilli"] {
+  --wall: #86241c;
+}
+[data-wall="aubergine"] {
+  --wall: #532346;
+}
 
 @keyframes drift {
-  from { transform: translate(-50%, -50%) rotate(-14deg); }
-  to { transform: translate(-50%, calc(-50% + 14px)) rotate(18deg); }
+  from {
+    transform: translate(-50%, -50%) rotate(-14deg);
+  }
+  to {
+    transform: translate(-50%, calc(-50% + 14px)) rotate(18deg);
+  }
 }
 .drift {
   animation: drift 14s ease-in-out infinite alternate;
@@ -111,4 +123,20 @@
 }
 .bowl[data-on] {
   transform: scale(1.13);
+}
+
+@utility button-main {
+  @apply press inline-flex h-11 items-center justify-center rounded-lg bg-turmeric px-5 font-semibold text-ink hover:bg-turmeric-deep disabled:opacity-50;
+}
+@utility button-quiet {
+  @apply press inline-flex h-10 items-center justify-center rounded-lg border border-line bg-raised px-4 text-sm font-medium text-ink hover:border-ink-3 disabled:opacity-50;
+}
+@utility button-plain {
+  @apply press inline-flex h-10 items-center justify-center rounded-lg px-3 text-sm font-medium text-ink hover:bg-raised;
+}
+@utility field {
+  @apply h-11 rounded-lg border border-line bg-card px-3 text-ink outline-none focus:border-wall;
+}
+@utility chip {
+  @apply press inline-flex h-10 items-center gap-1.5 rounded-lg border border-line bg-card px-3 text-sm font-medium text-ink-2 hover:border-ink-3 aria-pressed:border-wall aria-pressed:bg-wall aria-pressed:text-white;
 }

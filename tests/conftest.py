@@ -1,10 +1,12 @@
 import os
 from pathlib import Path
 
+import httpx
 import pytest
 from alembic import command
 from alembic.config import Config
 from dotenv import load_dotenv
+from langgraph.checkpoint.memory import InMemorySaver
 from sqlalchemy import create_engine, make_url, text
 
 from data.files import read_all
@@ -46,3 +48,39 @@ def connection(engine):
     with engine.connect() as connection:
         yield connection
         connection.rollback()
+
+
+# --- The web API ---
+
+
+@pytest.fixture
+def kitchen(connection):
+    from data import sample_kitchen
+    from tests.test_mcp_servers import TODAY, kitchen_for
+
+    return kitchen_for(connection, sample_kitchen.reset(connection, TODAY))
+
+
+@pytest.fixture
+def ids(connection):
+    from tests.test_mcp_servers import recipe_id
+
+    return lambda *slugs: [recipe_id(connection, slug) for slug in slugs]
+
+
+@pytest.fixture
+def client(kitchen):
+    """Calls the API inside the test's own transaction, so that everything is rolled back."""
+    from backend.api.app import app
+    from backend.api.shared import the_checkpointer, the_kitchen, the_models
+    from tests.test_agent import model
+
+    saver = InMemorySaver()
+    app.dependency_overrides = {
+        the_kitchen: lambda: kitchen,
+        the_checkpointer: lambda: saver,
+        the_models: lambda: (model(), None),
+    }
+    transport = httpx.ASGITransport(app=app, raise_app_exceptions=False)
+    yield httpx.AsyncClient(transport=transport, base_url="http://localhost")
+    app.dependency_overrides = {}

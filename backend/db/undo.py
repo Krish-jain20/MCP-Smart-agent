@@ -19,11 +19,13 @@ from backend.db.models import (
     Rating,
     Recipe,
     ShoppingItem,
+    WasteLog,
 )
 
 # Only these are ever changed through `Changes`, so only these can be put back.
 _TABLES = {
-    m.__tablename__: m.__table__ for m in (PantryItem, ShoppingItem, Rating, Recipe, CookedLog)
+    m.__tablename__: m.__table__
+    for m in (PantryItem, ShoppingItem, Rating, Recipe, CookedLog, WasteLog)
 }
 _NAMES = {
     "pantry_items": "the kitchen",
@@ -31,6 +33,7 @@ _NAMES = {
     "ratings": "ratings",
     "recipes": "saved recipes",
     "cooked_log": "the cooking record",
+    "waste_log": "the waste record",
 }
 _FROM_TEXT = {
     date: date.fromisoformat,

@@ -2,6 +2,7 @@ import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { beforeEach, expect, test, vi } from "vitest";
 
+import { Shell } from "../components/Shell";
 import { Cook } from "./Cook";
 
 const KITCHEN = {
@@ -53,16 +54,15 @@ const events = (...list: [string, unknown][]) =>
   new Response(": ping\n\n" + list.map(([e, d]) => `event: ${e}\ndata: ${JSON.stringify(d)}\n\n`).join(""));
 
 beforeEach(() => {
+  window.history.replaceState(null, "", "/cook");
   calls.length = 0;
-  window.matchMedia = vi
-    .fn()
-    .mockReturnValue({
-      matches: true,
-      addEventListener() {},
-      removeEventListener() {},
-      addListener() {},
-      removeListener() {},
-    });
+  window.matchMedia = vi.fn().mockReturnValue({
+    matches: true,
+    addEventListener() {},
+    removeEventListener() {},
+    addListener() {},
+    removeListener() {},
+  });
   Element.prototype.scrollIntoView = vi.fn();
   answers = {
     "/api/kitchen": () => json(KITCHEN),
@@ -87,13 +87,21 @@ beforeEach(() => {
 });
 
 async function askSomething() {
-  render(<Cook />);
+  render(
+    <Shell>
+      <Cook />
+    </Shell>,
+  );
   await userEvent.type(screen.getByLabelText("Your request"), "Dinner?{Enter}");
   await screen.findByText("Here you go");
 }
 
 test("shows who is eating and what to use soon", async () => {
-  render(<Cook />);
+  render(
+    <Shell>
+      <Cook />
+    </Shell>,
+  );
   expect(await screen.findByText(/no peanut/)).toBeInTheDocument();
   expect(screen.queryByText("Meera")).not.toBeInTheDocument();
   expect(screen.getByText(/Spinach: at home, 1 day left, an estimate/)).toBeInTheDocument();
@@ -115,11 +123,19 @@ test("shows each step, the failed check and the retry, then the dish", async () 
 test("motion can be paused, and stays paused", async () => {
   window.matchMedia = vi.fn().mockReturnValue({ matches: false, addEventListener() {}, removeEventListener() {} });
   localStorage.clear();
-  const { unmount } = render(<Cook />);
-  await userEvent.click(screen.getByRole("button", { name: "Pause motion" }));
+  const { unmount } = render(
+    <Shell>
+      <Cook />
+    </Shell>,
+  );
+  await userEvent.click(screen.getAllByRole("button", { name: "Pause motion" })[0]!);
   unmount();
-  render(<Cook />);
-  expect(screen.getByRole("button", { name: "Play motion" })).toBeInTheDocument();
+  render(
+    <Shell>
+      <Cook />
+    </Shell>,
+  );
+  expect(screen.getAllByRole("button", { name: "Play motion" })[0]).toBeInTheDocument();
 });
 
 test("saves only what is ticked, and only after the button", async () => {
@@ -151,7 +167,11 @@ test("an earlier approval closes when something else is asked", async () => {
 
 test("says so when the server is down, and can try again", async () => {
   answers["/api/kitchen"] = () => Promise.reject(new TypeError("down"));
-  render(<Cook />);
+  render(
+    <Shell>
+      <Cook />
+    </Shell>,
+  );
   expect(await screen.findByRole("alert")).toHaveTextContent("not answering");
   answers["/api/kitchen"] = () => json(KITCHEN);
   await userEvent.click(screen.getByRole("button", { name: "Try again" }));
@@ -160,7 +180,11 @@ test("says so when the server is down, and can try again", async () => {
 
 test("a lost connection is not shown as an answer", async () => {
   answers["/api/ask"] = () => events(["step", { tool: "search_recipes" }]);
-  render(<Cook />);
+  render(
+    <Shell>
+      <Cook />
+    </Shell>,
+  );
   await userEvent.type(screen.getByLabelText("Your request"), "Dinner?{Enter}");
   expect(await screen.findByRole("alert")).toHaveTextContent("connection was lost");
   expect(screen.getByRole("button", { name: "Ask" })).toBeInTheDocument();
@@ -168,8 +192,12 @@ test("a lost connection is not shown as an answer", async () => {
 
 test("text from the model is never treated as HTML", async () => {
   answers["/api/ask"] = () => events(["answer", { ...REPLY, reply: "<img src=x onerror=alert(1)>" }]);
-  render(<Cook />);
+  render(
+    <Shell>
+      <Cook />
+    </Shell>,
+  );
   await userEvent.type(screen.getByLabelText("Your request"), "Hi{Enter}");
   expect(await screen.findByText("<img src=x onerror=alert(1)>")).toBeInTheDocument();
-  expect(document.querySelector("img")).toBeNull();
+  expect(document.querySelector("img[onerror]")).toBeNull();
 });

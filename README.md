@@ -2,7 +2,7 @@
 
 SousChef MCP decides what a family should cook, using what is in their kitchen, who is eating, their time and their budget. The full design is in [PROJECT_SPEC.md](PROJECT_SPEC.md).
 
-**Status:** Phase 6 of 10. The Cook screen works in the browser. The other screens come next.
+**Status:** Phase 6 of 10. The Landing, Cook, Recipes, Pantry, Shopping and Family screens work in the browser. Week, Insights and Cooking mode come in Phase 9.
 
 ## Set up
 
@@ -33,6 +33,16 @@ You also need [Node](https://nodejs.org/) 22 or newer. Set `MODEL` and its key i
 uv run python -m backend.api                   # the API, on port 8000
 cd frontend && npm install && npm run dev      # in another terminal, then open http://localhost:5173
 ```
+
+| Screen | What it does |
+|---|---|
+| `/cook` | Ask for a dish, watch the agent choose and be checked, then approve what is saved |
+| `/recipes` | Search and filter the recipes that suit everyone eating today, with the reason when one does not |
+| `/pantry` | See what to use first, add food by typing it, and mark food as used or thrown away |
+| `/shopping` | Tick things off, see the estimated cost, and move what you bought into the pantry |
+| `/family` | Set each person's diet and allergies, and who is eating today |
+
+Food you type is read by plain code, not by a model. An amount or food it is not sure of is flagged for you to fix. Changes to the pantry, shopping list and ratings can be undone from the message that follows them.
 
 There is no sign-in yet, so the API serves the sample family and listens on your own computer only.
 
@@ -88,7 +98,8 @@ uv run fastmcp call http://127.0.0.1:8001/mcp search_recipes max_minutes=30 max_
 | `backend/rules/` | Allergy, diet, cooked-through, time and budget checks, in plain Python |
 | `data/substitutes.json` | What can replace an ingredient, and how much of it |
 | `frontend/` | The React app |
-| `backend/api/` | The web API, which streams each step of the agent |
+| `backend/api/` | The web API: the agent's steps as they happen, and the kitchen, recipes, shopping list and family |
+| `backend/typed_items.py` | Reads typed food such as "1 kg rice and 6 eggs", in plain Python |
 | `backend/agent/` | The model setting, the agent and its terminal command |
 | `backend/mcp_servers/` | The pantry, recipes, profiles and shopping servers |
 | `backend/db/` | Tables, migrations and the record of every change |
@@ -110,5 +121,5 @@ Expiry, price and nutrition values are estimates. Recipes marked `"verified": tr
 
 ## Credits
 
-- The Cook screen was reviewed with [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, CC BY 4.0.
+- The screens were reviewed with [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, CC BY 4.0.
 - Fonts: Anek Latin and Anek Devanagari, SIL Open Font License 1.1.
