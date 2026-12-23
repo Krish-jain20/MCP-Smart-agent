@@ -3,14 +3,14 @@
 import json
 import re
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from pydantic import ValidationError
 
 from backend.text import normalise
 from backend.units import UnitError, to_grams
-from data.schemas import IngredientFile, RecipeFile
+from data.schemas import IngredientFile, RecipeFile, SubstituteFile
 
 DATA_DIR = Path(__file__).parent
 
@@ -37,6 +37,7 @@ class DataSet:
     recipes: dict[str, RecipeFile]
     # normalised alias -> ingredient key
     names: dict[str, str]
+    substitutes: list[SubstituteFile] = field(default_factory=list)
 
 
 def all_names(ingredient: IngredientFile) -> list[tuple[str, str]]:
@@ -148,6 +149,19 @@ def read_all(folder: Path = DATA_DIR) -> DataSet:
             problems.append(f"{path.name}: slug is {recipe.slug!r}")
         data.recipes[recipe.slug] = recipe
         problems += [f"{path.name}: {p}" for p in check_recipe(recipe, data)]
+
+    pairs = set()
+    for raw in json.loads((folder / "substitutes.json").read_text(encoding="utf-8")):
+        where = f"substitute {raw.get('ingredient', '?')} -> {raw.get('substitute', '?')}"
+        swap = _parse(SubstituteFile, raw, where, problems)
+        if swap is None:
+            continue
+        pair = (swap.ingredient, swap.substitute)
+        problems += [f"{where}: no ingredient {key!r}" for key in pair if key not in ingredients]
+        if pair[0] == pair[1] or pair in pairs:
+            problems.append(f"{where}: repeated, or the same ingredient twice")
+        pairs.add(pair)
+        data.substitutes.append(swap)
 
     if problems:
         raise DataError(problems)

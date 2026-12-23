@@ -1,4 +1,4 @@
-"""Load the ingredients and recipes: `uv run python -m data.load`.
+"""Load the ingredients, substitutes and recipes: `uv run python -m data.load`.
 
 Safe to run again. Everything is checked first and loaded in one transaction, so a bad row
 means nothing changes.
@@ -9,7 +9,7 @@ import sys
 from sqlalchemy import Connection, delete, insert, select
 from sqlalchemy.dialects.postgresql import insert as upsert
 
-from backend.db.models import Ingredient, IngredientAlias, Recipe, RecipeIngredient
+from backend.db.models import Ingredient, IngredientAlias, Recipe, RecipeIngredient, Substitute
 from backend.db.session import get_engine
 from backend.text import normalise
 from data.files import DataError, DataSet, all_names, read_all
@@ -85,6 +85,21 @@ def load(connection: Connection, data: DataSet) -> None:
         ],
     )
 
+    connection.execute(delete(Substitute))
+    if data.substitutes:
+        connection.execute(
+            insert(Substitute),
+            [
+                {
+                    "ingredient_id": ids[swap.ingredient],
+                    "substitute_id": ids[swap.substitute],
+                    "ratio": swap.ratio,
+                    "note": swap.note,
+                }
+                for swap in data.substitutes
+            ],
+        )
+
     _upsert(
         connection, Recipe, [recipe_row(r) for r in data.recipes.values()], ["family_id", "slug"]
     )
@@ -118,7 +133,10 @@ def main() -> None:
         raise SystemExit(1) from None
     with get_engine().begin() as connection:
         load(connection, data)
-    print(f"Loaded {len(data.ingredients)} ingredients and {len(data.recipes)} recipes.")
+    print(
+        f"Loaded {len(data.ingredients)} ingredients, {len(data.recipes)} recipes "
+        f"and {len(data.substitutes)} substitutes."
+    )
 
 
 if __name__ == "__main__":

@@ -14,6 +14,10 @@ def test_sizes_reach_the_phase_1_targets(data):
     assert len(data.recipes) == 50
 
 
+def test_there_are_enough_substitutes(data):
+    assert len(data.substitutes) >= 40
+
+
 def test_five_recipes_for_every_cuisine(data):
     counts = Counter(r.cuisine for r in data.recipes.values())
     assert counts == {cuisine: 5 for cuisine in CUISINES}
@@ -112,6 +116,7 @@ def folder(tmp_path):
     def write(change=lambda ingredients, recipe: None):
         i, r = copy.deepcopy(ingredients), copy.deepcopy(recipe)
         change(i, r)
+        (tmp_path / "substitutes.json").write_text("[]", encoding="utf-8")
         (tmp_path / "ingredients.json").write_text(json.dumps(i), encoding="utf-8")
         (tmp_path / "recipes" / "palak-paneer.json").write_text(json.dumps(r), encoding="utf-8")
         return read_all(tmp_path)

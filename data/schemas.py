@@ -100,6 +100,15 @@ class IngredientFile(Strict):
         return self
 
 
+class SubstituteFile(Strict):
+    """`ratio` is grams of the substitute for each gram of the ingredient."""
+
+    ingredient: Key
+    substitute: Key
+    ratio: Positive
+    note: Text
+
+
 class RecipeMinutes(Strict):
     prep: Minutes
     cook: Minutes

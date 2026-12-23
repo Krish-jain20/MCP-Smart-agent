@@ -192,7 +192,7 @@ def check_time(recipe: Recipe, max_minutes: float | None) -> Result:
 # --- Budget ---
 
 
-class _NoCost(Exception):
+class NoCost(Exception):
     pass
 
 
@@ -202,25 +202,25 @@ def _keys_in(line: Line, catalogue: Catalogue) -> tuple[set[str], list[str]]:
     return {k for m in matches for k in m.food.keys}, catalogue.unknown_words(words, matches)
 
 
-def _line_cost(line: Line, scale: float, catalogue: Catalogue) -> float:
-    """Estimated rupees for one line. Raises `_NoCost` with the reason if there is no price."""
+def line_cost(line: Line, scale: float, catalogue: Catalogue) -> float:
+    """Estimated rupees for one line. Raises `NoCost` with the reason if there is no price."""
     keys = {line.ingredient} if line.ingredient in catalogue.ingredients else set()
     if not keys:
         keys, unknown = _keys_in(line, catalogue)
         if unknown:
-            raise _NoCost(f"{line.text!r} has words we do not know: {', '.join(unknown)}")
+            raise NoCost(f"{line.text!r} has words we do not know: {', '.join(unknown)}")
     if len(keys) != 1:
-        raise _NoCost(f"{line.text!r} does not match one ingredient")
+        raise NoCost(f"{line.text!r} does not match one ingredient")
     item = catalogue.ingredients[next(iter(keys))]
     if item.key in FREE_KEYS:
         return 0.0
     if not math.isfinite(line.qty) or line.qty <= 0:
-        raise _NoCost(f"{line.text!r} has no usable amount")
+        raise NoCost(f"{line.text!r} has no usable amount")
 
     qty = line.qty * scale
     sizes = {"grams_per_piece": item.grams_per_piece, "grams_per_ml": item.grams_per_ml}
     if item.price_per_unit is None:
-        raise _NoCost(f"no price for {item.names[0].lower()}")
+        raise NoCost(f"no price for {item.names[0].lower()}")
     try:
         if item.price_unit == "piece" and line.unit == "piece":
             units = qty
@@ -232,10 +232,10 @@ def _line_cost(line: Line, scale: float, catalogue: Catalogue) -> float:
             if item.price_unit == "litre" and item.grams_per_ml:
                 per_unit = 1000 * item.grams_per_ml
             if not per_unit:
-                raise _NoCost(f"cannot work out the cost of {line.text!r}")
+                raise NoCost(f"cannot work out the cost of {line.text!r}")
             units = grams / per_unit
     except UnitError as error:
-        raise _NoCost(f"cannot work out the cost of {line.text!r}: {error}") from None
+        raise NoCost(f"cannot work out the cost of {line.text!r}: {error}") from None
     return units * item.price_per_unit
 
 
@@ -269,8 +269,8 @@ def check_budget(
     cost, missing, small = 0.0, [], []
     for line in recipe.lines:
         try:
-            cost += _line_cost(line, scale, catalogue)
-        except _NoCost as reason:
+            cost += line_cost(line, scale, catalogue)
+        except NoCost as reason:
             (small if _is_small(line, scale, catalogue) else missing).append(str(reason))
 
     if cost > max_rupees + 0.005:

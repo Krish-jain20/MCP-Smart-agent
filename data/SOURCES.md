@@ -7,6 +7,7 @@ Every value in this folder is an estimate, and the app must label it as one. A v
 | Recipes | Drafted for this project by Claude, an AI model. Not cooked or tested. Some have since been read and approved by a person (`"verified": true`) | Own | `recipes/*.json` |
 | Ingredient names, aliases, allergens, diet flags, seasons | Written for this project, also drafted by Claude | Own | `ingredients.json` |
 | Piece weights and densities | Rough kitchen figures written for this project | Own | `ingredients.json` |
+| Substitutes and their ratios | Rough kitchen guidance written for this project by Claude. Not tested | Own | `substitutes.json` |
 | Shelf life | Own cautious estimates, not taken from a dataset | Own | `shelf_life_days`, `source: "own estimate"` |
 | Nutrition | [USDA FoodData Central](https://fdc.nal.usda.gov/download-datasets), SR Legacy, April 2018 | Public domain. USDA asks to be credited | `nutrition.source` holds the USDA food number and name |
 | Prices, staples | [Department of Consumer Affairs](https://fcainfoweb.nic.in/), all-India average retail, 23 December 2026 | No reuse terms on the page | `price.source`, `price.updated_on` |
