@@ -5,6 +5,7 @@ Every recipe is checked for the people eating today, whatever its source.
 
 import re
 from collections import Counter
+from dataclasses import replace
 from datetime import timedelta
 from typing import Annotated, Any, Literal
 
@@ -39,7 +40,7 @@ from backend.mcp_servers.common import (
     standard_amount,
 )
 from backend.mcp_servers.pantry import USE_SOON_DAYS, pantry_rows
-from backend.rules import FORBIDDEN, Catalogue, Diner, Limits, Verdict, check_recipe
+from backend.rules import FORBIDDEN, Catalogue, Diner, Limits, Verdict, check_recipe, parse_request
 from backend.rules import Recipe as RuleRecipe
 from backend.rules.scan import words_of
 from backend.rules.vocabulary import FREE_KEYS
@@ -86,6 +87,7 @@ class SearchResult(BaseModel):
     checked_for: list[str]
     blocked: int = Field(description="Matching recipes that failed a check")
     blocked_reasons: dict[str, int]
+    note: str | None = Field(description="Why nothing was found, if nothing was")
 
 
 class RecipeLine(BaseModel):
@@ -262,8 +264,14 @@ def _text_score(wanted: list[str], row: Any, recipe: RuleRecipe, catalogue: Cata
     return sum(3 if word in title else 1 for word in wanted if word in title | other)
 
 
-def _limits(max_minutes: int | None, max_rupees: float | None) -> Limits:
-    return Limits(max_minutes=max_minutes, max_rupees=max_rupees)
+def _limits(typed: Limits, max_minutes: int | None, max_rupees: float | None) -> Limits:
+    """What the person typed, made stricter by the filters but never looser."""
+    minutes = [m for m in (typed.max_minutes, max_minutes) if m is not None]
+    if max_rupees is not None and typed.max_rupees is None:
+        typed = replace(typed, max_rupees=max_rupees)
+    elif max_rupees is not None and not typed.per_person:
+        typed = replace(typed, max_rupees=min(typed.max_rupees, max_rupees))
+    return replace(typed, max_minutes=min(minutes, default=None))
 
 
 def _diners(connection: Connection, kitchen: Kitchen) -> list[Diner]:
@@ -271,6 +279,31 @@ def _diners(connection: Connection, kitchen: Kitchen) -> list[Diner]:
     if not diners:
         raise ToolError("Add the people in the family first, so that recipes can be checked.")
     return diners
+
+
+def check_recipes(kitchen: Kitchen, ids: list[int], limits: Limits) -> dict[int, Summary]:
+    """Check some recipes again, for whoever is eating today. Unknown ids are left out."""
+    if not ids:
+        return {}
+    with kitchen.begin() as connection:
+        rows = connection.execute(
+            select(Recipe.__table__).where(Recipe.id.in_(ids), visible_to(kitchen.family_id))
+        ).all()
+        catalogue = load_catalogue(connection)
+        found = load_recipes(connection, kitchen.family_id, ids)
+        diners = _diners(connection, kitchen)
+        home = _Home(connection, kitchen)
+    return {
+        row.id: _summary(
+            row,
+            found[row.id],
+            check_recipe(found[row.id], diners, limits, catalogue),
+            home,
+            catalogue,
+            len(diners),
+        )
+        for row in rows
+    }
 
 
 # Words in a search that say nothing about the food.
@@ -291,6 +324,14 @@ def build(kitchen: Kitchen, *, allow_writes: bool = False) -> FastMCP:
     def search_recipes(
         query: Annotated[
             str, Field(description="Dish, ingredient, cuisine or mood", max_length=200)
+        ] = "",
+        request: Annotated[
+            str,
+            Field(
+                description="The person's own words, copied exactly. Limits in them are applied: "
+                "time, budget, diet, and things to avoid",
+                max_length=2000,
+            ),
         ] = "",
         cuisine: Cuisine | None = None,
         meal: Meal | None = None,
@@ -323,6 +364,7 @@ def build(kitchen: Kitchen, *, allow_writes: bool = False) -> FastMCP:
             recipes = load_recipes(connection, kitchen.family_id, [r.id for r in rows])
             diners = _diners(connection, kitchen)
             home = _Home(connection, kitchen)
+        limits = _limits(parse_request(request, catalogue), max_minutes, max_rupees)
 
         found: list[tuple[int, Summary]] = []
         blocked, reasons = 0, Counter()
@@ -331,7 +373,7 @@ def build(kitchen: Kitchen, *, allow_writes: bool = False) -> FastMCP:
             score = _text_score(wanted, row, recipe, catalogue) if wanted else 0
             if wanted and not score:
                 continue
-            verdict = check_recipe(recipe, diners, _limits(max_minutes, max_rupees), catalogue)
+            verdict = check_recipe(recipe, diners, limits, catalogue)
             if not verdict.passed:
                 blocked += 1
                 reasons.update(result.check for result in verdict.problems)
@@ -351,7 +393,15 @@ def build(kitchen: Kitchen, *, allow_writes: bool = False) -> FastMCP:
                 pair[1].id,
             )
         )
+        note = None
+        if not found and blocked:
+            note = "Saved recipes matched, but none suits everyone eating and every limit."
+        elif not found and wanted:
+            note = f"No saved recipe matches {query!r}. Leave query empty to see what is suitable."
+        elif not found:
+            note = "No saved recipe matches these filters."
         return SearchResult(
+            note=note,
             recipes=[summary for _, summary in found[:limit]],
             checked_for=[d.name for d in diners],
             blocked=blocked,

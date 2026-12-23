@@ -123,6 +123,16 @@ def grams(qty: float, unit: str, ingredient: Any) -> float | None:
         return None
 
 
+def find_family(engine: Engine, family_id: int | None = None) -> int:
+    """This family, or the sample family if none is given."""
+    wanted = Family.id == family_id if family_id else Family.is_sample
+    with engine.connect() as connection:
+        found = connection.scalar(select(Family.id).where(wanted).order_by(Family.id).limit(1))
+    if found is None:
+        raise SystemExit("No such family. Run `uv run python -m data.sample_kitchen` first.")
+    return found
+
+
 def run(build: Callable[..., FastMCP]) -> None:
     """Start one server by itself: over stdio, or over HTTP on this computer only."""
     parser = argparse.ArgumentParser()
@@ -132,13 +142,9 @@ def run(build: Callable[..., FastMCP]) -> None:
     options = parser.parse_args()
 
     engine = get_engine()
-    wanted = Family.id == options.family if options.family else Family.is_sample
-    with engine.connect() as connection:
-        family_id = connection.scalar(select(Family.id).where(wanted).order_by(Family.id).limit(1))
-    if family_id is None:
-        raise SystemExit("No such family. Run `uv run python -m data.sample_kitchen` first.")
-
-    server = build(Kitchen.of(engine, family_id), allow_writes=options.allow_writes)
+    server = build(
+        Kitchen.of(engine, find_family(engine, options.family)), allow_writes=options.allow_writes
+    )
     if options.http:
         server.run(transport="http", host="127.0.0.1", port=options.http, show_banner=False)
     else:
