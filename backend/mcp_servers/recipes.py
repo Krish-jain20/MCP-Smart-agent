@@ -3,10 +3,11 @@
 Every recipe is checked for the people eating today, whatever its source.
 """
 
+import math
 import re
 from collections import Counter
-from dataclasses import replace
-from datetime import timedelta
+from dataclasses import dataclass, replace
+from datetime import date, timedelta
 from typing import Annotated, Any, Literal
 
 from fastmcp import FastMCP
@@ -22,6 +23,7 @@ from backend.db.models import (
     Rating,
     Recipe,
     RecipeIngredient,
+    ShoppingItem,
     Substitute,
 )
 from backend.db.rules_input import load_catalogue, load_diners, load_recipes, visible_to
@@ -173,6 +175,12 @@ class Saved(BaseModel):
     not_verified: list[str] = Field(description="Lines that matched no known ingredient")
 
 
+class CookedSaved(BaseModel):
+    title: str
+    servings: int
+    cooked_on: date
+
+
 class _Home:
     """What the family has, and how it has liked and cooked each recipe."""
 
@@ -210,27 +218,52 @@ class _Home:
         )
 
 
+@dataclass
+class _Need:
+    """How much of one ingredient a dish needs, for the people eating."""
+
+    key: str
+    name: str
+    by_unit: Counter[str]
+    grams: float = 0
+
+    def short_by(self, home: _Home) -> float:
+        """The share that is not at home, from 0 to 1."""
+        have = home.stock.get(self.key, 0)
+        if not have:
+            return 1
+        if have + 0.5 >= self.grams:
+            return 0
+        return (self.grams - have) / self.grams
+
+
+def _needs(recipe: RuleRecipe, catalogue: Catalogue, people: int) -> list[_Need]:
+    needs: dict[str, _Need] = {}
+    for line in recipe.lines:
+        if line.optional or line.ingredient is None or line.ingredient in FREE_KEYS:
+            continue
+        item = catalogue.ingredients[line.ingredient]
+        need = needs.setdefault(item.key, _Need(item.key, item.names[0], Counter()))
+        qty = line.qty * people / recipe.servings
+        need.by_unit[line.unit] += qty
+        need.grams += grams(qty, line.unit, item) or 0
+    return list(needs.values())
+
+
 def _summary(
     row: Any, recipe: RuleRecipe, verdict: Verdict, home: _Home, catalogue: Catalogue, people: int
 ) -> Summary:
-    needed: Counter[str] = Counter()
     missing, uses_soon = [], []
     for line in recipe.lines:
         if line.ingredient in FREE_KEYS:
             continue
         if line.ingredient in home.soon:
             uses_soon.append(home.soon[line.ingredient])
-        if line.optional:
-            continue
-        if line.ingredient is None:
+        if line.ingredient is None and not line.optional:
             missing.append(line.text)
-            continue
-        item = catalogue.ingredients[line.ingredient]
-        needed[line.ingredient] += grams(line.qty, line.unit, item) or 0
-    for key, amount in needed.items():
-        have = home.stock.get(key, 0)
-        if not have or have + 0.5 < amount * people / recipe.servings:
-            missing.append(catalogue.ingredients[key].names[0])
+    for need in _needs(recipe, catalogue, people):
+        if need.short_by(home) > 0:
+            missing.append(need.name)
     return Summary(
         id=row.id,
         title=row.title,
@@ -306,6 +339,53 @@ def check_recipes(kitchen: Kitchen, ids: list[int], limits: Limits) -> dict[int,
     }
 
 
+@dataclass(frozen=True)
+class Amount:
+    name: str
+    qty: float
+    unit: str
+
+
+@dataclass(frozen=True)
+class Plan:
+    """What cooking a dish would mean for the shopping list and the kitchen."""
+
+    title: str
+    servings: int
+    to_buy: list[Amount]
+    to_use: list[Amount]
+
+
+def plan_recipe(kitchen: Kitchen, recipe_id: int) -> Plan | None:
+    """Work out amounts for everyone eating today. None if the recipe does not exist."""
+    with kitchen.begin() as connection:
+        found = load_recipes(connection, kitchen.family_id, [recipe_id]).get(recipe_id)
+        if found is None:
+            return None
+        catalogue = load_catalogue(connection)
+        people = len(_diners(connection, kitchen))
+        home = _Home(connection, kitchen)
+        listed = set(
+            connection.scalars(
+                select(Ingredient.key)
+                .join(ShoppingItem, ShoppingItem.ingredient_id == Ingredient.id)
+                .where(
+                    ShoppingItem.family_id == kitchen.family_id, ShoppingItem.ticked_at.is_(None)
+                )
+            )
+        )
+    to_buy, to_use = [], []
+    for need in _needs(found, catalogue, people):
+        short = need.short_by(home)
+        for unit, qty in need.by_unit.items():
+            if short > 0 and need.key not in listed:
+                to_buy.append(Amount(need.name, math.ceil(round(qty * short, 3)), unit))
+            # Never plan to use more than there is, or anything past its date.
+            if short < 1 and (used := math.floor(qty * (1 - short) * 100) / 100) > 0:
+                to_use.append(Amount(need.name, used, unit))
+    return Plan(found.title, people, to_buy, to_use)
+
+
 # Words in a search that say nothing about the food.
 _IGNORED = set(
     "a an the of and or with for some something want make cook dish recipe food me us i we my to in"
@@ -313,7 +393,9 @@ _IGNORED = set(
 )
 
 
-def build(kitchen: Kitchen, *, allow_writes: bool = False) -> FastMCP:
+def build(kitchen: Kitchen, *, allow_writes: bool = False, limits: Limits | None = None) -> FastMCP:
+    """`limits` are ones our code already read. Every search obeys them, whatever is asked."""
+    known = limits or Limits()
     server = make_server(
         "Recipes",
         "Recipes, checked for the people eating today. Never offer one that is not suitable. "
@@ -364,7 +446,7 @@ def build(kitchen: Kitchen, *, allow_writes: bool = False) -> FastMCP:
             recipes = load_recipes(connection, kitchen.family_id, [r.id for r in rows])
             diners = _diners(connection, kitchen)
             home = _Home(connection, kitchen)
-        limits = _limits(parse_request(request, catalogue), max_minutes, max_rupees)
+        limits = _limits(known.then(parse_request(request, catalogue)), max_minutes, max_rupees)
 
         found: list[tuple[int, Summary]] = []
         blocked, reasons = 0, Counter()
@@ -544,6 +626,21 @@ def build(kitchen: Kitchen, *, allow_writes: bool = False) -> FastMCP:
         return Saved(
             id=new_id, title=recipe.title, label=LABELS[recipe.source], not_verified=not_verified
         )
+
+    @server.tool(**WRITE)
+    def log_cooked(recipe_id: int, servings: Annotated[int, Field(gt=0, le=100)]) -> CookedSaved:
+        """Record that a dish was cooked today. Call only after the person approves."""
+        with kitchen.begin() as connection:
+            changes = kitchen.changes(connection)
+            title = connection.scalar(
+                select(Recipe.title).where(Recipe.id == recipe_id, visible_to(kitchen.family_id))
+            )
+            if title is None:
+                raise ToolError(f"There is no recipe {recipe_id}.")
+            changes.insert(
+                CookedLog, recipe_id=recipe_id, cooked_on=kitchen.today(), servings=servings
+            )
+        return CookedSaved(title=title, servings=servings, cooked_on=kitchen.today())
 
     return finish(server, allow_writes=allow_writes)
 

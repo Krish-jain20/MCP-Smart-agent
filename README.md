@@ -2,7 +2,7 @@
 
 SousChef MCP decides what a family should cook, using what is in their kitchen, who is eating, their time and their budget. The full design is in [PROJECT_SPEC.md](PROJECT_SPEC.md).
 
-**Status:** Phase 4 of 10, the data, the safety checks, the four MCP servers and a first agent in the terminal. There is no app to open yet.
+**Status:** Phase 5 of 10, the data, the safety checks, the four MCP servers and an agent in the terminal that retries, asks before saving and can undo. There is no app to open yet.
 
 ## Set up
 
@@ -30,13 +30,18 @@ Uncomment `TEST_DATABASE_URL` in `.env`, then run `uv run pytest`. The tests wip
 Set `MODEL` in `.env` as `provider:name`, and the key for that provider. It works with `google_genai`, `anthropic`, `openai` and `ollama`.
 
 ```bash
+uv run python -m backend.agent                 # chat
 uv run python -m backend.agent "Plan dinner for my family tonight, under ₹200, 30 minutes."
+uv run python -m backend.agent --undo          # undo the last saved change
 ```
 
 - The model can only read. It chooses recipe ids and says why.
-- Code reads the limits in your words, checks each chosen recipe again and supplies the facts shown. A dish that fails is not shown.
+- Code reads the limits in your words, checks each chosen recipe again and supplies the facts shown. A dish that fails is not shown. The model is told why and tries again, at most 3 times.
 - The model's own sentences are not fully checked. If one names a saved dish that is unsuitable, a warning is added. Only the numbered dishes have passed.
-- It does not try again after a failed check, save anything or remember the last question yet. Those come in Phase 5.
+- Nothing is saved until you approve it, item by item. What you see is what the tools would really do, tried out and then rolled back.
+- One approval is saved as a whole or not at all, and undone as a whole. Undo refuses if something newer changed the same item.
+- A chat remembers what you said. A new time or budget replaces the old one, but things to avoid stay for the whole chat. Use `--chat NAME` to continue one later.
+- Chats are stored in your Postgres database and are not deleted automatically yet.
 - Your question and what the tools return, including names, diets and allergies, go to the provider you choose. Ollama keeps them on your computer.
 
 ## Try the MCP servers
@@ -52,13 +57,13 @@ uv run fastmcp call http://127.0.0.1:8001/mcp search_recipes max_minutes=30 max_
 | Server | Read tools | Write tools |
 |---|---|---|
 | `pantry` | `list_items`, `expiring_soon` | `add_item`, `use_item` |
-| `recipes` | `search_recipes`, `get_recipe`, `find_substitute` | `save_recipe` |
+| `recipes` | `search_recipes`, `get_recipe`, `find_substitute` | `save_recipe`, `log_cooked` |
 | `profiles` | `get_family`, `get_favourites` | `save_rating` |
 | `shopping` | `view_list`, `estimate_cost` | `add_to_list` |
 
 - Write tools are switched off unless you add `--allow-writes`. The model's connection will never have them.
 - No tool takes a family, so a model cannot ask for another family's data.
-- Every write is recorded in `change_history`, so that a later phase can undo it.
+- Every write is recorded in `change_history`, so that it can be undone.
 - HTTP listens on your own computer only, and has no sign-in yet.
 
 ## What is here

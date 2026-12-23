@@ -36,7 +36,7 @@ READ_TOOLS = {
 }
 WRITE_TOOLS = {
     "pantry": {"add_item", "use_item"},
-    "recipes": {"save_recipe"},
+    "recipes": {"save_recipe", "log_cooked"},
     "profiles": {"save_rating"},
     "shopping": {"add_to_list"},
 }

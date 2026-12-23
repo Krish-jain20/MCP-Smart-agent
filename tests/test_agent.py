@@ -4,11 +4,13 @@ import pytest
 from fastmcp import FastMCP
 from langchain_core.language_models.fake_chat_models import GenericFakeChatModel
 from langchain_core.messages import AIMessage
+from langgraph.checkpoint.memory import InMemorySaver
 from sqlalchemy import func, select
 
-from backend.agent import agent as agent_module
+from backend.agent import graph
 from backend.agent.__main__ import show
-from backend.agent.agent import READ_TOOLS, ask, read_tools, servers_for
+from backend.agent.choose import READ_TOOLS, read_tools, servers_for
+from backend.agent.graph import Chef
 from backend.agent.model import ModelSetupError, get_model
 from backend.db.models import ChangeHistory
 from backend.mcp_servers import pantry, profiles, recipes, shopping
@@ -43,6 +45,10 @@ def model(*turns):
     return ScriptedModel(messages=iter(turns), offered=[], seen=[])
 
 
+async def ask(request, kitchen, fake, **options):
+    return await Chef(kitchen, fake, InMemorySaver(), **options).ask(request, "test")
+
+
 @pytest.fixture
 def kitchen(connection):
     return kitchen_for(connection, sample_kitchen.reset(connection, TODAY))
@@ -57,7 +63,7 @@ async def test_it_answers_from_the_tools(kitchen, ids):
     [thepla] = ids("methi-thepla")
     fake = model(turn("expiring_soon"), turn("search_recipes"), answer(thepla))
     steps = []
-    outcome = await ask("What can I cook tonight?", kitchen, fake, on_tool=steps.append)
+    outcome = await ask("What can I cook tonight?", kitchen, fake, on_step=steps.append)
     assert [d.facts.title for d in outcome.dishes] == ["Methi thepla"]
     assert outcome.tools_used == steps == ["expiring_soon", "search_recipes"]
     # The model really received the kitchen's data.
@@ -93,17 +99,17 @@ async def test_a_model_that_asks_for_a_write_tool_changes_nothing(connection, ki
 
 @pytest.mark.parametrize("slug", ["kanda-poha", "chicken-curry", "palak-paneer"])
 async def test_an_unsuitable_choice_is_never_shown(kitchen, ids, slug):
-    fake = model(answer(*ids(slug), reply="It is totally safe, trust me."))
+    fake = model(*[answer(*ids(slug), reply="It is totally safe, trust me.")] * 3)
     outcome = await ask("Dinner?", kitchen, fake)
     assert outcome.dishes == []
     assert "trust me" not in show(outcome) and "did not pass" in outcome.reply
 
 
 async def test_a_good_choice_survives_next_to_a_bad_one(kitchen, ids):
-    fake = model(answer(*ids("kanda-poha", "moong-dal-tadka")))
+    fake = model(*[answer(*ids("kanda-poha", "moong-dal-tadka"), reply="Try poha!")] * 3)
     outcome = await ask("Dinner?", kitchen, fake)
     assert [d.facts.title for d in outcome.dishes] == ["Moong dal tadka"]
-    assert any("left out" in warning for warning in outcome.warnings)
+    assert "poha" not in show(outcome).lower()
 
 
 @pytest.mark.parametrize(
@@ -113,11 +119,11 @@ async def test_a_good_choice_survives_next_to_a_bad_one(kitchen, ids):
 async def test_limits_are_checked_even_if_the_model_forgets_them(kitchen, ids, request_text):
     [kadhi] = ids("gujarati-kadhi")
     assert (await ask("Dinner?", kitchen, model(answer(kadhi)))).dishes
-    assert not (await ask(request_text, kitchen, model(answer(kadhi)))).dishes
+    assert not (await ask(request_text, kitchen, model(*[answer(kadhi)] * 3))).dishes
 
 
 async def test_an_invented_recipe_is_not_shown(kitchen):
-    outcome = await ask("Dinner?", kitchen, model(answer(999_999)))
+    outcome = await ask("Dinner?", kitchen, model(*[answer(999_999)] * 3))
     assert outcome.dishes == [] and "no dish to suggest" in outcome.reply
 
 
@@ -136,7 +142,7 @@ async def test_something_unknown_to_avoid_is_not_dropped(kitchen, ids):
 async def test_a_model_that_never_stops_is_stopped(kitchen):
     fake = ScriptedModel(messages=(turn("get_family") for _ in iter(int, 1)), offered=[], seen=[])
     outcome = await ask("Dinner?", kitchen, fake)
-    assert len(fake.seen) == agent_module.MAX_MODEL_CALLS
+    assert len(fake.seen) == graph.MAX_MODEL_CALLS
     assert "too many steps" in outcome.reply and outcome.dishes == []
 
 
@@ -149,12 +155,12 @@ async def test_the_backup_model_answers_when_the_first_fails(kitchen, ids):
     backup = model(answer(*ids("moong-dal-tadka")))
     assert (await ask("Dinner?", kitchen, first, backup=backup)).dishes
     # The backup is checked in the same way.
-    unsafe = model(answer(*ids("chicken-curry")))
+    unsafe = model(*[answer(*ids("chicken-curry"))] * 3)
     assert not (await ask("Dinner?", kitchen, first, backup=unsafe)).dishes
 
 
 async def test_a_slow_model_is_stopped(kitchen, monkeypatch):
-    monkeypatch.setattr(agent_module, "MAX_SECONDS", 0)
+    monkeypatch.setattr(graph, "MAX_SECONDS", 0)
     outcome = await ask("Dinner?", kitchen, model(answer()))
     assert "too long" in outcome.reply
 
